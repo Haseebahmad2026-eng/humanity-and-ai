@@ -7,8 +7,11 @@ Works on Cloudflare Pages free tier with a free `pages.dev` subdomain and free H
 > **Important:** This static package has **no admin panel** and cannot save articles
 > from a dashboard. Publishing is file-based via GitHub (guide below). The separate
 > Muse-hosted edition has an admin; the Cloudflare static site is file-based.
-> All 20 launch articles are **drafts labelled “In editorial review”** with
-> `noindex` — publish each one only after human fact-checking and approval.
+> **23 articles are published** (2026-12-24): the 20 launch articles rewritten
+> in natural human English plus 3 new ones, each with benefits, dangers,
+> opposing viewpoints, 4 cited researches, and a researcher/institution name
+> card (initials avatar — never a fake portrait) for every cited source.
+> New future articles still start as drafts until fact-checked and approved.
 
 ## Structure
 
@@ -18,7 +21,7 @@ humanity-and-ai/
 ├── contact.html  editorial-policy.html  fact-checking-policy.html
 ├── privacy-policy.html  terms.html  disclaimer.html
 ├── latest.html  trending.html  search.html  404.html
-├── articles/          20 article pages (incl. ai-and-humanity, ai-and-jobs,
+├── articles/          23 article pages (incl. ai-and-humanity, ai-and-jobs,
 │                      ai-in-healthcare, ai-in-education, ai-risks)
 ├── categories/        13 category pages (benefits, risks, science, healthcare,
 │                      future, humanity, jobs, education, psychology, ethics,
@@ -210,7 +213,7 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
 
 ## Colour grading (2026-12-24)
 
-- Cinematic editorial grade across all 51 pages: deep navy `#0B1220`
+- Cinematic editorial grade across all 54 pages: deep navy `#0B1220`
   shadows with vignette heroes, warm paper `#F6F4EF` background, warm-white
   surfaces, refined blue accent `#2456C8`, gold `#C9A227` highlights
   (eyebrows, logo accent, rules, footer/hero hairlines, featured-image frames).

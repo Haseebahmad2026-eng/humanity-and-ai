@@ -39,6 +39,9 @@ THEMES = {
  "ai-ethics-and-human-rights":("#7E5A24","#C9A227","#F5EEDD","#64471B","minimal","wide","scales","balanced scales symbolising artificial intelligence ethics and human rights"),
  "ai-in-everyday-life":    ("#2456C8","#8FB4E8","#E9EEF9","#1B439E","dots","reverse","phone","a smartphone with home, map and message icons symbolising artificial intelligence in everyday life"),
  "what-could-human-life-look-like-in-2050":("#2B4C9B","#86A8E0","#E9EEF8","#223D7D","glow","centered","future","a futuristic green city under a large moon symbolising human life in 2050"),
+ "when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health":("#0E6E6B","#5FB8B2","#E2F1F0","#0B5754","waves","wide","stethoscope","a stethoscope and a distant village home symbolising artificial intelligence helping health care reach faraway families"),
+ "the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from":("#7A5A14","#D9B45B","#F6EED8","#63490F","rays","classic","wheat","golden wheat ears under a sun and rain cloud symbolising artificial intelligence, weather forecasts and farming"),
+ "a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart":("#5B3A8E","#A98BD6","#EEE8F7","#482E73","glow","reverse","moonchat","a crescent moon over two speech bubbles symbolising a lonely person talking with an AI companion at night"),
 }
 
 def motif_svg(motif, a, a2):
@@ -65,6 +68,9 @@ def motif_svg(motif, a, a2):
      "mask": f'<circle cx="520" cy="300" r="140" {s}/><circle cx="680" cy="300" r="140" {s} opacity=".65"/><circle cx="475" cy="270" r="12" {f}/><circle cx="565" cy="270" r="12" {f}/><path d="M470 380q50 40 100 0M635 270h12M725 270h12M640 385q40-35 80 0" {s}/>',
      "scales": f'<path d="M600 140v340M470 520h260M600 190H420M600 190h180" {s}/><path d="M420 190l-70 130h140zM780 190l-70 130h140z" {s}/><circle cx="600" cy="140" r="17" {f}/>',
      "phone": f'<rect x="495" y="115" width="210" height="400" rx="34" {s}/><path d="M495 185h210M495 445h210" {s}/><circle cx="600" cy="480" r="11" {f}/><path d="M555 315l45-42 45 42M570 300v55h60v-55" {s}/>',
+     "stethoscope": f'<path d="M470 200v150a95 95 0 0 0 190 0V200" {s}/><circle cx="470" cy="185" r="20" {f}/><circle cx="660" cy="185" r="20" {f}/><path d="M565 445v25a70 70 0 0 0 70 70h35" {s}/><circle cx="725" cy="540" r="34" {s}/><path d="M330 500h90l25-45 35 80 25-35h60" {s}/>',
+     "wheat": f'<path d="M600 540V250" {s}/><path d="M600 300c-70-10-110-60-115-130 70 10 110 60 115 130zM600 300c70-10 110-60 115-130-70 10-110 60-115 130zM600 400c-70-10-110-60-115-130 70 10 110 60 115 130zM600 400c70-10 110-60 115-130-70 10-110 60-115 130z" {s}/><circle cx="830" cy="180" r="55" {f} opacity=".9"/><path d="M300 540h600" {s}/>',
+     "moonchat": f'<path d="M760 130a150 150 0 1 0 110 235A175 175 0 0 1 760 130z" {s}/><rect x="330" y="330" width="300" height="140" rx="36" {s}/><path d="M420 470l-25 70 95-70" {s}/><circle cx="420" cy="400" r="14" {f}/><circle cx="480" cy="400" r="14" {f}/><circle cx="540" cy="400" r="14" {f}/>',
      "future": f'<circle cx="815" cy="175" r="70" {s}/><path d="M320 520V370h80v150M400 520V285h95v235M495 520V395h80v125M575 520V240h105v280M680 520V340h85v180" {s}/><path d="M285 520h630" {s}/><circle cx="455" cy="350" r="9" {f}/><circle cx="625" cy="320" r="9" {f}/>',
     }
     return shapes.get(motif, shapes["globe"])
@@ -86,6 +92,79 @@ def make_svg(slug, a, a2, motif, variant):
 <text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">HUMANITY &amp; AI</text>
 </svg>
 '''
+
+
+# --- Researcher / institution cards -------------------------------------
+# Name card with initials avatar for each cited research source. No fake
+# portraits and no copied logos: institutions are named, not impersonated.
+FINDINGS = [
+ ("unesco", "Sets the global ethics baseline: human rights, dignity, transparency and human oversight in AI."),
+ ("oecd", "Tracks AI policy and evidence across countries, showing how governments are responding."),
+ ("stanford", "Measures AI capability, adoption and investment trends year by year in the AI Index."),
+ ("nist", "Provides the risk-management framework used to identify, measure and manage AI harms."),
+ ("world health", "Warns that health AI must protect patients, privacy and equity before it is scaled."),
+ ("who", "Warns that health AI must protect patients, privacy and equity before it is scaled."),
+ ("european commission", "Classifies AI systems by risk and sets legal obligations for the riskiest uses."),
+ ("world economic forum", "Surveys employers on how jobs and skills are changing as AI spreads."),
+ ("ilo", "Studies how automation affects workers, job quality and labour rights."),
+ ("unicef", "Focuses on children's rights, safety and learning in a digital world."),
+ ("alphafold", "Predicted protein structures at a scale that changed biology research."),
+ ("european bioinformatics", "Hosts the AlphaFold database so researchers worldwide can use predicted protein structures."),
+ ("nature", "Peer-reviewed evidence, checked by independent scientists before publication."),
+ ("international monetary fund", "Analyses how AI may affect growth, jobs and inequality across economies."),
+ ("world bank", "Examines development, poverty and access — who gains from new technology and who is left behind."),
+ ("iea", "Tracks energy demand, including the electricity cost of data centres and AI."),
+ ("ipcc", "Assesses the settled climate science that AI's footprint and climate tools must answer to."),
+ ("ohchr", "Defends human rights where automated systems affect freedom, privacy and equality."),
+ ("united nations", "Coordinates global rules so AI benefits are shared across countries."),
+ ("food and agriculture", "Documents how digital tools and AI are changing farming and food systems."),
+ ("american psychological association", "Advises that chatbots should not replace qualified mental-health care."),
+]
+def finding_for(publisher, title):
+    text = (publisher + " " + title).lower()
+    for key, line in FINDINGS:
+        if key in text: return line
+    return "Source cited for the evidence discussed in this article."
+
+def initials(name):
+    words = [w for w in re.findall(r"[A-Za-z]+", name) if w.lower() not in ("of","the","and","for")]
+    if len(words) == 1: return words[0][:2].upper()
+    return "".join(w[0] for w in words[:3]).upper()
+
+def source_refs():
+    """slug -> [(title, publisher, url)] parsed from article source frontmatter."""
+    out = {}
+    src_dir = ROOT / "tools/article-sources"
+    for md in sorted(src_dir.glob("*.md")):
+        text = md.read_text(encoding="utf-8")
+        fm = text.split("---")[1] if text.count("---") >= 2 else ""
+        title_m = re.search(r'^title:\s*"(.*?)"', fm, re.M)
+        refs = re.findall(r'- title:\s*"(.*?)"\s*\n\s*publisher:\s*"(.*?)"\s*\n\s*url:\s*"(.*?)"', fm)
+        if title_m and refs:
+            slug = re.sub(r"[^a-z0-9]+", "-", title_m.group(1).lower()).strip("-")
+            out[slug] = refs
+            # numbered files with FILE_MAP names in generate.py
+            num = md.name[:2]
+            file_map = {"01":"ai-and-humanity","04":"ai-and-jobs","05":"ai-in-healthcare","06":"ai-in-education","03":"ai-risks"}
+            if num in file_map: out[file_map[num]] = refs
+    return out
+
+REFS_BY_SLUG = source_refs()
+
+def researcher_cards(slug):
+    refs = REFS_BY_SLUG.get(slug, [])
+    if not refs: return ""
+    cards = []
+    for title, publisher, url in refs:
+        cards.append(
+            f'<div class="researcher-card"><div class="researcher-avatar" aria-hidden="true">{initials(publisher)}</div>'
+            f'<div><h4>{html.escape(publisher)}</h4>'
+            f'<p class="r-inst">{html.escape(title)}</p>'
+            f'<p class="r-finding">{html.escape(finding_for(publisher, title))}</p>'
+            f'<a class="r-link" href="{html.escape(url)}" rel="noopener">Read the research →</a></div></div>')
+    return ('<section class="researchers" aria-label="Research behind this article">'
+            '<h3>The research behind this article</h3><div class="researcher-grid">'
+            + "".join(cards) + '</div></section>\n')
 
 LENS = '''<div class="editorial-lens" aria-label="Editorial lens">
 <div class="lens evidence"><h3>Evidence</h3><p>What the research shows, with sources you can check in the <a href="#references">references</a>.</p></div>
@@ -130,6 +209,11 @@ for f in sorted(ROOT.rglob("*.html")):
                 first = html.unescape(m.group(1)).strip().split(". ")[0].rstrip(".") + "."
                 s = s.replace('<h2 id="background-and-context">',
                               f'<blockquote class="pullquote">{html.escape(first)}</blockquote>\n<h2 id="background-and-context">', 1)
+        # researcher/institution name cards before References
+        if "researcher-card" not in s:
+            cards_html = researcher_cards(slug)
+            if cards_html:
+                s = s.replace('<h2 id="references">', cards_html + '<h2 id="references">', 1)
         # in-article visual before Real-World Applications
         if f"{slug}-detail.svg" not in s:
             fig = (f'<figure class="article-figure"><img src="../assets/images/articles/{slug}-detail.svg" '

@@ -4,7 +4,7 @@ Date: 2026-12-24. Package: plain static HTML/CSS/JS for Cloudflare Pages.
 **Live URL: none yet** — pending the owner's GitHub/Cloudflare account step.
 Expected free address: https://humanity-and-ai.pages.dev (Cloudflare assigns the
 actual subdomain by project name/availability; update canonical base if different).
-**GitHub repository: not created yet** (owner step). Hosting config: Cloudflare
+**GitHub repository:** https://github.com/Haseebahmad2026-eng/humanity-and-ai (files pushed to `main`). Hosting config: Cloudflare
 Pages, framework preset None, build command empty, output directory `/`, free
 HTTPS on pages.dev, auto-deploy on every commit to `main`.
 
@@ -12,21 +12,21 @@ HTTPS on pages.dev, auto-deploy on every commit to `main`.
 
 | # | Check | Result | Method |
 |---|-------|--------|--------|
-| 1 | All pages open | PASS — 51/51 HTML pages returned HTTP 200 | Local static server + fetch every page |
+| 1 | All pages open | PASS — 54/54 HTML pages returned HTTP 200 | Local static server + fetch every page |
 | 2 | Mobile navigation | PASS (code-verified) — hamburger toggles nav, `aria-expanded` | JS inspection + syntax check; not tested on a physical Android phone |
 | 3 | Article search | PASS — index loads, keyword search returns correct hits | Node test against `assets/data/articles.json` + JS inspection |
 | 4 | Category filtering | PASS — filter logic returns correct counts | Node test on index data + chip handler inspection |
 | 5 | External references | PASS with note — 28 unique URLs; most returned 200; IMF, IPCC, OHCHR, WEF returned 403 and Nature 503 to automated requests (bot protection on real, stable landing pages; no 404s) | HTTP fetch of every reference URL |
-| 6 | Images load | PASS — all local SVG assets resolve | Automated link/asset checker (1,643 internal refs) |
-| 7 | Broken internal links | PASS — 0 broken of 1,643 checked | `tools/qa_check.py` |
+| 6 | Images load | PASS — all local SVG assets resolve | Automated link/asset checker (1,776 internal refs) |
+| 7 | Broken internal links | PASS — 0 broken of 1,776 checked | `tools/qa_check.py` |
 | 8 | Duplicate article URLs | PASS — none | `tools/qa_check.py` |
 | 9 | Fabricated references | PASS — only real institutional/journal landing pages; no invented statistics or quotes | Editorial review of sources |
-| 10 | SEO metadata | PASS — 51 unique titles, 51 unique descriptions, 51 unique canonicals; OG/Twitter/JSON-LD present | `tools/qa_check.py` |
-| 11 | Sitemap valid | PASS — valid XML; drafts excluded | XML parse + draft check |
+| 10 | SEO metadata | PASS — 54 unique titles, 54 unique descriptions, 54 unique canonicals; OG/Twitter/JSON-LD present | `tools/qa_check.py` |
+| 11 | Sitemap valid | PASS — valid XML; all 23 published articles included | XML parse + draft check |
 | 12 | robots.txt valid | PASS — User-agent + Sitemap present | `tools/qa_check.py` |
 | 13 | HTTPS | PENDING DEPLOYMENT — free and automatic on pages.dev, cannot verify until live | — |
 | 14 | Android loading | PASS (local) — mobile-first CSS, 640px/900px breakpoints, viewport meta; not tested on the owner's physical phone | CSS inspection + local serve |
-| 15 | Article readability | PASS — sticky TOC, summary box, 11-section structure, ~960–1,100 words each | Editorial review |
+| 15 | Article readability | PASS — sticky TOC, summary box, 11-section structure, ~1,240–1,345 words each, human editorial voice, researcher name cards per cited source | Editorial review |
 | 16 | Publicly accessible | PENDING DEPLOYMENT — not claimed | — |
 
 One defect was found and fixed during QA: `rss.xml` had an unescaped `&` in the
@@ -34,7 +34,7 @@ channel title (invalid XML); fixed in the generator and re-verified.
 
 ## SEO checklist
 
-- [x] Unique title + meta description every page (51/51)
+- [x] Unique title + meta description every page (54/54)
 - [x] Canonical URLs (base https://humanity-and-ai.pages.dev, update if different)
 - [x] Open Graph + Twitter/X cards
 - [x] Article JSON-LD + Breadcrumb JSON-LD; Organization JSON-LD (no fake affiliation)
@@ -95,3 +95,22 @@ Full guide and reusable new-article prompt: see README.md.
   pages, CSS, article SVG, sitemap, robots all HTTP 200.
 - design_upgrade.py re-run idempotent (no diff). Not tested on Asher's
   physical phone; Cloudflare still not live (manual Connect-to-Git pending).
+
+## Human-voice publishing batch (2026-12-24)
+
+All 20 launch articles were rewritten in natural human English (everyday
+scenes, varied rhythm, no AI clichés, no invented statistics/quotes/biography)
+and 3 new articles added: "When the Doctor Is Far Away" (WHO/Stanford/NIST),
+"The Farmer, the Forecast and the Phone" (FAO/IEA/IPCC/OECD), and
+"A Companion That Never Sleeps" (APA/WHO/UNESCO/Stanford). References were
+re-checked live: new WHO/FAO/APA URLs returned HTTP 200; IMF/WEF 403 and
+Nature 503 are bot protection on real pages, no 404s. Every article carries
+benefits, dangers/limitations, opposing viewpoints, evidence-vs-prediction
+separation, its own design theme + topic pictures, and a researcher/
+institution name card (initials avatar, institution, finding, reference link)
+for each of its 4 cited researches — 92 cards, no fake portraits or logos.
+All 23 are published (draft badge and `noindex` removed, included in
+sitemap.xml and rss.xml) on the owner's instruction to keep uploading.
+QA after the batch: 54 pages, 1,776 internal links/assets, 0 broken,
+54 unique titles/descriptions/canonicals — PASS. Cloudflare deployment is
+still pending the owner's GitHub authorization tap; the site is not live yet.

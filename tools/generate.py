@@ -234,10 +234,10 @@ ORG_JSONLD = '<script type="application/ld+json">' + json.dumps({
 
 def homepage():
     featured = [a for a in ARTICLES if a.get("featured")][:3]
-    latest = ARTICLES[:6]
+    latest = sorted(ARTICLES, key=lambda a: (a["pubDate"], a["_file"]), reverse=True)[:6]
     benefits = by_cat("benefits-of-ai") + by_cat("ai-healthcare") + by_cat("ai-education")
     risks = by_cat("risks-dangers-of-ai") + by_cat("ai-ethics-human-rights")
-    world = [a for a in ARTICLES if a["_file"] in ("16-ai-in-developing-countries.html", "14-ai-and-the-global-economy.html", "17-deepfakes-and-the-future-of-truth.html")] or ARTICLES[13:16]
+    world = [a for a in ARTICLES if a["_file"] in ("ai-and-the-future-of-developing-countries.html", "the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html", "deepfakes-and-the-future-of-truth.html")] or ARTICLES[13:16]
     future = by_cat("future-of-civilization")
     trending = ARTICLES[3:9]
     body = f"""
@@ -246,10 +246,10 @@ def homepage():
 <h1>Understanding AI. Protecting Humanity. Exploring Our Future.</h1>
 <p class="lede">Independent research and insights into how artificial intelligence is transforming human civilization.</p>
 <a class="btn" href="research.html">Explore the research</a><a class="btn ghost" href="categories.html">Browse categories</a>
-<div class="hero-stats"><div><strong>{len(CATEGORIES)}</strong>Research categories</div><div><strong>{len(ARTICLES)}</strong>Articles in editorial review</div><div><strong>100%</strong>Sources cited</div></div></div>
+<div class="hero-stats"><div><strong>{len(CATEGORIES)}</strong>Research categories</div><div><strong>{len(PUBLISHED)}</strong>Published articles</div><div><strong>100%</strong>Sources cited</div></div></div>
 <div class="orb">{ORB}</div></div></section>
 <div class="wrap">
-<div class="notice"><strong>Editorial note:</strong> our first {len(ARTICLES)} research articles are currently <em>in editorial review</em>. Draft previews below show each title and summary; full articles are published only after human fact-checking and approval, per our <a href="editorial-policy.html">Editorial Policy</a>.</div>
+<div class="notice"><strong>Editorial note:</strong> {len(PUBLISHED)} research articles are published after human fact-checking and editorial approval; {len(DRAFTS)} remain <em>in editorial review</em> and are labelled as drafts, per our <a href="editorial-policy.html">Editorial Policy</a>.</div>
 <section class="block"><div class="section-head"><h2>Featured Research</h2><a href="research.html">All research →</a></div>{cards(featured,0)}</section>
 {ad_slot()}
 <section class="block"><div class="section-head"><h2>Latest Research</h2><a href="latest.html">Latest articles →</a></div>{cards(latest,0)}</section>
@@ -354,7 +354,7 @@ def category_pages():
         out.append(write(f"categories/{file}.html",
                          head(f"{name} | {SITE_NAME}", intro[:160], f"categories/{file}.html", 1) + body + foot(1)))
     # Categories index
-    items = "".join(f'<article class="card"><img src="assets/images/categories/{c[1]}.svg" alt="Illustration for {esc(c[2])}" loading="lazy" width="640" height="320"><div class="pad"><h3><a href="categories/{c[1]}.html">{esc(c[2])}</a></h3><p>{esc(c[3])}</p><p class="meta">{len(by_cat(c[0]))} article(s) in editorial review</p></div></article>' for c in CATEGORIES)
+    items = "".join(f'<article class="card"><img src="assets/images/categories/{c[1]}.svg" alt="Illustration for {esc(c[2])}" loading="lazy" width="640" height="320"><div class="pad"><h3><a href="categories/{c[1]}.html">{esc(c[2])}</a></h3><p>{esc(c[3])}</p><p class="meta">{len(by_cat(c[0]))} article(s)</p></div></article>' for c in CATEGORIES)
     body = page_head("Categories", "Thirteen research areas covering how artificial intelligence affects humanity, society, science and the future of civilization.",
                      '<a href="index.html">Home</a> › Categories')
     body += f'<div class="wrap"><section class="block"><div class="cat-list">{items}</div></section></div>' + newsletter(0)
@@ -399,7 +399,7 @@ def articles_page():
     chips = '<button class="chip active" data-filter="all">All</button>' + "".join(
         f'<button class="chip" data-filter="{c[0]}">{esc(c[2])}</button>' for c in CATEGORIES)
     featured = [a for a in ARTICLES if a.get("featured")]
-    body = page_head("All Articles", "Every HUMANITY & AI research article. Articles labelled “In editorial review” are drafts awaiting human fact-checking and approval — they are not yet published research.",
+    body = page_head("All Articles", "Every HUMANITY & AI research article, written in plain human language with sources you can check. Anything still labelled “In editorial review” is a draft awaiting approval.",
                      '<a href="index.html">Home</a> › Articles')
     body += f"""<div class="wrap">
 <form action="search.html" method="get" role="search" style="margin:26px 0">
@@ -667,7 +667,7 @@ def main():
     pages = []
     pages.append(write("index.html", homepage()))
     pages.append(research_page()); pages.append(articles_page()); pages.append(search_page())
-    pages.append(listing_page("latest.html", "Latest Articles", "The most recent HUMANITY & AI research, newest first. Drafts are labelled until editorial approval.", ARTICLES))
+    pages.append(listing_page("latest.html", "Latest Articles", "The most recent HUMANITY & AI research, newest first. Drafts are labelled until editorial approval.", sorted(ARTICLES, key=lambda a: (a["pubDate"], a["_file"]), reverse=True)))
     pages.append(listing_page("trending.html", "Trending Articles", "The research readers are exploring most. Drafts are labelled until editorial approval.", ARTICLES[3:12]))
     for fname, (title, desc, body) in POLICIES.items():
         pages.append(simple_page(fname, title, desc, body))

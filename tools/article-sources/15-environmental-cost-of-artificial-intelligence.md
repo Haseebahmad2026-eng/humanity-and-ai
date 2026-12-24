@@ -1,13 +1,13 @@
 ---
 title: "The Environmental Impact of AI"
-subtitle: "Data centres, energy, water, and the search for AI that helps the planet more than it harms it"
+subtitle: "The bill arrives at the family home. So does the heat."
 category: "ai-environment"
 author: "editorial-team"
 pubDate: 2026-12-24
 updatedDate: 2026-12-24
 featuredImage: "/images/categories/ai-environment.svg"
-imageAlt: "Illustration of a data centre beside green landscape representing the environmental impact of AI"
-summary: "AI can support climate research and energy efficiency, but training and running large models also consume electricity, water, and materials. This article explains the environmental impact of AI, the uncertainties in measuring it, and ways to reduce harm."
+imageAlt: "Illustration of a data centre beside green fields representing the environmental impact of AI"
+summary: "A family watching the electricity meter during a heatwave and a data centre drawing power through the night are part of the same story, whether we connect them or not. AI can help forecast storms, balance clean energy and find better materials. It also consumes electricity, water and mined materials at growing scale. This article holds both truths at once and asks what a fair accounting would look like."
 references:
   - title: "International Energy Agency"
     publisher: "IEA"
@@ -30,52 +30,72 @@ seoTitle: "The Environmental Impact of AI | HUMANITY & AI"
 seoDescription: "The environmental impact of AI: energy, water and materials footprint, how it is measured, and how cleaner, more efficient AI can reduce harm."
 tags: ["environment", "climate", "energy", "data centres", "sustainability"]
 featured: false
-draft: true
+draft: false
 ---
 
 ## Introduction
 
-Artificial intelligence is often presented as a tool for solving environmental problems: forecasting extreme weather, optimising energy grids, and discovering cleaner materials. That promise is real, but it is only half of the story. AI also runs on physical infrastructure. Data centres consume electricity and water, chips require mined materials and complex manufacturing, and discarded hardware becomes waste. A serious account of AI and the environment must hold both sides together and ask whether each use is worth its footprint.
+Imagine a family in the worst week of summer, fan turning slowly, everyone doing quiet arithmetic about the electricity bill. Which hours can the cooler run? What can wait until night?
+
+Now picture, far away, a windowless building with nobody inside, drawing power through the same night so millions of people can ask questions, generate pictures and get summaries of things they might have read themselves. AI is often presented as a tool for environmental problems — forecasting storms, balancing grids, finding cleaner materials — and that promise is real. It is also half the story. AI runs on electricity, water, mined materials and manufactured chips, and ends as waste. A serious account asks, of each use, whether it is worth its footprint.
 
 ## Background and Context
 
-The environmental impact of AI comes from several stages. First, hardware must be manufactured, including processors, memory, servers, and cooling systems. Second, models are trained, sometimes using large clusters of computers for extended periods. Third, models are used every day to answer questions, generate images, recommend content, and analyse data; this stage, called inference, can become large when millions of people use a service. Finally, equipment is replaced and disposed of. The footprint depends heavily on where electricity comes from, how efficient the facility is, and how large and frequently used the model is.
+The footprint arrives in stages. Hardware must be made first: processors, memory, servers and cooling, built from materials dug from the ground and processed in energy-hungry factories. Models are then trained, sometimes on large clusters running for extended periods. Then comes everyday use, called inference, when a trained model answers vast numbers of people. Small per use, mostly — until multiplied by a planet's daily demand.
+
+How heavy this is depends on questions rarely in product launches. Where does the electricity come from, a coal plant or a wind farm? How efficient is the facility? How large is the model, and how often is it called on for something trivial?
 
 ## What Does the Research Investigate?
 
-Researchers investigate how much energy and water different AI systems use, how emissions vary by location and time of day, and how hardware manufacturing and disposal add to the total. They study ways to reduce the footprint: smaller and more efficient models, better chips, improved cooling, renewable electricity, and scheduling computing when clean power is available. They also examine rebound effects, where efficiency makes AI cheaper and therefore increases total use. A major challenge is transparency, because companies do not always publish comparable data, making independent comparison difficult.
+Much of this research is measurement, which sounds dull until you realise how contested the numbers are. How much energy and water does a system actually use? How do emissions vary by place and time of day, when the same computation may draw on very different power? What do manufacturing and disposal add beyond the electricity everyone argues about?
+
+Researchers also study shrinking the footprint: smaller models, better chips, improved cooling, renewable electricity, and scheduling heavy computing when clean power is plentiful. They watch for the rebound effect — make something cheaper and more efficient, and people use so much more that total consumption rises anyway. Through all of it runs a transparency problem. Companies do not always publish comparable data, so claims cannot easily be checked.
 
 ## Scientific Evidence
 
-Evidence clearly shows that large-scale computing has a material energy demand and that data-centre growth is a concern for electricity systems, a subject tracked by the International Energy Agency. Exact figures for individual AI models are harder to verify because methods differ and disclosures are incomplete. Training a very large model can be energy-intensive, while a small model running on a phone may use far less. Inference matters because repeated everyday use can add up. It is therefore misleading to assign one environmental cost to all AI. The honest conclusion is that the footprint is significant, growing with demand, and still measured imperfectly.
+Some things are established. Large-scale computing has a material energy demand, and data-centre growth is a genuine concern for electricity systems, a subject the International Energy Agency tracks in its energy analysis. On an already strained grid, a large constant new load is a planning problem affecting prices and reliability, not a rounding error.
+
+Beyond that, precision gets harder. Exact figures for individual models are difficult to verify because methods differ and disclosure is incomplete. Training a very large model can be energy-intensive; a small model on a phone uses far less; inference repeated by millions adds up in ways one demonstration never shows. So a single cost for "AI" is misleading, and anyone offering one neat number should be asked what they counted and left out. The defensible conclusion is less tidy: the footprint is significant, grows with demand, and is measured imperfectly.
 
 ## Benefits for Humanity
 
-AI can help reduce environmental harm when it is applied carefully. Better weather and climate models can improve warnings and planning. AI can help balance electricity grids with variable wind and solar power, detect methane leaks, monitor forests, and reduce waste in farming and industry. Materials research supported by AI may improve batteries and catalysts. These benefits should be assessed honestly: a claimed saving is strongest when it is measured in the real world, not merely predicted by the company selling the system. Used well, AI could be part of climate action rather than an obstacle to it.
+None of this cancels the genuine help. Better weather and climate models improve warnings and planning, saving lives and livelihoods. AI can help balance grids as wind and solar rise and fall through the day, detect methane leaks, monitor forests from satellites, and cut waste in farming and industry by applying water, fertiliser and energy where they are needed. Materials research may improve batteries and catalysts cleaner industry depends on.
+
+The test is accounting. A claimed saving is strongest when measured in the real world — emissions actually avoided, water actually saved — rather than projected by the company selling the system. With that discipline, AI could be part of climate action. As a marketing story attached to growing consumption, it becomes a reason to feel better while using more.
 
 ## Risks and Limitations
 
-The risks include rising electricity demand that competes with homes and public services, water use for cooling in dry regions, mining impacts for critical minerals, and electronic waste from short hardware cycles. If data centres are powered by fossil fuels, emissions can undermine climate goals. There is also a risk of greenwashing, where a company highlights a small efficiency project while total consumption grows. Limitations in data make public debate harder: without standard reporting, citizens and regulators cannot easily judge claims. Local communities may bear costs, such as pressure on water or power prices, while benefits flow elsewhere.
+The risks land in specific places. Rising electricity demand can compete with homes and public services and push up prices for families who never asked for a data centre nearby. Cooling can draw heavily on water, including in dry regions where every litre is argued over. Mining damages land and communities, often far from those enjoying the product. Short hardware cycles create waste recycling struggles to match. If the power is fossil fuel, emissions undermine the climate goals the same companies say they support.
+
+There is also greenwashing: a small, photogenic efficiency project highlighted while total consumption climbs out of frame. Weak data makes that easier, since without standard reporting citizens and regulators cannot judge claims. Notice the pattern. Costs are local and concrete — a water table, a power bill, a mine. Benefits are often distant and abstract.
 
 ## Real-World Applications
 
-Environmental applications of AI include satellite monitoring of deforestation and ice loss, flood and wildfire prediction, smart building controls, industrial energy optimisation, and precision agriculture that targets water and fertiliser. At the same time, everyday applications such as chatbots, image generation, video recommendation, and search summaries create ongoing demand for computing. The contrast matters. A model that helps prevent a flood and a model that generates disposable entertainment should not be judged by the same standard. Policy and design can favour high-value, efficient uses while discouraging wasteful ones.
+Look at actual uses and the contrast sharpens. Satellite monitoring of deforestation and ice, flood and wildfire prediction, controls stopping buildings wasting heat, industrial processes tuned to use less, precision agriculture targeting water instead of spreading it everywhere. These can plausibly earn their footprint.
+
+Then there are the everyday applications: chatbots answering questions nobody needed answered, disposable generated images, video recommendations, summaries layered on search. Individually trivial, collectively a demand that never sleeps. Should a model that helps prevent a flood and one generating a throwaway picture be judged by the same standard? Surely not.
 
 ## Expert Perspectives
 
-Energy and climate experts generally argue that AI growth must be planned within electricity and climate limits, not treated as separate from them. The IPCC provides the wider scientific context: deep emissions cuts are needed across the economy, so new sources of demand require clean supply and efficiency. Technology companies often emphasise renewable-energy purchases and efficiency improvements, while critics ask whether those measures keep pace with total growth and whether reporting is complete. Researchers in sustainable computing argue for measuring full life-cycle impacts, including hardware. These perspectives differ, but they converge on one point: transparency is essential.
+Energy and climate experts generally make a planning argument: AI growth must fit inside electricity and climate limits, not be treated as an exception. The Intergovernmental Panel on Climate Change supplies the context — deep emissions cuts are needed across the economy — so large new demand must be matched by clean supply and efficiency, or the arithmetic does not work.
+
+Technology companies point to renewable purchases and efficiency gains, some of them substantial. Critics ask whether those keep pace with total growth and whether reporting lets outsiders tell. Sustainable-computing researchers add that the full life cycle counts, hardware included, not just the electricity bill. Without comparable published numbers, everyone debates in the dark, and the side holding the data wins by default.
 
 ## Future Implications
 
-The future footprint of AI is uncertain. More efficient chips and models could reduce energy per task, while wider adoption could increase total demand faster than efficiency improves. Data centres may move toward regions with clean power and available water, raising questions about fairness and local consent. Regulation could require standard disclosure of energy, water, and emissions, and public procurement could favour efficient systems. Predictions should be treated cautiously because they depend on technology, prices, and policy. The direction is not fixed; it will be shaped by choices made by companies, governments, and users.
+What happens next is uncertain, and forecasts both ways deserve care. Efficient chips and models could cut energy per task considerably. Wider adoption could outrun those gains, as the rebound effect suggests. Both can be true at once; the question is which is faster.
+
+Data centres may move toward clean power and available water, raising questions about local consent and who benefits from hosting them. Regulation could require standard disclosure of energy, water and emissions, and public buying could favour efficient systems, shifting what companies bother to build. The Stanford AI Index Report and OECD policy work track how fast this sector moves — a reminder that slow rules will govern a technology already moved on. It will be shaped by companies, governments, and by the rest of us deciding what is worth asking a machine to do.
 
 ## Conclusion
 
-AI is neither automatically green nor automatically destructive. Its environmental cost depends on scale, energy source, hardware, and purpose, while its benefits depend on measured real-world savings. The responsible path is to demand transparent reporting, power computing with clean energy, design efficient models, extend hardware life, and prioritise uses that genuinely help people and the planet. Intelligence, human or artificial, should include respect for the physical world that sustains it.
+Back to the family and the fan. Their arithmetic is careful because the cost is visible. AI's cost is mostly invisible to its users, and that, more than any villainy, is why it grows unchecked.
+
+AI is neither automatically green nor automatically destructive. Its cost depends on scale, energy source, hardware and purpose; its benefit on savings measured honestly. The responsible path is not mysterious: transparent reporting, clean power, efficient models, longer hardware life, and priority for uses that genuinely help. Intelligence, human or artificial, ought to include respect for the physical world sustaining it.
 
 ## References
 
-- International Energy Agency — [https://www.iea.org/](https://www.iea.org/)
-- Intergovernmental Panel on Climate Change — [https://www.ipcc.ch/](https://www.ipcc.ch/)
-- Stanford AI Index Report — [https://aiindex.stanford.edu/report/](https://aiindex.stanford.edu/report/)
-- OECD AI Policy Observatory — [https://oecd.ai/](https://oecd.ai/)
+- IEA, International Energy Agency — [https://www.iea.org/](https://www.iea.org/)
+- IPCC, Intergovernmental Panel on Climate Change — [https://www.ipcc.ch/](https://www.ipcc.ch/)
+- Stanford Institute for Human-Centered AI, AI Index Report — [https://aiindex.stanford.edu/report/](https://aiindex.stanford.edu/report/)
+- OECD, OECD AI Policy Observatory — [https://oecd.ai/](https://oecd.ai/)

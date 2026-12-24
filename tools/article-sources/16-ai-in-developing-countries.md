@@ -1,13 +1,13 @@
 ---
 title: "AI and the Future of Developing Countries"
-subtitle: "How artificial intelligence could widen opportunity — or widen inequality — where resources are scarce"
+subtitle: "A student with a borrowed phone, a farmer watching the sky — what AI can and cannot do where money and power are short"
 category: "ai-economy"
 author: "editorial-team"
 pubDate: 2026-12-24
 updatedDate: 2026-12-24
 featuredImage: "/images/categories/ai-economy.svg"
 imageAlt: "Illustration of people in a developing country using phones and computers connected to artificial intelligence services"
-summary: "Artificial intelligence offers developing countries new tools for health, education, farming, and public services, with large consequences for their future. Whether it reduces inequality depends on access, skills, local data, and fair governance."
+summary: "For a village student or a small clinic, AI is not an abstract debate. It is a tool that might help with lessons, crops and care — if there is power, a signal, and someone local who can say when it is wrong."
 references:
   - title: "World Bank"
     publisher: "World Bank"
@@ -30,66 +30,68 @@ seoTitle: "AI and the Future of Developing Countries | HUMANITY & AI"
 seoDescription: "AI and the future of developing countries: health, education and farming, and why access, skills and governance decide who benefits."
 tags: ["developing countries", "inequality", "development", "access", "global south"]
 featured: false
-draft: true
+draft: false
 ---
 
 ## Introduction
 
-Artificial intelligence is often discussed as a technology of wealthy countries, large companies, and advanced universities. Yet its effects will be felt everywhere. For developing countries, AI presents a double possibility. It could help deliver better healthcare, education, farming advice, and public services where trained professionals and infrastructure are scarce. It could also deepen inequality if the benefits flow mainly to people and places that already have internet access, electricity, money, and technical skills.
+Imagine a student in a village, doing homework by the light of a phone screen because the electricity has gone again. The phone is shared. The data bundle is nearly finished. She asks an AI assistant to explain a maths problem in her own language, and it answers — clearly, patiently, at an hour when no teacher is available.
 
-The central question is not simply whether AI works in a laboratory. It is whether it works for a farmer with a basic phone, a clinic with unreliable power, a student learning in a local language, or a small business far from a capital city. This article explores the promise, the evidence, and the limits.
+That scene is why this matters — and why we should be careful. The tool that helps her tonight may answer wrongly tomorrow, in a language it barely understands, with nobody nearby able to tell. Both things can be true at once.
 
 ## Background and Context
 
-Developing countries differ widely. Some have large technology sectors and young, connected populations. Others face limited broadband, low incomes, and shortages of specialists. Treating them as one group can hide important differences. Still, several shared challenges shape how AI is adopted.
+"Developing countries" is a lazy label, and we use it here only because it is the common one. It covers places with large technology sectors and young, connected cities, and places where a clinic may not have reliable power. Lumping them together hides more than it reveals.
 
-First, infrastructure matters. AI services usually depend on devices, electricity, data, and connectivity, even when the final tool looks simple. Second, language matters. Many AI systems perform best in widely used languages because more training material exists for them. People who speak less-resourced languages may receive poorer results. Third, institutions matter. Schools, hospitals, courts, and government agencies need staff, budgets, and clear rules to use new tools safely.
+Still, some pressures repeat. Infrastructure first, unglamorous as it is: affordable devices, electricity that stays on, a signal beyond the main road. Then language. AI is strongest in widely used languages, where the training material is; speak one with little written material online and answers get thinner, sometimes plainly wrong. Then institutions — schools, hospitals, local offices — which need staff and budgets before clever software can help. A tool dropped into a system with no one to maintain it becomes one more broken thing.
 
 ## What Does the Research Investigate?
 
-Research on AI and the future of developing countries asks practical questions. Can a model trained elsewhere work with local diseases, crops, weather, languages, and customs? Does a tool save time or money for frontline workers? Who is included in the data, and who is missing? What happens when the system is wrong?
+The honest research questions are practical, almost stubbornly so. Does a model built far away still work with local crops, local diseases, local weather, local words for things? Does it actually save a nurse or a teacher time, or does it add another screen to check? Who is in the data, and who was never counted? And the question people forget until it matters: what happens when the system is wrong, and who can the affected person complain to?
 
-Researchers also study economic effects. AI might create new jobs in data work, software, and services, while automating some existing tasks. The balance is uncertain and will vary by country and sector. Another line of research examines dependence: if key models, cloud services, and platforms are controlled abroad, local governments and businesses may have limited power over prices, data, and decisions.
+A second set of questions concerns money and power. AI may create work and quietly remove other work; which effect wins is genuinely unsettled. And who owns the models and platforms? If all of that sits abroad, a government or small business may have little say over prices, its own data, or decisions affecting its people.
 
 ## Scientific Evidence
 
-Evidence is growing but uneven. Studies and pilot projects suggest AI can assist with tasks such as reading medical images, predicting crop problems, translating text, tutoring students, and forecasting floods or disease outbreaks. However, many projects are small, short, or tested in conditions unlike everyday life. A successful pilot does not guarantee success at national scale.
+Here we should separate what we know from what we hope. Pilot projects and studies suggest AI can assist with reading medical images, flagging crop problems, translating text, tutoring students, and warning about floods or disease outbreaks. That is real, and it is encouraging.
 
-The Stanford AI Index and OECD policy work highlight continuing gaps in computing power, investment, research capacity, and data between countries. That does not mean developing countries are passive recipients. Universities, startups, and public agencies in many regions are building local-language tools and adapting models to local needs. The evidence supports cautious optimism, not certainty.
+But a pilot is not a country. Many projects are small, short, and propped up by support that vanishes when funding ends. A tool that works in a connected hospital may fail in a rural clinic for reasons unrelated to the model: no power, no one trained to use it. The Stanford AI Index and OECD work keep pointing to uneven computing power, investment, research capacity and data. That is evidence, not pessimism. Nor are people in poorer countries merely waiting to receive technology — universities, startups and public agencies in many regions build local-language tools with far less money than counterparts elsewhere.
 
 ## Benefits for Humanity
 
-The most hopeful uses address scarcity. In healthcare, AI could help health workers prioritise patients, interpret images, or reach remote communities through phone-based support, while human clinicians remain responsible for care. In education, tutoring and translation tools could give students practice and explanations in languages they understand, especially where teachers are stretched.
+The strongest case for AI in these settings is scarcity. Where there are too few doctors, a tool that helps a health worker sort urgent cases, look at an image, or reach a remote family by phone could matter a great deal — as long as a human clinician stays responsible for the care. Where one teacher faces a crowded classroom, tutoring and translation tools can give students practice in a language they actually speak at home.
 
-In agriculture, advice based on weather, soil, pests, and market information could help farmers make timely decisions. In public services, AI could help translate documents, answer routine questions, detect infrastructure problems, or plan disaster responses. For small businesses, affordable tools for bookkeeping, marketing, and customer communication could lower barriers.
+Think of a farmer deciding whether to spray, sell, or wait: advice combining weather, pests and market prices, in plain words and in time, could protect a season's income. Or a shopkeeper who could never afford an accountant, helped with bookkeeping and customer messages. None of this is magic. It is assistance arriving where assistance has been thin.
 
 ## Risks and Limitations
 
-The risks are serious. If AI systems are trained on biased or incomplete data, they can discriminate in lending, hiring, policing, or access to services. Surveillance tools can threaten privacy and free expression, particularly where legal protections are weak. Automated decisions may be hard to challenge if people do not know a system was used or cannot reach a human reviewer.
+Now the other side, because it is not small. A system trained on biased or incomplete data can discriminate — in lending, in hiring, in policing, in who gets a service and who gets turned away. And discrimination by software has a particular cruelty: there is often no person to argue with. If you do not know a machine judged you, how do you appeal?
 
-There are also economic risks. Automation could reduce demand for some routine jobs before new opportunities appear. Dependence on foreign platforms could send money and data abroad while leaving local firms as low-paid suppliers. Energy and water use by large data centres can strain local resources, although the scale varies by facility and energy source.
+Surveillance is a sharper danger where legal protections are weak; tools sold as safety can be turned on journalists, minorities and critics. Automation may cut routine work before new work appears, and dependence on foreign platforms can send money and data abroad while local people do low-paid data work. Large data centres use energy and water where both are already contested. Skeptics have a point: a country can pay for AI twice — in fees, and in lost control.
 
 ## Real-World Applications
 
-Real applications tend to be narrow and practical. Examples include chatbots that answer health or agricultural questions, speech tools for local languages, satellite and weather analysis for flood warning, and software that helps officials process forms. Some universities use AI to support research translation and literature searches. Some businesses use it for customer support and inventory planning.
+In practice, uses that hold up are narrow: a chatbot answering farming questions, speech tools for a local language, weather analysis feeding a flood warning, software helping an official through a pile of forms.
 
-The strongest projects usually combine technology with human support. A farming app, for example, is more useful when extension workers can explain advice, verify local conditions, and hear feedback. A school tool works better when teachers can see where students struggle and adapt lessons. Technology alone rarely changes a system.
+The pattern: technology works best with a human wrapped around it — an extension worker checking advice against the actual field, a teacher seeing where students are stuck. We relearn this with every technology; AI will not exempt us.
 
 ## Expert Perspectives
 
-Development experts generally argue that AI policy should start with people's needs rather than with the technology. UNESCO's ethics recommendation emphasises human rights, inclusion, transparency, and accountability. OECD discussions stress trustworthy AI, skills, and international cooperation. World Bank work on digital development underlines that connectivity, affordability, and institutions shape who benefits.
+People who work in development tend to start from the problem, not the product. UNESCO's ethics recommendation puts human rights, inclusion, transparency and accountability at the centre. OECD discussions stress trustworthy systems, skills, and cooperation between countries. The World Bank's digital development work keeps returning to basics: connectivity, affordability, and institutions decide who benefits.
+
+Underneath, experts disagree. Optimists say AI lets poorer countries skip stages, as mobile phones skipped landlines. Critics reply that phones were cheap and simple, while advanced AI depends on expensive computing few countries control — so the gap could widen. Both have some evidence. Anyone calling the answer obvious is selling something.
 
 ## Future Implications
 
-This section is a prediction, not a certainty. AI may become cheaper and more available in local languages, which could broaden access. Smaller models that run on phones may help where connectivity is poor. At the same time, the most powerful systems may remain concentrated among a few companies and countries, increasing bargaining gaps.
+What follows is prediction, and we should label it as such. AI will probably get cheaper and better in more languages. Smaller models that run on a phone could help where the signal is poor. That would be good news for our student with the shared phone.
 
-Countries that invest in education, research, data protection, competition, and public infrastructure will likely have more choices. Those that rely only on imported systems may still gain useful services, but with less control. Regional cooperation could help smaller countries share computing resources, language data, and negotiating power.
+But the most powerful systems may stay concentrated in a few companies and a few countries, and that concentration is a bargaining problem, not just a technical one. Countries that invest in education, research, data protection and competition will likely have more choices. Countries that only import finished systems may still get useful services, but on someone else's terms. Regional cooperation — sharing computing, language data and negotiating strength — is one plausible way smaller countries avoid facing that alone.
 
 ## Conclusion
 
-AI's role in the future of developing countries is neither a magic solution nor an inevitable threat. It is a set of tools whose value depends on access, local knowledge, skills, institutions, and rights. The best question is not, “How quickly can we adopt AI?” but, “Which problem are we solving, for whom, at what cost, and with what safeguards?”
+So, is AI good or bad for developing countries? We think that is the wrong question, and it produces wrong answers. The better questions are smaller and harder. Which problem are we solving? For whom? At what cost? Who checks the answers, and who can say no?
 
-If developing countries help shape the technology — through local languages, data, research, and policy — AI could support more inclusive development. If they are treated only as markets or data sources, inequality may grow. The choice is social and political as much as technical.
+If people in these countries help shape the technology — their languages in the data, their researchers in the room, their laws setting the limits — AI could support a fairer kind of development. If they are treated only as markets to sell to and data to collect, inequality will grow and we will call it progress. The student with the phone deserves the first version. Whether she gets it is a social and political choice, not a technical inevitability.
 
 ## References
 
