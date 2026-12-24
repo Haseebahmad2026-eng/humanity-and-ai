@@ -189,3 +189,21 @@ Expected free address: **https://humanity-and-ai.pages.dev** — Cloudflare assi
 actual subdomain from the project name and its availability. If Cloudflare assigns a
 different name, update the canonical/sitemap base everywhere (search-and-replace
 `https://humanity-and-ai.pages.dev`, or edit `SITE_URL` in `tools/generate.py` and regenerate).
+
+## Design system (professional upgrade, 2026-12-24)
+
+- Fonts: Fraunces (display serif) + Inter (body/UI) via Google Fonts with
+  Georgia/system fallbacks and `display=swap` for fast loading.
+- Every article has its own design treatment — accent colour, hero pattern
+  (orbit/gridlines/dots/rays/waves/diagonal/glow/minimal), layout variant
+  (classic/reverse/centered/wide), editorial-lens callouts
+  (evidence / limitations / opposing viewpoints), pull quote and drop cap —
+  implemented with body theme classes + CSS variables in
+  `assets/css/style.css`, not separate stylesheets.
+- Each article has a unique topic-matching featured illustration plus an
+  in-article detail visual in `assets/images/articles/` (original local SVG
+  artwork, descriptive alt text, lazy loading; illustrations only, never
+  presented as research evidence). Homepage/category cards and
+  `assets/data/articles.json` use these images.
+- Re-apply/extend with `python3 tools/design_upgrade.py` (idempotent), then
+  run `python3 tools/qa_check.py` before publishing.

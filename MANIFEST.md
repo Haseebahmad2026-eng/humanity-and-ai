@@ -4,36 +4,76 @@ Every file in the package, with purpose and size.
 
 | File | Purpose | Size (bytes) |
 |---|---|---:|
-| `404.html` | Site page | 3814 |
+| `404.html` | Site page | 4125 |
 | `MANIFEST.md` | This manifest | 7859 |
 | `QA-REPORT.md` | QA audit report | 4959 |
 | `README.md` | Deployment + publishing guide | 10821 |
 | `SEO-GUIDE.md` | SEO/Search Console guide | 3411 |
 | `_headers` | Cloudflare security headers | 414 |
-| `about.html` | Site page | 5582 |
-| `articles/ai-and-humanity.html` | Article page (draft, in editorial review) | 18655 |
-| `articles/ai-and-jobs.html` | Article page (draft, in editorial review) | 19995 |
-| `articles/ai-and-personal-privacy.html` | Article page (draft, in editorial review) | 18117 |
-| `articles/ai-and-the-future-of-developing-countries.html` | Article page (draft, in editorial review) | 18663 |
-| `articles/ai-and-the-future-of-human-relationships.html` | Article page (draft, in editorial review) | 17938 |
-| `articles/ai-and-the-global-economy.html` | Article page (draft, in editorial review) | 17526 |
-| `articles/ai-ethics-and-human-rights.html` | Article page (draft, in editorial review) | 17943 |
-| `articles/ai-in-education.html` | Article page (draft, in editorial review) | 17643 |
-| `articles/ai-in-everyday-life.html` | Article page (draft, in editorial review) | 17757 |
-| `articles/ai-in-healthcare.html` | Article page (draft, in editorial review) | 20683 |
-| `articles/ai-risks.html` | Article page (draft, in editorial review) | 18642 |
-| `articles/ai-vs-human-intelligence.html` | Article page (draft, in editorial review) | 17964 |
-| `articles/benefits-of-ai-for-humanity.html` | Article page (draft, in editorial review) | 20007 |
-| `articles/can-humanity-control-advanced-ai.html` | Article page (draft, in editorial review) | 18414 |
-| `articles/can-machines-understand-human-emotions.html` | Article page (draft, in editorial review) | 18625 |
-| `articles/deepfakes-and-the-future-of-truth.html` | Article page (draft, in editorial review) | 19927 |
-| `articles/how-ai-is-accelerating-scientific-discoveries.html` | Article page (draft, in editorial review) | 18237 |
-| `articles/the-environmental-impact-of-ai.html` | Article page (draft, in editorial review) | 19183 |
-| `articles/the-impact-of-ai-on-children-s-development.html` | Article page (draft, in editorial review) | 18220 |
-| `articles/what-could-human-life-look-like-in-2050.html` | Article page (draft, in editorial review) | 20075 |
-| `articles.html` | Site page | 25982 |
-| `assets/css/style.css` | Global responsive stylesheet | 8054 |
-| `assets/data/articles.json` | Article index for search/filter/latest/featured | 20016 |
+| `about.html` | Site page | 5893 |
+| `articles/ai-and-humanity.html` | Article page (draft, in editorial review) | 20390 |
+| `articles/ai-and-jobs.html` | Article page (draft, in editorial review) | 21727 |
+| `articles/ai-and-personal-privacy.html` | Article page (draft, in editorial review) | 19879 |
+| `articles/ai-and-the-future-of-developing-countries.html` | Article page (draft, in editorial review) | 20518 |
+| `articles/ai-and-the-future-of-human-relationships.html` | Article page (draft, in editorial review) | 19746 |
+| `articles/ai-and-the-global-economy.html` | Article page (draft, in editorial review) | 19327 |
+| `articles/ai-ethics-and-human-rights.html` | Article page (draft, in editorial review) | 19693 |
+| `articles/ai-in-education.html` | Article page (draft, in editorial review) | 19421 |
+| `articles/ai-in-everyday-life.html` | Article page (draft, in editorial review) | 19490 |
+| `articles/ai-in-healthcare.html` | Article page (draft, in editorial review) | 22400 |
+| `articles/ai-risks.html` | Article page (draft, in editorial review) | 20413 |
+| `articles/ai-vs-human-intelligence.html` | Article page (draft, in editorial review) | 19749 |
+| `articles/benefits-of-ai-for-humanity.html` | Article page (draft, in editorial review) | 21737 |
+| `articles/can-humanity-control-advanced-ai.html` | Article page (draft, in editorial review) | 20146 |
+| `articles/can-machines-understand-human-emotions.html` | Article page (draft, in editorial review) | 20438 |
+| `articles/deepfakes-and-the-future-of-truth.html` | Article page (draft, in editorial review) | 21703 |
+| `articles/how-ai-is-accelerating-scientific-discoveries.html` | Article page (draft, in editorial review) | 20177 |
+| `articles/the-environmental-impact-of-ai.html` | Article page (draft, in editorial review) | 20971 |
+| `articles/the-impact-of-ai-on-children-s-development.html` | Article page (draft, in editorial review) | 20090 |
+| `articles/what-could-human-life-look-like-in-2050.html` | Article page (draft, in editorial review) | 21801 |
+| `articles.html` | Site page | 27062 |
+| `assets/css/style.css` | Global responsive stylesheet | 18103 |
+| `assets/data/articles.json` | Article index for search/filter/latest/featured | 20378 |
+| `assets/images/articles/ai-and-humanity-detail.svg` | Article illustration (SVG, original) | 1750 |
+| `assets/images/articles/ai-and-humanity.svg` | Article illustration (SVG, original) | 2161 |
+| `assets/images/articles/ai-and-jobs-detail.svg` | Article illustration (SVG, original) | 1678 |
+| `assets/images/articles/ai-and-jobs.svg` | Article illustration (SVG, original) | 2089 |
+| `assets/images/articles/ai-and-personal-privacy-detail.svg` | Article illustration (SVG, original) | 1754 |
+| `assets/images/articles/ai-and-personal-privacy.svg` | Article illustration (SVG, original) | 2165 |
+| `assets/images/articles/ai-and-the-future-of-developing-countries-detail.svg` | Article illustration (SVG, original) | 1700 |
+| `assets/images/articles/ai-and-the-future-of-developing-countries.svg` | Article illustration (SVG, original) | 2111 |
+| `assets/images/articles/ai-and-the-future-of-human-relationships-detail.svg` | Article illustration (SVG, original) | 1939 |
+| `assets/images/articles/ai-and-the-future-of-human-relationships.svg` | Article illustration (SVG, original) | 2350 |
+| `assets/images/articles/ai-and-the-global-economy-detail.svg` | Article illustration (SVG, original) | 1651 |
+| `assets/images/articles/ai-and-the-global-economy.svg` | Article illustration (SVG, original) | 2062 |
+| `assets/images/articles/ai-ethics-and-human-rights-detail.svg` | Article illustration (SVG, original) | 1653 |
+| `assets/images/articles/ai-ethics-and-human-rights.svg` | Article illustration (SVG, original) | 2064 |
+| `assets/images/articles/ai-in-education-detail.svg` | Article illustration (SVG, original) | 1676 |
+| `assets/images/articles/ai-in-education.svg` | Article illustration (SVG, original) | 2087 |
+| `assets/images/articles/ai-in-everyday-life-detail.svg` | Article illustration (SVG, original) | 1768 |
+| `assets/images/articles/ai-in-everyday-life.svg` | Article illustration (SVG, original) | 2179 |
+| `assets/images/articles/ai-in-healthcare-detail.svg` | Article illustration (SVG, original) | 1631 |
+| `assets/images/articles/ai-in-healthcare.svg` | Article illustration (SVG, original) | 2042 |
+| `assets/images/articles/ai-risks-detail.svg` | Article illustration (SVG, original) | 1585 |
+| `assets/images/articles/ai-risks.svg` | Article illustration (SVG, original) | 1996 |
+| `assets/images/articles/ai-vs-human-intelligence-detail.svg` | Article illustration (SVG, original) | 1889 |
+| `assets/images/articles/ai-vs-human-intelligence.svg` | Article illustration (SVG, original) | 2300 |
+| `assets/images/articles/benefits-of-ai-for-humanity-detail.svg` | Article illustration (SVG, original) | 1663 |
+| `assets/images/articles/benefits-of-ai-for-humanity.svg` | Article illustration (SVG, original) | 2074 |
+| `assets/images/articles/can-humanity-control-advanced-ai-detail.svg` | Article illustration (SVG, original) | 1760 |
+| `assets/images/articles/can-humanity-control-advanced-ai.svg` | Article illustration (SVG, original) | 2171 |
+| `assets/images/articles/can-machines-understand-human-emotions-detail.svg` | Article illustration (SVG, original) | 1776 |
+| `assets/images/articles/can-machines-understand-human-emotions.svg` | Article illustration (SVG, original) | 2187 |
+| `assets/images/articles/deepfakes-and-the-future-of-truth-detail.svg` | Article illustration (SVG, original) | 1846 |
+| `assets/images/articles/deepfakes-and-the-future-of-truth.svg` | Article illustration (SVG, original) | 2257 |
+| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries-detail.svg` | Article illustration (SVG, original) | 1912 |
+| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg` | Article illustration (SVG, original) | 2323 |
+| `assets/images/articles/the-environmental-impact-of-ai-detail.svg` | Article illustration (SVG, original) | 1704 |
+| `assets/images/articles/the-environmental-impact-of-ai.svg` | Article illustration (SVG, original) | 2115 |
+| `assets/images/articles/the-impact-of-ai-on-children-s-development-detail.svg` | Article illustration (SVG, original) | 2018 |
+| `assets/images/articles/the-impact-of-ai-on-children-s-development.svg` | Article illustration (SVG, original) | 2429 |
+| `assets/images/articles/what-could-human-life-look-like-in-2050-detail.svg` | Article illustration (SVG, original) | 1859 |
+| `assets/images/articles/what-could-human-life-look-like-in-2050.svg` | Article illustration (SVG, original) | 2270 |
 | `assets/images/categories/benefits.svg` | Category illustration (SVG) | 1243 |
 | `assets/images/categories/economy.svg` | Category illustration (SVG) | 1205 |
 | `assets/images/categories/education.svg` | Category illustration (SVG) | 1203 |
@@ -50,39 +90,39 @@ Every file in the package, with purpose and size.
 | `assets/images/favicon.svg` | Site image (SVG) | 411 |
 | `assets/images/og-cover.svg` | Site image (SVG) | 1228 |
 | `assets/js/main.js` | Menu, search, filters, forms, optional GA/AdSense config | 5427 |
-| `authors/asher.html` | Author page | 4660 |
-| `authors/editorial-team.html` | Author page | 21627 |
-| `authors/index.html` | Author page | 4769 |
-| `categories/benefits.html` | Category page | 6377 |
-| `categories/economy.html` | Category page | 6949 |
-| `categories/education.html` | Category page | 7112 |
-| `categories/environment.html` | Category page | 6228 |
-| `categories/ethics.html` | Category page | 6987 |
-| `categories/future.html` | Category page | 6221 |
-| `categories/healthcare.html` | Category page | 6284 |
-| `categories/humanity.html` | Category page | 7129 |
-| `categories/jobs.html` | Category page | 6233 |
-| `categories/news.html` | Category page | 6199 |
-| `categories/psychology.html` | Category page | 7276 |
-| `categories/risks.html` | Category page | 7225 |
-| `categories/science.html` | Category page | 7219 |
-| `categories.html` | Site page | 10187 |
-| `contact.html` | Site page | 4867 |
-| `disclaimer.html` | Site page | 4487 |
-| `editorial-policy.html` | Site page | 5369 |
-| `fact-checking-policy.html` | Site page | 4648 |
-| `index.html` | Homepage | 33126 |
-| `latest.html` | Site page | 21679 |
-| `privacy-policy.html` | Site page | 4617 |
-| `research.html` | Site page | 13519 |
+| `authors/asher.html` | Author page | 4971 |
+| `authors/editorial-team.html` | Author page | 22630 |
+| `authors/index.html` | Author page | 5080 |
+| `categories/benefits.html` | Category page | 6705 |
+| `categories/economy.html` | Category page | 7338 |
+| `categories/education.html` | Category page | 7526 |
+| `categories/environment.html` | Category page | 6579 |
+| `categories/ethics.html` | Category page | 7358 |
+| `categories/future.html` | Category page | 6559 |
+| `categories/healthcare.html` | Category page | 6602 |
+| `categories/humanity.html` | Category page | 7474 |
+| `categories/jobs.html` | Category page | 6554 |
+| `categories/news.html` | Category page | 6550 |
+| `categories/psychology.html` | Category page | 7668 |
+| `categories/risks.html` | Category page | 7587 |
+| `categories/science.html` | Category page | 7674 |
+| `categories.html` | Site page | 10498 |
+| `contact.html` | Site page | 5178 |
+| `disclaimer.html` | Site page | 4798 |
+| `editorial-policy.html` | Site page | 5680 |
+| `fact-checking-policy.html` | Site page | 4959 |
+| `index.html` | Homepage | 34221 |
+| `latest.html` | Site page | 22682 |
+| `privacy-policy.html` | Site page | 4928 |
+| `research.html` | Site page | 13973 |
 | `robots.txt` | Crawler rules | 79 |
 | `rss.xml` | RSS feed | 703 |
-| `search.html` | Site page | 4028 |
+| `search.html` | Site page | 4339 |
 | `sitemap.xml` | XML sitemap | 4144 |
 | `templates/article-source-template.md` | Reusable template | 1067 |
-| `templates/article-template.html` | Reusable template | 2894 |
-| `templates/category-template.html` | Reusable template | 1094 |
-| `terms.html` | Site page | 4415 |
+| `templates/article-template.html` | Reusable template | 3205 |
+| `templates/category-template.html` | Reusable template | 1405 |
+| `terms.html` | Site page | 4726 |
 | `tools/article-sources/01-how-ai-is-changing-human-civilization.md` | Article Markdown source (draft) | 9525 |
 | `tools/article-sources/02-can-ai-improve-quality-of-human-life.md` | Article Markdown source (draft) | 9219 |
 | `tools/article-sources/03-hidden-dangers-of-artificial-intelligence.md` | Article Markdown source (draft) | 9643 |
@@ -103,6 +143,7 @@ Every file in the package, with purpose and size.
 | `tools/article-sources/18-can-humanity-control-superintelligent-ai.md` | Article Markdown source (draft) | 8980 |
 | `tools/article-sources/19-artificial-intelligence-and-human-rights.md` | Article Markdown source (draft) | 8833 |
 | `tools/article-sources/20-what-will-human-life-look-like-in-2050.md` | Article Markdown source (draft) | 9150 |
+| `tools/design_upgrade.py` | Per-article design + image generator (idempotent) | 16128 |
 | `tools/generate.py` | Optional static generator | 50616 |
 | `tools/qa_check.py` | Automated QA checker | 4849 |
-| `trending.html` | Site page | 12540 |
+| `trending.html` | Site page | 13196 |

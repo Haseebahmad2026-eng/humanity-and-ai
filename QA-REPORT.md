@@ -70,3 +70,13 @@ No admin panel in the static site. New article = article HTML (from
 category/articles listing card; add sitemap/RSS entries only after approval.
 Upload changed files to GitHub; Cloudflare auto-deploys on commit to `main`.
 Full guide and reusable new-article prompt: see README.md.
+
+## Design upgrade QA (2026-12-24)
+- Per-article themes: 20/20 distinct body theme classes verified.
+- Article images: 40 original SVGs (featured + detail per article), all
+  valid XML, descriptive alt text, in-article visuals lazy-loaded.
+- qa_check.py after upgrade: PASS (51 pages, 1,663 internal links/assets,
+  51 unique titles/descriptions/canonicals, 20 drafts labelled/noindex).
+- Local serve spot-check: homepage, sample articles, CSS and article SVG
+  returned HTTP 200. Not yet tested on Asher's physical Android phone;
+  Cloudflare deployment still pending manual Connect-to-Git (not live).
