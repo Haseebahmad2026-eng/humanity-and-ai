@@ -207,3 +207,18 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
   `assets/data/articles.json` use these images.
 - Re-apply/extend with `python3 tools/design_upgrade.py` (idempotent), then
   run `python3 tools/qa_check.py` before publishing.
+
+## Colour grading (2026-12-24)
+
+- Cinematic editorial grade across all 51 pages: deep navy `#0B1220`
+  shadows with vignette heroes, warm paper `#F6F4EF` background, warm-white
+  surfaces, refined blue accent `#2456C8`, gold `#C9A227` highlights
+  (eyebrows, logo accent, rules, footer/hero hairlines, featured-image frames).
+- The 20 per-article themes and 13 category accents were muted into one
+  saturation/lightness family so articles stay distinct but harmonised;
+  values live in `tools/design_upgrade.py` THEMES (re-running it regenerates
+  the graded SVG artwork with gold rule and warmer navy gradient).
+- Imagery shares one CSS grade (`--grade`: saturation/contrast/warmth) on
+  card, featured and in-article images, with a gentle hover lift on cards.
+- Text contrast audited WCAG AA: all body/UI pairs >= 4.5:1 (worst
+  per-article theme text pair 5.13:1; body text 14:1 on paper).

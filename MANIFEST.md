@@ -5,9 +5,9 @@ Every file in the package, with purpose and size.
 | File | Purpose | Size (bytes) |
 |---|---|---:|
 | `404.html` | Site page | 4125 |
-| `MANIFEST.md` | This manifest | 7859 |
-| `QA-REPORT.md` | QA audit report | 4959 |
-| `README.md` | Deployment + publishing guide | 10821 |
+| `MANIFEST.md` | This manifest | 12388 |
+| `QA-REPORT.md` | QA audit report | 6495 |
+| `README.md` | Deployment + publishing guide | 12767 |
 | `SEO-GUIDE.md` | SEO/Search Console guide | 3411 |
 | `_headers` | Cloudflare security headers | 414 |
 | `about.html` | Site page | 5893 |
@@ -32,48 +32,48 @@ Every file in the package, with purpose and size.
 | `articles/the-impact-of-ai-on-children-s-development.html` | Article page (draft, in editorial review) | 20090 |
 | `articles/what-could-human-life-look-like-in-2050.html` | Article page (draft, in editorial review) | 21801 |
 | `articles.html` | Site page | 27062 |
-| `assets/css/style.css` | Global responsive stylesheet | 18103 |
+| `assets/css/style.css` | Global responsive stylesheet | 20294 |
 | `assets/data/articles.json` | Article index for search/filter/latest/featured | 20378 |
-| `assets/images/articles/ai-and-humanity-detail.svg` | Article illustration (SVG, original) | 1750 |
-| `assets/images/articles/ai-and-humanity.svg` | Article illustration (SVG, original) | 2161 |
-| `assets/images/articles/ai-and-jobs-detail.svg` | Article illustration (SVG, original) | 1678 |
-| `assets/images/articles/ai-and-jobs.svg` | Article illustration (SVG, original) | 2089 |
-| `assets/images/articles/ai-and-personal-privacy-detail.svg` | Article illustration (SVG, original) | 1754 |
-| `assets/images/articles/ai-and-personal-privacy.svg` | Article illustration (SVG, original) | 2165 |
-| `assets/images/articles/ai-and-the-future-of-developing-countries-detail.svg` | Article illustration (SVG, original) | 1700 |
-| `assets/images/articles/ai-and-the-future-of-developing-countries.svg` | Article illustration (SVG, original) | 2111 |
-| `assets/images/articles/ai-and-the-future-of-human-relationships-detail.svg` | Article illustration (SVG, original) | 1939 |
-| `assets/images/articles/ai-and-the-future-of-human-relationships.svg` | Article illustration (SVG, original) | 2350 |
-| `assets/images/articles/ai-and-the-global-economy-detail.svg` | Article illustration (SVG, original) | 1651 |
-| `assets/images/articles/ai-and-the-global-economy.svg` | Article illustration (SVG, original) | 2062 |
-| `assets/images/articles/ai-ethics-and-human-rights-detail.svg` | Article illustration (SVG, original) | 1653 |
-| `assets/images/articles/ai-ethics-and-human-rights.svg` | Article illustration (SVG, original) | 2064 |
-| `assets/images/articles/ai-in-education-detail.svg` | Article illustration (SVG, original) | 1676 |
-| `assets/images/articles/ai-in-education.svg` | Article illustration (SVG, original) | 2087 |
-| `assets/images/articles/ai-in-everyday-life-detail.svg` | Article illustration (SVG, original) | 1768 |
-| `assets/images/articles/ai-in-everyday-life.svg` | Article illustration (SVG, original) | 2179 |
-| `assets/images/articles/ai-in-healthcare-detail.svg` | Article illustration (SVG, original) | 1631 |
-| `assets/images/articles/ai-in-healthcare.svg` | Article illustration (SVG, original) | 2042 |
-| `assets/images/articles/ai-risks-detail.svg` | Article illustration (SVG, original) | 1585 |
-| `assets/images/articles/ai-risks.svg` | Article illustration (SVG, original) | 1996 |
-| `assets/images/articles/ai-vs-human-intelligence-detail.svg` | Article illustration (SVG, original) | 1889 |
-| `assets/images/articles/ai-vs-human-intelligence.svg` | Article illustration (SVG, original) | 2300 |
-| `assets/images/articles/benefits-of-ai-for-humanity-detail.svg` | Article illustration (SVG, original) | 1663 |
-| `assets/images/articles/benefits-of-ai-for-humanity.svg` | Article illustration (SVG, original) | 2074 |
-| `assets/images/articles/can-humanity-control-advanced-ai-detail.svg` | Article illustration (SVG, original) | 1760 |
-| `assets/images/articles/can-humanity-control-advanced-ai.svg` | Article illustration (SVG, original) | 2171 |
-| `assets/images/articles/can-machines-understand-human-emotions-detail.svg` | Article illustration (SVG, original) | 1776 |
-| `assets/images/articles/can-machines-understand-human-emotions.svg` | Article illustration (SVG, original) | 2187 |
-| `assets/images/articles/deepfakes-and-the-future-of-truth-detail.svg` | Article illustration (SVG, original) | 1846 |
-| `assets/images/articles/deepfakes-and-the-future-of-truth.svg` | Article illustration (SVG, original) | 2257 |
-| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries-detail.svg` | Article illustration (SVG, original) | 1912 |
-| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg` | Article illustration (SVG, original) | 2323 |
-| `assets/images/articles/the-environmental-impact-of-ai-detail.svg` | Article illustration (SVG, original) | 1704 |
-| `assets/images/articles/the-environmental-impact-of-ai.svg` | Article illustration (SVG, original) | 2115 |
-| `assets/images/articles/the-impact-of-ai-on-children-s-development-detail.svg` | Article illustration (SVG, original) | 2018 |
-| `assets/images/articles/the-impact-of-ai-on-children-s-development.svg` | Article illustration (SVG, original) | 2429 |
-| `assets/images/articles/what-could-human-life-look-like-in-2050-detail.svg` | Article illustration (SVG, original) | 1859 |
-| `assets/images/articles/what-could-human-life-look-like-in-2050.svg` | Article illustration (SVG, original) | 2270 |
+| `assets/images/articles/ai-and-humanity-detail.svg` | Article illustration (SVG, original) | 1804 |
+| `assets/images/articles/ai-and-humanity.svg` | Article illustration (SVG, original) | 2209 |
+| `assets/images/articles/ai-and-jobs-detail.svg` | Article illustration (SVG, original) | 1732 |
+| `assets/images/articles/ai-and-jobs.svg` | Article illustration (SVG, original) | 2137 |
+| `assets/images/articles/ai-and-personal-privacy-detail.svg` | Article illustration (SVG, original) | 1808 |
+| `assets/images/articles/ai-and-personal-privacy.svg` | Article illustration (SVG, original) | 2213 |
+| `assets/images/articles/ai-and-the-future-of-developing-countries-detail.svg` | Article illustration (SVG, original) | 1754 |
+| `assets/images/articles/ai-and-the-future-of-developing-countries.svg` | Article illustration (SVG, original) | 2159 |
+| `assets/images/articles/ai-and-the-future-of-human-relationships-detail.svg` | Article illustration (SVG, original) | 1993 |
+| `assets/images/articles/ai-and-the-future-of-human-relationships.svg` | Article illustration (SVG, original) | 2398 |
+| `assets/images/articles/ai-and-the-global-economy-detail.svg` | Article illustration (SVG, original) | 1705 |
+| `assets/images/articles/ai-and-the-global-economy.svg` | Article illustration (SVG, original) | 2110 |
+| `assets/images/articles/ai-ethics-and-human-rights-detail.svg` | Article illustration (SVG, original) | 1707 |
+| `assets/images/articles/ai-ethics-and-human-rights.svg` | Article illustration (SVG, original) | 2112 |
+| `assets/images/articles/ai-in-education-detail.svg` | Article illustration (SVG, original) | 1730 |
+| `assets/images/articles/ai-in-education.svg` | Article illustration (SVG, original) | 2135 |
+| `assets/images/articles/ai-in-everyday-life-detail.svg` | Article illustration (SVG, original) | 1822 |
+| `assets/images/articles/ai-in-everyday-life.svg` | Article illustration (SVG, original) | 2227 |
+| `assets/images/articles/ai-in-healthcare-detail.svg` | Article illustration (SVG, original) | 1685 |
+| `assets/images/articles/ai-in-healthcare.svg` | Article illustration (SVG, original) | 2090 |
+| `assets/images/articles/ai-risks-detail.svg` | Article illustration (SVG, original) | 1639 |
+| `assets/images/articles/ai-risks.svg` | Article illustration (SVG, original) | 2044 |
+| `assets/images/articles/ai-vs-human-intelligence-detail.svg` | Article illustration (SVG, original) | 1943 |
+| `assets/images/articles/ai-vs-human-intelligence.svg` | Article illustration (SVG, original) | 2348 |
+| `assets/images/articles/benefits-of-ai-for-humanity-detail.svg` | Article illustration (SVG, original) | 1717 |
+| `assets/images/articles/benefits-of-ai-for-humanity.svg` | Article illustration (SVG, original) | 2122 |
+| `assets/images/articles/can-humanity-control-advanced-ai-detail.svg` | Article illustration (SVG, original) | 1814 |
+| `assets/images/articles/can-humanity-control-advanced-ai.svg` | Article illustration (SVG, original) | 2219 |
+| `assets/images/articles/can-machines-understand-human-emotions-detail.svg` | Article illustration (SVG, original) | 1830 |
+| `assets/images/articles/can-machines-understand-human-emotions.svg` | Article illustration (SVG, original) | 2235 |
+| `assets/images/articles/deepfakes-and-the-future-of-truth-detail.svg` | Article illustration (SVG, original) | 1900 |
+| `assets/images/articles/deepfakes-and-the-future-of-truth.svg` | Article illustration (SVG, original) | 2305 |
+| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries-detail.svg` | Article illustration (SVG, original) | 1966 |
+| `assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg` | Article illustration (SVG, original) | 2371 |
+| `assets/images/articles/the-environmental-impact-of-ai-detail.svg` | Article illustration (SVG, original) | 1758 |
+| `assets/images/articles/the-environmental-impact-of-ai.svg` | Article illustration (SVG, original) | 2163 |
+| `assets/images/articles/the-impact-of-ai-on-children-s-development-detail.svg` | Article illustration (SVG, original) | 2072 |
+| `assets/images/articles/the-impact-of-ai-on-children-s-development.svg` | Article illustration (SVG, original) | 2477 |
+| `assets/images/articles/what-could-human-life-look-like-in-2050-detail.svg` | Article illustration (SVG, original) | 1913 |
+| `assets/images/articles/what-could-human-life-look-like-in-2050.svg` | Article illustration (SVG, original) | 2318 |
 | `assets/images/categories/benefits.svg` | Category illustration (SVG) | 1243 |
 | `assets/images/categories/economy.svg` | Category illustration (SVG) | 1205 |
 | `assets/images/categories/education.svg` | Category illustration (SVG) | 1203 |
@@ -143,7 +143,7 @@ Every file in the package, with purpose and size.
 | `tools/article-sources/18-can-humanity-control-superintelligent-ai.md` | Article Markdown source (draft) | 8980 |
 | `tools/article-sources/19-artificial-intelligence-and-human-rights.md` | Article Markdown source (draft) | 8833 |
 | `tools/article-sources/20-what-will-human-life-look-like-in-2050.md` | Article Markdown source (draft) | 9150 |
-| `tools/design_upgrade.py` | Per-article design + image generator (idempotent) | 16128 |
+| `tools/design_upgrade.py` | Per-article design + image generator (idempotent) | 16186 |
 | `tools/generate.py` | Optional static generator | 50616 |
 | `tools/qa_check.py` | Automated QA checker | 4849 |
 | `trending.html` | Site page | 13196 |

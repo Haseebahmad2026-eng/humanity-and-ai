@@ -80,3 +80,18 @@ Full guide and reusable new-article prompt: see README.md.
 - Local serve spot-check: homepage, sample articles, CSS and article SVG
   returned HTTP 200. Not yet tested on Asher's physical Android phone;
   Cloudflare deployment still pending manual Connect-to-Git (not live).
+
+## Colour grading QA (2026-12-24)
+- Palette harmonised: navy #0B1220 base, warm paper, refined blue, gold
+  highlights; 20 article themes + 13 category accents muted to one family;
+  40 SVG illustrations regenerated with graded hues (all valid XML).
+- Shared image grade filter on card/featured/in-article images; reduced-
+  motion respected; mobile-first layout unchanged.
+- Contrast audit: 24 core text pairs + all 20 themes (ink/surface,
+  ink/soft, white/accent) pass WCAG AA >= 4.5:1; worst ratio 5.13:1.
+- qa_check.py after grading: PASS (51 pages, 1,663 internal links/assets,
+  51 unique titles/descriptions/canonicals, 20 drafts labelled/noindex).
+- Local serve spot-check: homepage, articles, categories, two article
+  pages, CSS, article SVG, sitemap, robots all HTTP 200.
+- design_upgrade.py re-run idempotent (no diff). Not tested on Asher's
+  physical phone; Cloudflare still not live (manual Connect-to-Git pending).

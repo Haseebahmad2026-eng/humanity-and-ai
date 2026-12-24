@@ -19,26 +19,26 @@ FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 # slug: (accent, accent2, soft, ink, hero-pattern, layout, motif, alt-subject)
 THEMES = {
- "ai-and-humanity":        ("#2563EB","#38bdf8","#e8effd","#1d4ed8","orbit","classic","globe","diverse people connected around a glowing globe by an artificial intelligence network"),
- "benefits-of-ai-for-humanity":("#0f766e","#2dd4bf","#e6f7f4","#0b5f58","rays","wide","sun","hands raised toward a rising sun symbolising benefits of artificial intelligence for humanity"),
- "ai-risks":               ("#b42318","#f97066","#fdecec","#912018","diagonal","reverse","shield","a warning shield with a crack symbolising risks and dangers of artificial intelligence"),
- "ai-and-jobs":            ("#4338ca","#818cf8","#eceafd","#3730a3","gridlines","centered","briefcase","a briefcase beside rising and falling bars symbolising artificial intelligence and the future of jobs"),
- "ai-in-healthcare":       ("#047857","#34d399","#e6f6ec","#065f46","waves","classic","pulse","a heart with a medical pulse line symbolising artificial intelligence in healthcare"),
- "ai-in-education":        ("#7c3aed","#a78bfa","#f1eafd","#6d28d9","dots","wide","book","an open book with a glowing light bulb symbolising artificial intelligence in education"),
- "ai-vs-human-intelligence":("#0369a1","#38bdf8","#e6f3fb","#075985","orbit","reverse","brain","a human brain beside a circuit chip symbolising artificial intelligence versus human intelligence"),
- "can-machines-understand-human-emotions":("#be185d","#f472b6","#fdeaf2","#9d174d","glow","centered","face","a human face profile with a heart symbolising machines and human emotions"),
- "ai-and-the-future-of-human-relationships":("#c2410c","#fb923c","#fdf0e6","#9a3412","waves","classic","people","two people connected by a glowing thread symbolising artificial intelligence and human relationships"),
- "can-humanity-control-advanced-ai":("#1e3a8a","#60a5fa","#e8eefc","#1e40af","gridlines","wide","dial","a control dial with a human hand symbolising humanity controlling advanced artificial intelligence"),
- "the-impact-of-ai-on-children-s-development":("#15803d","#4ade80","#e9f7ec","#166534","dots","reverse","child","a child reading with a small robot companion symbolising artificial intelligence and child development"),
- "ai-and-personal-privacy":("#6d28d9","#c084fc","#f3eafd","#5b21b6","diagonal","centered","lock","a padlock over personal data cards symbolising artificial intelligence and personal privacy"),
- "how-ai-is-accelerating-scientific-discoveries":("#0e7490","#22d3ee","#e6f6fa","#155e75","rays","classic","flask","a laboratory flask with orbiting atoms symbolising artificial intelligence accelerating scientific discoveries"),
- "ai-and-the-global-economy":("#0f766e","#5eead4","#e6f7f4","#115e59","gridlines","wide","chart","a world map outline with rising chart bars symbolising artificial intelligence and the global economy"),
- "the-environmental-impact-of-ai":("#3f7d12","#a3e635","#eff7e2","#33650e","waves","reverse","leaf","a green leaf with circuit lines symbolising the environmental impact of artificial intelligence"),
- "ai-and-the-future-of-developing-countries":("#b45309","#fbbf24","#fdf3e2","#92400e","rays","centered","city","a rising city skyline at sunrise symbolising artificial intelligence in developing countries"),
- "deepfakes-and-the-future-of-truth":("#a21caf","#e879f9","#fae8fc","#86198f","diagonal","classic","mask","two overlapping faces, one real and one digital, symbolising deepfakes and the future of truth"),
- "ai-ethics-and-human-rights":("#92400e","#f59e0b","#fdf3e2","#78350f","minimal","wide","scales","balanced scales symbolising artificial intelligence ethics and human rights"),
- "ai-in-everyday-life":    ("#2563EB","#93c5fd","#e8effd","#1d4ed8","dots","reverse","phone","a smartphone with home, map and message icons symbolising artificial intelligence in everyday life"),
- "what-could-human-life-look-like-in-2050":("#1e40af","#7dd3fc","#e8eefc","#1e3a8a","glow","centered","future","a futuristic green city under a large moon symbolising human life in 2050"),
+ "ai-and-humanity":        ("#2456C8","#6FB7E8","#E9EEF9","#1B439E","orbit","classic","globe","diverse people connected around a glowing globe by an artificial intelligence network"),
+ "benefits-of-ai-for-humanity":("#1E7A46","#6FBF8A","#E6F3EA","#17603A","rays","wide","sun","hands raised toward a rising sun symbolising benefits of artificial intelligence for humanity"),
+ "ai-risks":               ("#A82A1E","#E07A6B","#F9E9E6","#872115","diagonal","reverse","shield","a warning shield with a crack symbolising risks and dangers of artificial intelligence"),
+ "ai-and-jobs":            ("#4540A8","#9690D8","#ECEAF6","#37318C","gridlines","centered","briefcase","a briefcase beside rising and falling bars symbolising artificial intelligence and the future of jobs"),
+ "ai-in-healthcare":       ("#177052","#5FB894","#E4F2EA","#11573F","waves","classic","pulse","a heart with a medical pulse line symbolising artificial intelligence in healthcare"),
+ "ai-in-education":        ("#673AB5","#A98BDB","#EFEAF8","#532E94","dots","wide","book","an open book with a glowing light bulb symbolising artificial intelligence in education"),
+ "ai-vs-human-intelligence":("#1A6491","#63A8CC","#E5F0F6","#14506F","orbit","reverse","brain","a human brain beside a circuit chip symbolising artificial intelligence versus human intelligence"),
+ "can-machines-understand-human-emotions":("#A82E5C","#DB84A8","#F8E8EE","#87244A","glow","centered","face","a human face profile with a heart symbolising machines and human emotions"),
+ "ai-and-the-future-of-human-relationships":("#B04A24","#E08A63","#F8EBE2","#8C3A1C","waves","classic","people","two people connected by a glowing thread symbolising artificial intelligence and human relationships"),
+ "can-humanity-control-advanced-ai":("#27448F","#7E9BD6","#E8ECF6","#1F3873","gridlines","wide","dial","a control dial with a human hand symbolising humanity controlling advanced artificial intelligence"),
+ "the-impact-of-ai-on-children-s-development":("#27784A","#7FBF97","#E8F3EB","#226B44","dots","reverse","child","a child reading with a small robot companion symbolising artificial intelligence and child development"),
+ "ai-and-personal-privacy":("#63309E","#B18FD9","#F1EAF7","#4E2780","diagonal","centered","lock","a padlock over personal data cards symbolising artificial intelligence and personal privacy"),
+ "how-ai-is-accelerating-scientific-discoveries":("#176B82","#5FB0C4","#E4F0F3","#125668","rays","classic","flask","a laboratory flask with orbiting atoms symbolising artificial intelligence accelerating scientific discoveries"),
+ "ai-and-the-global-economy":("#14665E","#5FB8AC","#E3F1EE","#0E5049","gridlines","wide","chart","a world map outline with rising chart bars symbolising artificial intelligence and the global economy"),
+ "the-environmental-impact-of-ai":("#4A7A1E","#93BC5E","#EDF3E0","#3A6117","waves","reverse","leaf","a green leaf with circuit lines symbolising the environmental impact of artificial intelligence"),
+ "ai-and-the-future-of-developing-countries":("#9A5608","#E0A83E","#F8EEDC","#7C4506","rays","centered","city","a rising city skyline at sunrise symbolising artificial intelligence in developing countries"),
+ "deepfakes-and-the-future-of-truth":("#8E2A86","#C97FC2","#F5E9F4","#71216B","diagonal","classic","mask","two overlapping faces, one real and one digital, symbolising deepfakes and the future of truth"),
+ "ai-ethics-and-human-rights":("#7E5A24","#C9A227","#F5EEDD","#64471B","minimal","wide","scales","balanced scales symbolising artificial intelligence ethics and human rights"),
+ "ai-in-everyday-life":    ("#2456C8","#8FB4E8","#E9EEF9","#1B439E","dots","reverse","phone","a smartphone with home, map and message icons symbolising artificial intelligence in everyday life"),
+ "what-could-human-life-look-like-in-2050":("#2B4C9B","#86A8E0","#E9EEF8","#223D7D","glow","centered","future","a futuristic green city under a large moon symbolising human life in 2050"),
 }
 
 def motif_svg(motif, a, a2):
@@ -72,17 +72,18 @@ def motif_svg(motif, a, a2):
 def make_svg(slug, a, a2, motif, variant):
     pat = ""
     if variant == 1:
-        pat = "".join(f'<circle cx="{90+i*95}" cy="{80+(i%3)*40}" r="3.5" fill="#93c5fd" opacity=".55"/>' for i in range(12))
+        pat = "".join(f'<circle cx="{90+i*95}" cy="{80+(i%3)*40}" r="3.5" fill="#A8C4E4" opacity=".5"/>' for i in range(12))
         ring = f'<circle cx="600" cy="300" r="215" fill="none" stroke="{a2}" stroke-width="2" opacity=".35"/><circle cx="600" cy="300" r="262" fill="none" stroke="{a2}" stroke-width="1.5" opacity=".2"/>'
     else:
-        pat = "".join(f'<path d="M0 {90+i*95} H1200" stroke="#93c5fd" stroke-width="1" opacity=".12"/>' for i in range(6))
+        pat = "".join(f'<path d="M0 {90+i*95} H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/>' for i in range(6))
         ring = f'<rect x="355" y="55" width="490" height="490" rx="36" fill="none" stroke="{a2}" stroke-width="2" opacity=".3"/>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Editorial illustration for {slug.replace("-"," ")}">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset=".62" stop-color="#13264a"/><stop offset="1" stop-color="{a}"/></linearGradient>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset=".62" stop-color="#16283F"/><stop offset="1" stop-color="{a}"/></linearGradient>
 <radialGradient id="glow" cx=".5" cy=".48" r=".55"><stop offset="0" stop-color="{a2}" stop-opacity=".38"/><stop offset="1" stop-color="{a2}" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="600" fill="url(#g)"/><rect width="1200" height="600" fill="url(#glow)"/>{pat}{ring}
 {motif_svg(motif, a, a2)}
-<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#dbe7fb">HUMANITY &amp; AI</text>
+<rect x="60" y="500" width="72" height="4" fill="#C9A227"/>
+<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">HUMANITY &amp; AI</text>
 </svg>
 '''
 
