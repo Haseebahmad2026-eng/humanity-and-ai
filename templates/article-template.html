@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- HUMANITY & AI article template. Copy this file to articles/your-article.html,
+     replace every {{FIELD}}, then update assets/data/articles.json, sitemap.xml
+     and rss.xml (see README "Publishing a new article"). Keep the draft notice
+     and noindex tag until human fact-checking and editorial approval are done. -->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SEO_TITLE}} | HUMANITY &amp; AI</title>
+<meta name="description" content="{{SEO_DESCRIPTION}}">
+<link rel="canonical" href="https://humanity-and-ai.pages.dev/articles/{{FILE}}.html">
+<meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{SUMMARY}}">
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex"><!-- remove ONLY after editorial approval -->
+<link rel="stylesheet" href="../assets/css/style.css"></head>
+<body><!-- Copy header/footer from any existing article page, then: -->
+<main id="main">
+<section class="article-hero"><div class="wrap">
+<p class="breadcrumbs"><a href="../index.html">Home</a> › <a href="../categories.html">Categories</a> › {{CATEGORY}}</p>
+<span class="badge draft">In editorial review</span> <span class="badge">{{CATEGORY}}</span>
+<h1>{{HEADLINE}}</h1><p class="subtitle">{{SUBTITLE}}</p>
+<p class="meta">By HUMANITY &amp; AI Editorial Team · Published {{DATE}} · Last updated {{DATE}} · {{N}} min read</p>
+</div></section>
+<div class="wrap">
+<img src="../assets/images/categories/{{CATEGORY_IMAGE}}.svg" alt="{{IMAGE_ALT}}" width="1200" height="600">
+<div class="article-layout">
+<aside class="toc"><h2>Contents</h2><ol><!-- one <li> per H2 below --></ol></aside>
+<article class="prose">
+<div class="summary-box"><strong>Executive summary.</strong> {{SUMMARY}}</div>
+<h2 id="introduction">Introduction</h2><p>{{...}}</p>
+<h2 id="background-and-context">Background and Context</h2><p>{{...}}</p>
+<h2 id="what-does-the-research-investigate">What Does the Research Investigate?</h2><p>{{...}}</p>
+<h2 id="scientific-evidence">Scientific Evidence</h2><p>{{...}}</p>
+<h2 id="benefits-for-humanity">Benefits for Humanity</h2><p>{{...}}</p>
+<h2 id="risks-and-limitations">Risks and Limitations</h2><p>{{...}}</p>
+<h2 id="real-world-applications">Real-World Applications</h2><p>{{...}}</p>
+<h2 id="expert-perspectives">Expert Perspectives</h2><p>{{...}}</p>
+<h2 id="future-implications">Future Implications</h2><p>{{...}}</p>
+<h2 id="conclusion">Conclusion</h2><p>{{...}}</p>
+<h2 id="references">References</h2><ol class="refs"><li>{{Source — Publisher. URL}}</li></ol>
+<div class="share"><!-- copy share links from an existing article --></div>
+</article></div>
+<section class="block"><h2>Related Articles</h2><!-- copy 3 article cards --></section>
+</div></main>
+<script src="../assets/js/main.js" defer></script></body></html>

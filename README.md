@@ -1,0 +1,191 @@
+# HUMANITY & AI — Static Website
+
+Independent AI research magazine. **Pure static HTML5 / CSS3 / vanilla JavaScript.**
+No server, no database, no paid API, no Node.js required to run or deploy.
+Works on Cloudflare Pages free tier with a free `pages.dev` subdomain and free HTTPS.
+
+> **Important:** This static package has **no admin panel** and cannot save articles
+> from a dashboard. Publishing is file-based via GitHub (guide below). The separate
+> Muse-hosted edition has an admin; the Cloudflare static site is file-based.
+> All 20 launch articles are **drafts labelled “In editorial review”** with
+> `noindex` — publish each one only after human fact-checking and approval.
+
+## Structure
+
+```
+humanity-and-ai/
+├── index.html  about.html  research.html  articles.html  categories.html
+├── contact.html  editorial-policy.html  fact-checking-policy.html
+├── privacy-policy.html  terms.html  disclaimer.html
+├── latest.html  trending.html  search.html  404.html
+├── articles/          20 article pages (incl. ai-and-humanity, ai-and-jobs,
+│                      ai-in-healthcare, ai-in-education, ai-risks)
+├── categories/        13 category pages (benefits, risks, science, healthcare,
+│                      future, humanity, jobs, education, psychology, ethics,
+│                      economy, environment, news)
+├── authors/           author index + profiles
+├── assets/css/style.css
+├── assets/js/main.js
+├── assets/data/articles.json   article index (search/filter/latest/featured)
+├── assets/images/     local SVG images (categories/, og-cover, favicon)
+├── templates/         article + category HTML templates, Markdown source template
+├── tools/             optional generator + article Markdown sources
+├── robots.txt  sitemap.xml  rss.xml  _headers
+├── MANIFEST.md        every file, purpose and size
+└── README.md
+```
+
+Note: the RSS file is lowercase **`rss.xml`** everywhere (not `RSS.xml`) because
+web hosting paths are case-sensitive.
+
+## Deploy on Cloudflare Pages — Direct Upload (from Android)
+
+1. Download `humanity-and-ai.zip` and unzip it on your phone (Files app → Extract).
+   You should see the `humanity-and-ai/` folder with `index.html` inside it.
+2. In Chrome, open the Cloudflare dashboard, sign in (free account, no card for Pages free tier).
+3. **Workers & Pages → Create → Pages → Upload assets.**
+4. Project name: `humanity-and-ai` (this becomes `humanity-and-ai.pages.dev` if available).
+5. Upload the **contents of the `humanity-and-ai/` folder** (so `index.html` is at the root of the upload).
+6. **Build command: none / leave empty. Output directory: `/` (root).**
+7. Deploy. Open your `*.pages.dev` address and test Home, Articles, Categories, Search on your phone.
+8. HTTPS is automatic on `pages.dev`.
+
+If the subdomain differs from `humanity-and-ai.pages.dev`, update the canonical/sitemap
+domain: search-and-replace `https://humanity-and-ai.pages.dev` in the HTML files,
+`sitemap.xml`, `robots.txt`, `rss.xml` (or edit `SITE_URL` in `tools/generate.py` and regenerate).
+
+## Deploy via GitHub (recommended for updates)
+
+1. Create a free GitHub account and a new **public** repository, e.g. `humanity-and-ai`.
+2. Upload all files from the `humanity-and-ai/` folder to the repository root
+   (GitHub web → Add file → Upload files; on Android use Chrome with **Desktop site** mode).
+3. In Cloudflare: **Workers & Pages → Create → Pages → Connect to Git** → choose the repository.
+4. Framework preset: **None**. **Build command: leave empty. Build output directory: `/`.**
+5. Deploy. **Cloudflare auto-deploys on every GitHub repository change: every commit to the `main` branch automatically redeploys the live site** (free tier: 500 builds/month). You never rebuild or re-upload the whole website for a new article — upload only the changed files to GitHub and Cloudflare does the rest.
+
+## Publishing a new article (Android + GitHub mobile browser)
+
+There is no admin panel in the static site. For each new article, update exactly these files:
+
+1. **Article HTML** — copy `templates/article-template.html` to `articles/your-article.html`,
+   fill every field (headline, subtitle, category, author, dates, reading time, image,
+   executive summary, 11 sections, references, related, sharing).
+2. **Image** — add it under `assets/images/` (or reuse a category image) with descriptive alt text.
+3. **`assets/data/articles.json`** — add one entry (example below). Search, filtering,
+   latest/featured and related recommendations read this index.
+4. **`sitemap.xml`** — add the article URL **only after** editorial approval.
+5. **`rss.xml`** — add an `<item>` **only after** editorial approval.
+6. **Category page** (`categories/<category>.html`) — add the article card; also add it to
+   `articles.html` (and homepage featured/latest if you want it there).
+
+Easier alternative: write the article as Markdown in `tools/article-sources/`
+(copy `templates/article-source-template.md`), then run the generator on any computer:
+
+```bash
+pip install pyyaml
+python3 tools/generate.py
+```
+
+That regenerates every page, `articles.json`, `sitemap.xml`, `rss.xml` and `robots.txt`
+consistently. Then upload/push the changed files.
+
+### Draft → review → publish
+
+- New articles start as drafts: keep the **“In editorial review”** badge and the
+  `<meta name="robots" content="noindex">` tag, and keep them out of `sitemap.xml`/`rss.xml`.
+- After human fact-checking and editorial approval: remove the badge + `noindex`,
+  set `"draft": false` in `articles.json` (or `draft: false` in the Markdown source and
+  regenerate), and add the sitemap/RSS entries.
+- Never publish automatically generated articles without fact-checking and approval.
+
+### `articles.json` entry format
+
+```json
+{
+  "title": "AI in Everyday Life",
+  "subtitle": "How AI already shapes ordinary days",
+  "summary": "Two-sentence summary used on cards and in search.",
+  "category": "AI & Humanity",
+  "categorySlug": "ai-humanity",
+  "author": "HUMANITY & AI Editorial Team",
+  "pubDate": "2026-12-24",
+  "updatedDate": "2026-12-24",
+  "readingTime": 6,
+  "featured": false,
+  "draft": true,
+  "tags": ["artificial intelligence", "daily life"],
+  "url": "articles/ai-in-everyday-life.html",
+  "image": "assets/images/categories/humanity.svg"
+}
+```
+
+Category slugs: `ai-humanity`, `benefits-of-ai`, `risks-dangers-of-ai`, `ai-future-of-jobs`,
+`ai-healthcare`, `ai-education`, `ai-science-research`, `ai-human-psychology`,
+`ai-ethics-human-rights`, `ai-economy`, `ai-environment`, `ai-news-discoveries`,
+`future-of-civilization`.
+
+## Earning-ready configuration (all optional, off by default)
+
+Edit the `CONFIG` block at the top of `assets/js/main.js`:
+
+- `newsletterEndpoint` / `contactEndpoint` — free form endpoints (e.g. Formspree/Web3Forms free tier).
+  Empty = forms honestly say they are not connected; nothing is faked.
+- `contactEmail` — optional public editorial email; enables a mailto fallback on the contact form.
+- `gaMeasurementId` — optional Google Analytics. Cloudflare Web Analytics can also be enabled
+  free in the Cloudflare dashboard without code.
+- `adsensePublisherId` — set **only after** Google AdSense approval. Ad slots stay hidden until
+  then. **AdSense approval is not guaranteed**; original content, quality and publisher policies matter.
+- Google Search Console: verify the site (HTML-tag method — a commented placeholder is in every
+  page `<head>`), then submit `https://your-subdomain.pages.dev/sitemap.xml`.
+
+## Free-tier limitations
+
+- Cloudflare Pages free: 500 builds/month (Git-connected), 20,000 files/site, 25 MiB per file,
+  free `pages.dev` subdomain, free HTTPS. **Free service limits can change over time.**
+- A custom `.com` domain is **not** free; it can be connected later if you choose to buy one.
+- No server/database: forms and newsletter need a free external endpoint (above).
+- GitHub Pages (1 GB site, 100 GB/month soft bandwidth), Blogger (limited design/SEO control)
+  and WordPress.com Free (1 GB, platform ads shown) were considered; Cloudflare Pages fits best.
+
+## Maintenance
+
+- Backups: keep the GitHub repository as the source of truth; every commit is a backup.
+- Update `updatedDate` when an article changes; correct errors transparently (see Editorial Policy).
+- Test after each change: homepage, navigation, search, category filters, mobile layout, article links.
+- Assemble on Android if needed: unzip, edit files in a text-editor app, re-zip the **contents**
+  with `index.html` at the top level for direct upload, or commit via GitHub in Chrome desktop-site mode.
+
+## QA checklist
+
+- [ ] Every page opens; navigation works on mobile and desktop
+- [ ] Search finds articles by title/keyword; category filters work
+- [ ] No broken internal links or missing images
+- [ ] Drafts labelled “In editorial review”, `noindex`, absent from sitemap/RSS
+- [ ] Newsletter/contact forms behave honestly with no endpoint configured
+- [ ] `sitemap.xml`, `robots.txt`, `rss.xml` match the live domain
+
+## Reusable prompt: publish a new article (never rebuild the whole website)
+
+Copy-paste this to Muse whenever you want a new article:
+
+> Publish a new research article on HUMANITY & AI using the existing design and
+> article template. Topic: [YOUR TOPIC]. Write an original headline and a
+> research-based article with reliable, verifiable references, a featured image,
+> summary, category, publication date, reading time, SEO title and description,
+> and related-article links. Verify every reference and claim; never invent
+> statistics, papers, authors or quotations. Generate the article HTML file,
+> update the `assets/data/articles.json` index, the homepage latest section if
+> necessary, the category listing, `sitemap.xml` and `rss.xml`. Preserve the
+> existing design and articles — never delete or overwrite existing content.
+> Return the changed files plus exact Android GitHub upload instructions.
+> The article remains unpublished (draft, labelled "In editorial review") until I approve it.
+
+Workflow: give Muse the topic → receive the article HTML + `articles.json` entry +
+sitemap/RSS updates → upload those changed files to GitHub (Chrome, Desktop site mode) →
+Cloudflare auto-deploys on the commit to `main`. After you approve the article,
+remove its draft badge/`noindex` and confirm its sitemap/RSS entries in the same way.
+
+Expected free address: **https://humanity-and-ai.pages.dev** — Cloudflare assigns the
+actual subdomain from the project name and its availability. If Cloudflare assigns a
+different name, update the canonical/sitemap base everywhere (search-and-replace
+`https://humanity-and-ai.pages.dev`, or edit `SITE_URL` in `tools/generate.py` and regenerate).

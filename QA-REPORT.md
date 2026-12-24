@@ -1,0 +1,72 @@
+# HUMANITY & AI — QA Report
+
+Date: 2026-12-24. Package: plain static HTML/CSS/JS for Cloudflare Pages.
+**Live URL: none yet** — pending the owner's GitHub/Cloudflare account step.
+Expected free address: https://humanity-and-ai.pages.dev (Cloudflare assigns the
+actual subdomain by project name/availability; update canonical base if different).
+**GitHub repository: not created yet** (owner step). Hosting config: Cloudflare
+Pages, framework preset None, build command empty, output directory `/`, free
+HTTPS on pages.dev, auto-deploy on every commit to `main`.
+
+## Test results (method stated for each)
+
+| # | Check | Result | Method |
+|---|-------|--------|--------|
+| 1 | All pages open | PASS — 51/51 HTML pages returned HTTP 200 | Local static server + fetch every page |
+| 2 | Mobile navigation | PASS (code-verified) — hamburger toggles nav, `aria-expanded` | JS inspection + syntax check; not tested on a physical Android phone |
+| 3 | Article search | PASS — index loads, keyword search returns correct hits | Node test against `assets/data/articles.json` + JS inspection |
+| 4 | Category filtering | PASS — filter logic returns correct counts | Node test on index data + chip handler inspection |
+| 5 | External references | PASS with note — 28 unique URLs; most returned 200; IMF, IPCC, OHCHR, WEF returned 403 and Nature 503 to automated requests (bot protection on real, stable landing pages; no 404s) | HTTP fetch of every reference URL |
+| 6 | Images load | PASS — all local SVG assets resolve | Automated link/asset checker (1,643 internal refs) |
+| 7 | Broken internal links | PASS — 0 broken of 1,643 checked | `tools/qa_check.py` |
+| 8 | Duplicate article URLs | PASS — none | `tools/qa_check.py` |
+| 9 | Fabricated references | PASS — only real institutional/journal landing pages; no invented statistics or quotes | Editorial review of sources |
+| 10 | SEO metadata | PASS — 51 unique titles, 51 unique descriptions, 51 unique canonicals; OG/Twitter/JSON-LD present | `tools/qa_check.py` |
+| 11 | Sitemap valid | PASS — valid XML; drafts excluded | XML parse + draft check |
+| 12 | robots.txt valid | PASS — User-agent + Sitemap present | `tools/qa_check.py` |
+| 13 | HTTPS | PENDING DEPLOYMENT — free and automatic on pages.dev, cannot verify until live | — |
+| 14 | Android loading | PASS (local) — mobile-first CSS, 640px/900px breakpoints, viewport meta; not tested on the owner's physical phone | CSS inspection + local serve |
+| 15 | Article readability | PASS — sticky TOC, summary box, 11-section structure, ~960–1,100 words each | Editorial review |
+| 16 | Publicly accessible | PENDING DEPLOYMENT — not claimed | — |
+
+One defect was found and fixed during QA: `rss.xml` had an unescaped `&` in the
+channel title (invalid XML); fixed in the generator and re-verified.
+
+## SEO checklist
+
+- [x] Unique title + meta description every page (51/51)
+- [x] Canonical URLs (base https://humanity-and-ai.pages.dev, update if different)
+- [x] Open Graph + Twitter/X cards
+- [x] Article JSON-LD + Breadcrumb JSON-LD; Organization JSON-LD (no fake affiliation)
+- [x] XML sitemap, robots.txt, rss.xml (lowercase, case-sensitive hosting)
+- [x] Descriptive alt text, lazy/sized images, internal linking, mobile-friendly
+- [ ] Google Search Console verification + sitemap submission (owner step, see SEO-GUIDE.md)
+- [ ] Indexing/ranking — never guaranteed; monitor in Search Console
+
+## Completed features
+
+Homepage (dark research hero, featured, latest, benefits vs risks, AI around the
+world, future of humanity, research highlights, popular, trending, newsletter),
+Research, Articles (search + category filters), 13 category pages, 20 draft
+article pages (labelled In Editorial Review, noindex), About, Contact (honest
+no-backend handling + mailto fallback), Editorial/Fact-Checking/Privacy/Terms/
+Disclaimer, Latest, Trending, Search, Authors, 404, earning-ready config
+(Search Console placeholder, optional GA, hidden AdSense slots), security
+headers (`_headers`), templates, optional generator, README/SEO-GUIDE/MANIFEST.
+
+## Remaining limitations
+
+- Not deployed: no live URL or GitHub repo until the owner connects accounts.
+- All 20 articles are drafts awaiting human fact-checking/approval.
+- Newsletter/contact need a free endpoint to actually send (documented).
+- AdSense approval and Google indexing/ranking are not guaranteed.
+- Physical Android phone test still to be done by the owner after deployment.
+- Free-tier limits (Cloudflare 500 builds/month, 20,000 files, 25 MiB/file) can change.
+
+## Publishing guide (summary)
+
+No admin panel in the static site. New article = article HTML (from
+`templates/article-template.html`) + image + `assets/data/articles.json` entry +
+category/articles listing card; add sitemap/RSS entries only after approval.
+Upload changed files to GitHub; Cloudflare auto-deploys on commit to `main`.
+Full guide and reusable new-article prompt: see README.md.

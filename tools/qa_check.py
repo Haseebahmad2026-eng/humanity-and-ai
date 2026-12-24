@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Automated QA for the HUMANITY & AI static package.
+Checks: internal links/assets resolve, unique title+description+canonical,
+SEO meta presence, duplicate article URLs, sitemap/robots validity,
+placeholder text, draft labelling. Run: python3 tools/qa_check.py"""
+import json, re, sys
+from pathlib import Path
+from urllib.parse import unquote, urlparse
+
+ROOT = Path(__file__).resolve().parent.parent
+html_files = sorted(p for p in ROOT.rglob("*.html") if "templates" not in p.parts)
+errors, warnings = [], []
+titles, descs, canonicals = {}, {}, {}
+link_count = 0
+
+for f in html_files:
+    rel = f.relative_to(ROOT).as_posix()
+    s = f.read_text(encoding="utf-8")
+    for name, pat, store in [
+        ("title", r"<title>(.*?)</title>", titles),
+        ("description", r'<meta name="description" content="(.*?)"', descs),
+        ("canonical", r'<link rel="canonical" href="(.*?)"', canonicals)]:
+        m = re.search(pat, s, re.S)
+        if not m or not m.group(1).strip():
+            errors.append(f"{rel}: missing {name}")
+        elif m.group(1).strip() in store:
+            errors.append(f"{rel}: duplicate {name} also in {store[m.group(1).strip()]}")
+        else:
+            store[m.group(1).strip()] = rel
+    for tag in ['property="og:title"', 'name="twitter:card"', 'name="viewport"']:
+        if tag not in s:
+            errors.append(f"{rel}: missing {tag}")
+    if re.search(r"lorem ipsum|TODO:|placeholder text|dummy article", s, re.I):
+        errors.append(f"{rel}: placeholder/dummy text found")
+    if "/home/" in s or "file://" in s:
+        errors.append(f"{rel}: hardcoded local path")
+    for attr in re.findall(r'(?:href|src)="([^"]+)"', s):
+        if attr.startswith(("http://", "https://", "mailto:", "#", "data:")):
+            continue
+        link_count += 1
+        target = unquote(urlparse(attr).path)
+        resolved = (f.parent / target).resolve()
+        if not resolved.exists():
+            errors.append(f"{rel}: broken internal link -> {attr}")
+
+# articles.json integrity + duplicate URLs
+data = json.loads((ROOT / "assets/data/articles.json").read_text(encoding="utf-8"))
+urls = [a["url"] for a in data["articles"]]
+if len(urls) != len(set(urls)):
+    errors.append("articles.json: duplicate article URLs")
+for a in data["articles"]:
+    if not (ROOT / a["url"]).exists():
+        errors.append(f"articles.json: missing file {a['url']}")
+    if not (ROOT / a["image"]).exists():
+        errors.append(f"articles.json: missing image {a['image']}")
+    page = (ROOT / a["url"]).read_text(encoding="utf-8") if (ROOT / a["url"]).exists() else ""
+    if a["draft"] and ("In editorial review" not in page or 'name="robots" content="noindex"' not in page):
+        errors.append(f"{a['url']}: draft not labelled/noindex")
+    if '"@type": "Article"' not in page and '"@type":"Article"' not in page:
+        errors.append(f"{a['url']}: missing Article JSON-LD")
+
+# sitemap / robots / rss
+import xml.etree.ElementTree as ET
+for name in ["sitemap.xml", "rss.xml"]:
+    try:
+        ET.parse(ROOT / name)
+    except Exception as e:
+        errors.append(f"{name}: invalid XML ({e})")
+sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+for a in data["articles"]:
+    if a["draft"] and a["url"] in sm:
+        errors.append(f"sitemap.xml: draft article included {a['url']}")
+robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
+if "Sitemap:" not in robots or "User-agent:" not in robots:
+    errors.append("robots.txt: missing User-agent/Sitemap")
+for required in ["index.html", "about.html", "research.html", "articles.html",
+                 "categories.html", "contact.html", "editorial-policy.html",
+                 "privacy-policy.html", "terms.html", "articles/ai-and-humanity.html",
+                 "articles/ai-and-jobs.html", "articles/ai-in-healthcare.html",
+                 "articles/ai-in-education.html", "articles/ai-risks.html",
+                 "categories/benefits.html", "categories/risks.html",
+                 "categories/science.html", "categories/healthcare.html",
+                 "categories/future.html", "assets/css/style.css",
+                 "assets/js/main.js", "robots.txt", "sitemap.xml", "rss.xml", "README.md"]:
+    if not (ROOT / required).exists():
+        errors.append(f"missing required file: {required}")
+
+print(f"HTML pages checked: {len(html_files)}")
+print(f"Internal links/assets checked: {link_count}")
+print(f"Unique titles: {len(titles)} | unique descriptions: {len(descs)} | unique canonicals: {len(canonicals)}")
+print(f"Articles in index: {len(data['articles'])} (drafts: {sum(a['draft'] for a in data['articles'])})")
+if warnings:
+    print("WARNINGS:"); [print(" -", w) for w in warnings]
+if errors:
+    print(f"FAIL — {len(errors)} error(s):"); [print(" -", e) for e in errors]; sys.exit(1)
+print("PASS — no errors")

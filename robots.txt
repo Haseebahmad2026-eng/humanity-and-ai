@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://humanity-and-ai.pages.dev/sitemap.xml
