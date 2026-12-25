@@ -143,6 +143,7 @@ def head(title, description, path, depth, og_type="website", extra=""):
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{SITE_URL}/assets/images/og-cover.svg">
 <meta name="google-site-verification" content="t-WdIDZ9pKG4CEAunu0GuwyCmiNP07i0fwPE6Aa3-vY" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1955707310300013" crossorigin="anonymous"></script>
 <link rel="icon" href="{rel(depth)}assets/images/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS" href="{rel(depth)}rss.xml">
 <link rel="stylesheet" href="{rel(depth)}assets/css/style.css">
@@ -213,7 +214,7 @@ def newsletter(depth):
 <p class="form-msg" role="status"></p></form></section></div>"""
 
 def ad_slot():
-    return '<div class="ad-slot" aria-hidden="true">Advertisement</div>'
+    return '<div class="ad-slot" aria-label="Advertisement"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1955707310300013" data-ad-format="auto" data-full-width-responsive="true"></ins></div>'
 
 ORB = """<svg viewBox="0 0 300 300" role="img" aria-label="Glowing blue orbital emblem representing artificial intelligence">
 <defs><radialGradient id="g" cx="50%" cy="45%"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="55%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0B1220"/></radialGradient></defs>
@@ -447,9 +448,9 @@ POLICIES = {
 <h2>Uncertainty</h2><p>Where evidence is limited or experts disagree, we say so. Predictions about the future are labelled as predictions, not facts.</p>
 <h2>Corrections</h2><p>Verified errors are corrected promptly, the update date is changed, and significant corrections are noted in the article.</p>"""),
     "privacy-policy.html": ("Privacy Policy", "What data The AI Pulse does and does not collect.",
-        """<h2>What We Collect</h2><p>As delivered, this static website collects no personal data, sets no tracking cookies, and runs no analytics or advertising scripts. Reading articles requires no account.</p>
+        """<h2>What We Collect</h2><p>This website uses Google AdSense to show advertisements. Google and its partners may use cookies and similar technologies to serve and measure ads, including personalised ads based on your visits to this and other websites. Reading articles requires no account, and we do not sell your personal data.</p>
 <h2>Forms</h2><p>The newsletter and contact forms only transmit data if the site owner connects a free form endpoint (documented in the README). Until then, submitting a form sends nothing and the page tells you so.</p>
-<h2>Optional Services</h2><p>If the owner later enables Google Analytics, Cloudflare Web Analytics or Google AdSense, those services may process usage data under their own policies, and this policy must be updated before they are switched on.</p>
+<h2>Advertising &amp; Cookies</h2><p>Google AdSense serves ads on this site. You can control ad personalisation in your Google Ads Settings, and block or delete cookies in your browser settings. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.</p>
 <h2>External Links</h2><p>Articles link to external sources. We are not responsible for the privacy practices of other websites.</p>"""),
     "terms.html": ("Terms & Conditions", "Terms of use for The AI Pulse.",
         """<h2>Educational Use</h2><p>Content on The AI Pulse is provided for general education and information. It is not medical, legal, financial or professional advice.</p>
@@ -538,7 +539,7 @@ def seo_files(pages):
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https:
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com; connect-src 'self' https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https:
 """)
 
 def templates():

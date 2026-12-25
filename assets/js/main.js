@@ -6,7 +6,7 @@ const CONFIG = {
   contactEndpoint: "",    // e.g. a free Formspree/Web3Forms endpoint
   contactEmail: "",       // optional public editorial email (enables mailto fallback)
   gaMeasurementId: "",    // optional Google Analytics ID, e.g. "G-XXXXXXXXXX"
-  adsensePublisherId: "", // only after AdSense approval (approval is not guaranteed)
+  adsensePublisherId: "ca-pub-1955707310300013", // owner AdSense publisher ID; ads serve after Google review/approval
 };
 
 // Mobile menu
@@ -30,9 +30,12 @@ if (CONFIG.gaMeasurementId) {
   gtag("config", CONFIG.gaMeasurementId);
 }
 
-// AdSense-compatible slots: stay hidden until a publisher ID is set after approval.
+// Google AdSense: Auto ads run from the head script; reserved slots collapse
+// gracefully until Google fills them (no empty boxes before approval).
 if (CONFIG.adsensePublisherId) {
-  document.querySelectorAll(".ad-slot").forEach((el) => el.classList.add("enabled"));
+  document.querySelectorAll("ins.adsbygoogle").forEach(() => {
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+  });
 }
 
 // Honest form handling: never fake success without a configured endpoint.
