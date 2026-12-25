@@ -168,3 +168,5 @@ QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
 - Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.
 
 - 2026-12-25 top-notch detail polish: CSP font fix (Fraunces/Inter now load), theme-color/og:locale/apple-touch-icon, decoding=async + featured fetchpriority, reading progress, back-to-top, TOC scrollspy, menu/chip aria states + result counts, search escaping, nav underline, card sheen, print + forced-colours styles, cache headers. QA PASS.
+
+- 2026-12-25 human-touch + professor/researcher rewrite: all 23 articles body rewritten (human scenes, scholarly concepts explained simply, evidence/limitations/opposing views; facts/refs/cards preserved). Top-notch polish live.
