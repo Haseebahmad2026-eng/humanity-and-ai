@@ -75,8 +75,8 @@ function initSearch() {
   const results = document.getElementById("search-results");
   const render = (items, q) => {
     results.innerHTML = items.length
-      ? items.map((a) => `<article class="card"><a class="card-img-link" href="${a.url}" aria-label="Read article"><img src="${a.image}" alt="" loading="lazy" width="640" height="320"></a><div class="pad"><span class="badge">${a.category}</span><h3><a href="${a.url}">${a.title}</a></h3><p>${a.summary}</p><p class="meta">${a.readingTime} min read</p><p><a class="read-link" href="${a.url}">Read article →</a></p></div></article>`).join("")
-      : `<p>No results for “${q}”. Try another keyword, or browse <a href="categories.html">all categories</a>.</p>`;
+      ? items.map((a) => `<article class="card"><a class="card-img-link" href="${a.url}" aria-label="Read: ${a.title}"><img decoding="async" src="${a.image}" alt="" loading="lazy" width="640" height="320"></a><div class="pad"><span class="badge">${a.category}</span><h3><a href="${a.url}">${a.title}</a></h3><p>${a.summary}</p><p class="meta">${a.readingTime} min read</p><p><a class="read-link" href="${a.url}">Read article →</a></p></div></article>`).join("")
+      : `<p>No results for “${q.replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}”. Try another keyword, or browse <a href="categories.html">all categories</a>.</p>`;
   };
   const run = () => {
     const q = searchInput.value.trim().toLowerCase();
@@ -113,3 +113,67 @@ if (researchInput) {
     if (empty) empty.hidden = shown > 0;
   });
 }
+
+// ---- Top-notch polish: menu a11y, chip state, counts, progress, scrollspy ----
+(function () {
+  const btn = document.querySelector(".menu-btn");
+  const nav = document.getElementById("main-nav");
+  if (btn && nav) {
+    const sync = () => btn.setAttribute("aria-label", nav.classList.contains("open") ? "Close menu" : "Open menu");
+    btn.addEventListener("click", sync);
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); sync(); } });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { nav.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); sync(); btn.focus(); } });
+  }
+  // Filter chips: aria-pressed + live count
+  const chips = document.querySelectorAll(".chip[data-filter]");
+  if (chips.length) {
+    const count = document.createElement("p");
+    count.className = "result-count"; count.setAttribute("aria-live", "polite");
+    const grid = document.querySelector("[data-category]")?.closest(".grid,section,main");
+    chips[0].closest(".chips")?.after(count);
+    const update = () => {
+      const shown = [...document.querySelectorAll("[data-category]")].filter((el) => el.style.display !== "none").length;
+      count.textContent = shown + (shown === 1 ? " article" : " articles");
+    };
+    chips.forEach((chip) => chip.addEventListener("click", () => {
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+      update();
+    }));
+    update();
+  }
+  // Reading progress + back to top (long pages)
+  if (document.querySelector(".prose,.research-layout")) {
+    const bar = document.createElement("div");
+    bar.className = "read-progress"; bar.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bar);
+    const top = document.createElement("button");
+    top.className = "to-top"; top.type = "button"; top.textContent = "↑";
+    top.setAttribute("aria-label", "Back to top");
+    top.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    document.body.appendChild(top);
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+        top.classList.toggle("show", scrollY > 700);
+        ticking = false;
+      });
+    };
+    addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  }
+  // TOC scrollspy
+  const tocLinks = [...document.querySelectorAll(".toc a[href^='#']")];
+  if (tocLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(tocLinks.map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        tocLinks.forEach((a) => a.classList.remove("active"));
+        byId.get(en.target.id)?.classList.add("active");
+      });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    byId.forEach((a, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  }
+})();
