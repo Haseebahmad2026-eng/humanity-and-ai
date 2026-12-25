@@ -1,33 +1,40 @@
 #!/usr/bin/env python3
-"""HUMAN one beat -> 4 strings -> AI circle orbit hero sign (2026-12-25).
+"""HUMAN one beat -> 5 strings -> AI corners -> AI text hero sign (2026-12-25).
 
-One beat from HUMAN converts into four strings, each string carrying its own beat one by one in sequence, then a beat keeps orbiting around the AI circle passing its 4 corners (each corner flashes as the beat reaches it), smooth spline SMIL (Android/in-app browsers, no cached-CSS dependency).
+One beat from HUMAN converts into five strings barabar, then a beat goes inside AI: first around its 4 corners, then one beat inside to the AI text, then the AI text highlights/glows. Smooth spline SMIL (Android/in-app browsers, no cached-CSS dependency).
 Idempotent. Run after regeneration.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-4strings-barabar1"
+CSS_VER = "20261225-5strings-ai-text1"
 
 ECG = "M18 208h42q10-16 20 0h22l9 12 17-82 19 118 12-48q12-22 24 0h24"
 STRINGS = [
-    ("M207 208 C285 162 368 150 452 170", "#E8A33D"),
-    ("M207 208 C290 190 370 188 448 196", "#FFF3D6"),
-    ("M207 208 C290 220 370 222 448 218", "#A8D8F0"),
-    ("M207 208 C285 250 368 262 452 244", "#38BDF8"),
+    ("M207 208 C285 156 368 144 452 164", "#E8A33D"),
+    ("M207 208 C290 182 370 180 448 186", "#F5D9A8"),
+    ("M207 208 C295 208 375 208 446 208", "#FFF3D6"),
+    ("M207 208 C290 234 370 236 448 230", "#A8D8F0"),
+    ("M207 208 C285 260 368 272 452 252", "#38BDF8"),
 ]
 
-# Timeline (7.5s loop, smooth professional): ONE beat from HUMAN
-# first (0-1.2s), then it converts into FOUR beats - each separate
-# in its own string, all four barabar: same start, same 1.8s
+# Timeline (9.5s loop, smooth professional): ONE beat from HUMAN
+# first (0-1.2s), then it converts into FIVE beats - each separate
+# in its own string, all five barabar: same start, same 1.8s
 # duration, same spline easing, arriving together (1.2-3.0s) -
-# then a beat orbits the AI circle 4 corners (3.0-6.6s), pause, loop.
-CYCLE = 7.5
+# then a beat goes inside AI: first around its 4 corners
+# (3.0-6.2s), then one beat inside to the AI text (6.2-7.4s),
+# then the AI text highlights/glows (7.4-8.7s), pause, loop.
+CYCLE = 9.5
 ECG_DUR = 1.2
-STRING_DUR = 1.8  # all four strings barabar: same start + duration
+STRING_DUR = 1.8  # all five strings barabar: same start + duration
 ORBIT_BEGIN = ECG_DUR + STRING_DUR
-ORBIT_DUR = 3.6
+ORBIT_DUR = 3.2
+INNER_BEGIN = ORBIT_BEGIN + ORBIT_DUR
+INNER_DUR = 1.2
+TEXT_BEGIN = INNER_BEGIN + INNER_DUR
+TEXT_DUR = 1.3
 
 def _frac(t):
     return f"{t / CYCLE:.4f}"
@@ -70,7 +77,7 @@ def _ecg_beats():
 def _strings():
     out = []
     for i, (d, c) in enumerate(STRINGS):
-        begin = ECG_DUR  # barabar: all four string beats start together
+        begin = ECG_DUR  # barabar: all five string beats start together
         out.append(f'<path d="{d}" stroke="{c}" stroke-width="3.6" fill="none" stroke-linecap="round"/>')
         out.append(_highlight(d, begin, STRING_DUR, c, 9))
         out.append(_travel(d, begin, STRING_DUR, 12, c, max_opacity=.35))
@@ -128,20 +135,46 @@ def _orbit():
     return "".join(out)
 
 def _medallion_glow():
-    """AI centre glows once as the four barabar string beats arrive together."""
-    hit = ECG_DUR + STRING_DUR
-    vals = ["0", "0", ".95", "0", "0"]
-    times = ["0", _frac(hit - .3), _frac(hit), _frac(hit + .45), "1"]
-    return (f'<circle cx="478" cy="208" r="56" fill="none" stroke="#FFF3D6" '
-            f'stroke-width="4" opacity="0">'
+    """AI text highlight glow after the inner beat reaches the text."""
+    vals = ["0", "0", ".95", ".95", "0", "0"]
+    times = ["0", _frac(TEXT_BEGIN), _frac(TEXT_BEGIN + .25),
+             _frac(TEXT_BEGIN + TEXT_DUR - .3), _frac(TEXT_BEGIN + TEXT_DUR), "1"]
+    return (f'<circle class="ai-text-glow" cx="478" cy="208" r="56" fill="none" stroke="#FFF3D6" '
+            f'stroke-width="5" opacity="0">'
             f'<animate attributeName="opacity" values="{";".join(vals)}" '
             f'keyTimes="{";".join(times)}" dur="{CYCLE}s" '
+            f'repeatCount="indefinite"/></circle>'
+            f'<circle class="ai-text-glow" cx="478" cy="208" r="46" fill="#FFF3D6" opacity="0">'
+            f'<animate attributeName="opacity" values="0;0;.28;.28;0;0" '
+            f'keyTimes="{";".join(times)}" dur="{CYCLE}s" '
             f'repeatCount="indefinite"/></circle>')
+
+INNER = "M478 42 C575 72 592 195 522 252 C470 294 414 252 478 208"
+
+def _inner_beat():
+    """One beat inside AI, spiralling to the AI text after the corners."""
+    return (_highlight(INNER, INNER_BEGIN, INNER_DUR, "#FFF3D6", 8)
+            + _travel(INNER, INNER_BEGIN, INNER_DUR, 14, "#38BDF8",
+                      max_opacity=.35, cls="ai-inner-beat")
+            + _travel(INNER, INNER_BEGIN, INNER_DUR, 7.5, "#FFFBEF",
+                      stroke="#38BDF8", sw=3, cls="ai-inner-beat"))
+
+def _ai_text():
+    times = ";".join(["0", _frac(TEXT_BEGIN), _frac(TEXT_BEGIN + .25),
+                      _frac(TEXT_BEGIN + TEXT_DUR - .3),
+                      _frac(TEXT_BEGIN + TEXT_DUR), "1"])
+    return ('<text class="ai-text" x="478" y="226" text-anchor="middle" '
+            'font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#F3E9CF">'
+            f'<animate attributeName="fill" values="#F3E9CF;#F3E9CF;#FFFFFF;#FFE9A8;#F3E9CF;#F3E9CF" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="font-size" values="46;46;53;53;46;46" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/>'
+            'AI</text>')
 
 SIGN = (
     '<div class="orb pulse-hero human-ai-sign">'
     '<svg viewBox="-6 0 652 420" role="img" '
-    'aria-label="One human heartbeat beat converting into four strings, each carrying its own beat barabar into an AI intelligence circle, then a beat orbiting around its four corners">'
+    'aria-label="One human heartbeat beat converting into five strings barabar into an AI intelligence circle, then a beat around its four corners, then inside to the AI text which highlights">'
     '<defs>'
     '<radialGradient id="haCircle" cx="50%" cy="42%">'
     '<stop offset="0%" stop-color="#1D3A66"/><stop offset="62%" stop-color="#10233F"/>'
@@ -174,15 +207,13 @@ SIGN = (
     f'<animate attributeName="opacity" values=".7;1;.7;.7" keyTimes="0;{_frac(.66)};{_frac(ECG_DUR)};1" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
     '<text x="112" y="300" text-anchor="middle" font-family="Arial,sans-serif" '
     'font-size="19" letter-spacing="6" fill="#E8DCC3">HUMAN</text>'
-    # four strings into the AI centre, one beat each, barabar together
+    # five strings into the AI centre, one beat each, barabar together
     + _strings() +
     # AI centre
     '<circle cx="478" cy="208" r="52" fill="#071426" stroke="url(#haRing)" stroke-width="3.4"/>'
     '<circle cx="478" cy="208" r="42" fill="none" stroke="#38BDF8" stroke-width="1.6" '
     'stroke-dasharray="4 6" opacity=".55"/>'
-    + _medallion_glow() + _orbit() +
-    '<text x="478" y="226" text-anchor="middle" font-family="Georgia,serif" '
-    'font-size="46" font-weight="bold" fill="#F3E9CF">AI</text>'
+    + _orbit() + _inner_beat() + _medallion_glow() + _ai_text() +
     '<text x="478" y="398" text-anchor="middle" font-family="Arial,sans-serif" '
     'font-size="19" letter-spacing="6" fill="#E8DCC3">INTELLIGENCE</text>'
     '</svg></div>'

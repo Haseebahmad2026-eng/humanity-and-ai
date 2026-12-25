@@ -1,30 +1,35 @@
 #!/usr/bin/env python3
-"""Compact HUMAN one beat -> 4 strings -> AI orbit logo, top header.
+"""Compact HUMAN one beat -> 5 strings -> AI corners -> AI text logo, top header.
 
-One beat from HUMAN converts into four strings, each carrying its own beat, all four barabar (together, equal timing), then a beat orbits around the AI circle passing its 4 corners. Smooth spline SMIL. Idempotent. Run after regeneration / human_ai_sign.py.
+One beat from HUMAN converts into five strings barabar, then a beat goes inside AI: first around its 4 corners, then inside to the AI text, then the AI text highlights. Smooth spline SMIL. Idempotent. Run after regeneration / human_ai_sign.py.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-4strings-barabar1"
+CSS_VER = "20261225-5strings-ai-text1"
 
 ECG = "M3 29h11q3-5 6 0h6l3 4 6-18 7 28 4-14q4-7 8 0h6"
 STRINGS = [
-    ("M60 29 C76 17 90 15 105 19", "#E8A33D"),
-    ("M60 29 C77 25 91 24 104 27", "#FFF3D6"),
-    ("M60 29 C77 32 91 32 104 32", "#A8D8F0"),
-    ("M60 29 C76 40 90 42 105 39", "#38BDF8"),
+    ("M60 29 C76 15 90 13 105 17", "#E8A33D"),
+    ("M60 29 C77 21 91 20 104 23", "#F5D9A8"),
+    ("M60 29 C78 29 92 29 104 29", "#FFF3D6"),
+    ("M60 29 C77 37 91 38 104 35", "#A8D8F0"),
+    ("M60 29 C76 43 90 45 105 41", "#38BDF8"),
 ]
 
-# Same timeline as hero: one HUMAN beat first, then it converts
-# into four beats barabar (all 4 strings together, equal timing),
-# then orbit around the AI circle's 4 corners. 7.5s loop.
-CYCLE = 7.5
+# Same timeline as hero: one HUMAN beat first, then five beats
+# barabar, then inside AI around 4 corners, then inner beat to the
+# AI text, then AI text highlights. 9.5s loop.
+CYCLE = 9.5
 ECG_DUR = 1.2
-STRING_DUR = 1.8  # all four strings barabar: same start + duration
+STRING_DUR = 1.8  # all five strings barabar: same start + duration
 ORBIT_BEGIN = ECG_DUR + STRING_DUR
-ORBIT_DUR = 3.6
+ORBIT_DUR = 3.2
+INNER_BEGIN = ORBIT_BEGIN + ORBIT_DUR
+INNER_DUR = 1.2
+TEXT_BEGIN = INNER_BEGIN + INNER_DUR
+TEXT_DUR = 1.3
 
 
 def _frac(t):
@@ -67,7 +72,7 @@ def _ecg_beats():
 def _strings():
     out = []
     for i, (d, c) in enumerate(STRINGS):
-        begin = ECG_DUR  # barabar: all four together
+        begin = ECG_DUR  # barabar: all five together
         out.append(f'<path d="{d}" stroke="{c}" stroke-width="1.9" fill="none" stroke-linecap="round"/>')
         out.append(_highlight(d, begin, STRING_DUR, c, 4.8))
         out.append(_travel(d, begin, STRING_DUR, 6, c, max_opacity=.35))
@@ -113,14 +118,38 @@ def _orbit():
     return "".join(out)
 
 def _medallion_glow():
-    hit = ECG_DUR + STRING_DUR  # four barabar beats arrive together
-    vals = ["0", "0", ".95", "0", "0"]
-    times = ["0", _frac(hit - .3), _frac(hit), _frac(hit + .45), "1"]
-    return (f'<circle cx="118" cy="29" r="13.5" fill="none" stroke="#FFF3D6" '
-            f'stroke-width="2" opacity="0">'
-            f'<animate attributeName="opacity" values="{";".join(vals)}" '
-            f'keyTimes="{";".join(times)}" dur="{CYCLE}s" '
-            f'repeatCount="indefinite"/></circle>')
+    """AI text highlight glow after the inner beat reaches the text."""
+    times = ";".join(["0", _frac(TEXT_BEGIN), _frac(TEXT_BEGIN + .25),
+                      _frac(TEXT_BEGIN + TEXT_DUR - .3),
+                      _frac(TEXT_BEGIN + TEXT_DUR), "1"])
+    return (f'<circle class="ai-text-glow" cx="118" cy="29" r="14.5" fill="none" stroke="#FFF3D6" '
+            f'stroke-width="2.4" opacity="0">'
+            f'<animate attributeName="opacity" values="0;0;.95;.95;0;0" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
+            f'<circle class="ai-text-glow" cx="118" cy="29" r="11" fill="#FFF3D6" opacity="0">'
+            f'<animate attributeName="opacity" values="0;0;.3;.3;0;0" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/></circle>')
+
+INNER = "M118 2 C142 8 146 32 128 44 C114 53 104 42 118 29"
+
+def _inner_beat():
+    return (_highlight(INNER, INNER_BEGIN, INNER_DUR, "#FFF3D6", 4.6)
+            + _travel(INNER, INNER_BEGIN, INNER_DUR, 6, "#38BDF8",
+                      max_opacity=.35, cls="ai-inner-beat")
+            + _travel(INNER, INNER_BEGIN, INNER_DUR, 3.1, "#FFFBEF",
+                      stroke="#38BDF8", cls="ai-inner-beat"))
+
+def _ai_text():
+    times = ";".join(["0", _frac(TEXT_BEGIN), _frac(TEXT_BEGIN + .25),
+                      _frac(TEXT_BEGIN + TEXT_DUR - .3),
+                      _frac(TEXT_BEGIN + TEXT_DUR), "1"])
+    return ('<text class="ai-text" x="118" y="34" text-anchor="middle" '
+            'font-family="Georgia,serif" font-size="12.5" font-weight="bold" fill="#F3E9CF">'
+            f'<animate attributeName="fill" values="#F3E9CF;#F3E9CF;#FFFFFF;#FFE9A8;#F3E9CF;#F3E9CF" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="font-size" values="12.5;12.5;14.5;14.5;12.5;12.5" '
+            f'keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/>'
+            'AI</text>')
 
 LOGO = (
     '<svg class="logo-mark human-ai-logo" viewBox="0 0 150 58" aria-hidden="true" focusable="false">'
@@ -151,20 +180,18 @@ LOGO = (
     '<circle cx="35" cy="15" r="3.6" fill="#FFF3D6">'
     f'<animate attributeName="r" values="3.6;5.6;3.6;3.6" keyTimes="0;{_frac(.66)};{_frac(1.0)};1" '
     f'dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
-    # four strings into the AI centre, one beat each, barabar together
+    # five strings into the AI centre, one beat each, barabar together
     + _strings() +
-    # AI centre medallion, glows as the four beats arrive together
+    # AI centre medallion; text highlights after inner beat
     '<circle cx="118" cy="29" r="12.5" fill="#071426" stroke="url(#hlRing)" stroke-width="1.8"/>'
-    + _medallion_glow() + _orbit() +
-    '<text x="118" y="34" text-anchor="middle" font-family="Georgia,serif" '
-    'font-size="12.5" font-weight="bold" fill="#F3E9CF">AI</text>'
+    + _orbit() + _inner_beat() + _medallion_glow() + _ai_text() +
     '</svg>'
 )
 
 CSS = """
 /* ===== HEADER HUMAN -> AI LOGO (2026-12-25) =====
-   Same 4-strings AI-orbit design as the hero sign, small in the top
-   menu bar, live barabar 4-strings beat. Hero sign unchanged. */
+   Same 5-strings AI design as the hero sign, small in the top
+   menu bar, live barabar 5-strings beat, corners, inner beat, AI text highlight. */
 .logo-mark.human-ai-logo{width:98px;height:auto;flex:0 0 auto;overflow:visible;
  filter:drop-shadow(0 0 7px rgba(240,199,94,.45)) drop-shadow(0 0 9px rgba(56,189,248,.3))}
 .logo:hover .logo-mark.human-ai-logo{transform:scale(1.04)}

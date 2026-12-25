@@ -207,30 +207,33 @@ for f in html_files:
 if "PROFESSIONAL MENU BAR" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
     errors.append("style.css: professional menu bar CSS missing")
 
-# Header HUMAN -> AI logo: screenshot design, ONE HUMAN beat first
-# (0-1.2s) -> converts into 4 beats, each separate in its own string
-# gold/beige/light-blue/blue, all barabar: same begin 1.2s, equal 1.8s
-# -> orbit beat around AI 4 corners (begin 3.0s), 7.5s cycle; hero kept.
+# Header HUMAN -> AI logo: ONE HUMAN beat first (0-1.2s) -> converts
+# into 5 beats barabar in 5 strings (begin 1.2s, equal 1.8s) -> beat
+# inside AI around 4 corners (3.0s) -> inner beat to AI text (6.2s)
+# -> AI text highlights, 9.5s cycle; hero kept.
 for f in html_files:
     t = f.read_text(encoding="utf-8")
     head = t.split("</header>")[0]
     if head.count('class="logo-mark human-ai-logo"') != 1:
         errors.append(f"{f.relative_to(ROOT)}: header human-ai logo missing/duplicated")
-    # barabar: 4 strings x (highlight + glow dot + core dot animates) all
-    # begin together at 1.2s; orbit begins 3.0s; no one-by-one begins.
-    if head.count('begin="1.2s"') < 20 or 'begin="3.0s"' not in head:
-        errors.append(f"{f.relative_to(ROOT)}: header logo barabar 4-strings (begin 1.2s x20) / orbit (3.0s) missing")
-    if 'class="orbit-beat"' not in head or head.count('class="ai-corner"') != 4:
-        errors.append(f"{f.relative_to(ROOT)}: header logo AI orbit/4 corners missing")
+    # barabar: 5 strings x (highlight + glow dot + core dot animates) all
+    # begin together at 1.2s; orbit 3.0s; inner beat 6.2s to AI text.
+    if head.count('begin="1.2s"') < 25 or 'begin="3.0s"' not in head or 'begin="6.2s"' not in head:
+        errors.append(f"{f.relative_to(ROOT)}: header logo barabar 5-strings (begin 1.2s x25) / orbit (3.0s) / inner (6.2s) missing")
+    if 'class="orbit-beat"' not in head or head.count('class="ai-corner"') != 4 \
+            or 'class="ai-inner-beat"' not in head or 'class="ai-text"' not in head \
+            or 'class="ai-text-glow"' not in head:
+        errors.append(f"{f.relative_to(ROOT)}: header logo AI orbit/4 corners/inner beat/AI text highlight missing")
 _idx = (ROOT / "index.html").read_text(encoding="utf-8")
 if 'class="orb pulse-hero human-ai-sign"' not in _idx:
     errors.append("index.html: hero human-ai sign missing (must keep)")
 if 'class="pulse-divider"' in _idx or "dividerGrad" in _idx:
     errors.append("index.html: pulse divider strip present (removed 2026-12-25, must stay gone)")
-if _idx.count('begin="1.2s"') < 40 or _idx.count('begin="3.0s"') < 2:
-    errors.append("index.html: hero+header barabar 4-strings (begin 1.2s) / orbit (3.0s) missing")
-if 'class="orbit-beat"' not in _idx or _idx.count('class="ai-corner"') < 4:
-    errors.append("index.html: hero AI orbit/4 corners missing")
+if _idx.count('begin="1.2s"') < 50 or _idx.count('begin="3.0s"') < 2 or _idx.count('begin="6.2s"') < 2:
+    errors.append("index.html: hero+header barabar 5-strings (begin 1.2s) / orbit (3.0s) / inner (6.2s) missing")
+if 'class="orbit-beat"' not in _idx or _idx.count('class="ai-corner"') < 8 \
+        or _idx.count('class="ai-inner-beat"') < 4 or _idx.count('class="ai-text"') < 2:
+    errors.append("index.html: hero AI orbit/4 corners/inner beat/AI text highlight missing")
 for _txt in (">HUMAN</text>", ">AI</text>", ">INTELLIGENCE</text>", "#E8A33D", "#FFF3D6", "#A8D8F0", "#38BDF8"):
     if _txt not in _idx:
         errors.append(f"index.html: hero screenshot text/colour {_txt} missing")

@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-4strings-barabar1"
+CSS_VER = "20261225-5strings-ai-text1"
 DIVIDER_RE = re.compile(r'<div class="pulse-divider".*?</div>\n?', re.S)
 
 
