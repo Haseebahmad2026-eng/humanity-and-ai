@@ -246,7 +246,7 @@ def homepage():
 <h1>Understanding AI. Protecting Humanity. Exploring Our Future.</h1>
 <p class="lede">Independent research and insights into how artificial intelligence is transforming human civilization.</p>
 <a class="btn" href="research.html">Explore the research</a><a class="btn ghost" href="categories.html">Browse categories</a>
-<div class="hero-stats"><div><strong>{len(CATEGORIES)}</strong>Research categories</div><div><strong>{len(PUBLISHED)}</strong>Published articles</div><div><strong>100%</strong>Sources cited</div></div></div>
+<div class="hero-stats"><div><strong>Categories</strong>Research areas</div><div><strong>{len(PUBLISHED)}</strong>Published articles</div><div><strong>100%</strong>Sources cited</div></div></div>
 <div class="orb">{ORB}</div></div></section>
 <div class="wrap">
 <div class="notice"><strong>Editorial note:</strong> {len(PUBLISHED)} research articles are published after human fact-checking and editorial approval; {len(DRAFTS)} remain <em>in editorial review</em> and are labelled as drafts, per our <a href="editorial-policy.html">Editorial Policy</a>.</div>
@@ -354,11 +354,11 @@ def category_pages():
         out.append(write(f"categories/{file}.html",
                          head(f"{name} | {SITE_NAME}", intro[:160], f"categories/{file}.html", 1) + body + foot(1)))
     # Categories index
-    items = "".join(f'<article class="card"><img src="assets/images/categories/{c[1]}.svg" alt="Illustration for {esc(c[2])}" loading="lazy" width="640" height="320"><div class="pad"><h3><a href="categories/{c[1]}.html">{esc(c[2])}</a></h3><p>{esc(c[3])}</p><p class="meta">{len(by_cat(c[0]))} article(s)</p></div></article>' for c in CATEGORIES)
-    body = page_head("Categories", "Thirteen research areas covering how artificial intelligence affects humanity, society, science and the future of civilization.",
+    items = "".join(f'<article class="card"><img src="assets/images/categories/{c[1]}.svg" alt="Illustration for {esc(c[2])}" loading="lazy" width="640" height="320"><div class="pad"><h3><a href="categories/{c[1]}.html">{esc(c[2])}</a></h3><p>{esc(c[3])}</p><p class="meta">{len(by_cat(c[0]))} article{'s' if len(by_cat(c[0]))!=1 else ''}</p></div></article>' for c in CATEGORIES)
+    body = page_head("Categories", "Research areas covering how artificial intelligence affects humanity, society, science and the future of civilization.",
                      '<a href="index.html">Home</a> › Categories')
     body += f'<div class="wrap"><section class="block"><div class="cat-list">{items}</div></section></div>' + newsletter(0)
-    out.append(write("categories.html", head(f"Categories | {SITE_NAME}", "All 13 The AI Pulse research categories.", "categories.html", 0) + body + foot(0)))
+    out.append(write("categories.html", head(f"Categories | {SITE_NAME}", "The AI Pulse research categories.", "categories.html", 0) + body + foot(0)))
     return out
 
 def author_pages():
