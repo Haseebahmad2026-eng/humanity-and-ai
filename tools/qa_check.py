@@ -207,6 +207,23 @@ for f in html_files:
 if "PROFESSIONAL MENU BAR" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
     errors.append("style.css: professional menu bar CSS missing")
 
+# Header HUMAN -> AI logo: same 4-strings AI-circle design, small, live
+# sequential beat (string begins at 1.0/3.2/5.4/7.6s of the 8.8s cycle);
+# hero sign kept on homepage.
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    head = t.split("</header>")[0]
+    if head.count('class="logo-mark human-ai-logo"') != 1:
+        errors.append(f"{f.relative_to(ROOT)}: header human-ai logo missing/duplicated")
+    for begin in ('begin="1.0s"','begin="3.2s"','begin="5.4s"','begin="7.6s"'):
+        if begin not in head:
+            errors.append(f"{f.relative_to(ROOT)}: header logo sequential beat {begin} missing")
+            break
+if 'class="orb pulse-hero human-ai-sign"' not in (ROOT / "index.html").read_text(encoding="utf-8"):
+    errors.append("index.html: hero human-ai sign missing (must keep)")
+if "HEADER HUMAN -> AI LOGO" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
+    errors.append("style.css: header human-ai logo CSS missing")
+
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

@@ -1100,3 +1100,25 @@ header.site.scrolled .nav{padding-top:9px}
 @media(max-width:760px){.pulse-hero.human-ai-sign{display:block;padding:12px 4px 4px}
  .human-ai-sign svg{max-width:100%}}
 @media print{.human-ai-sign{box-shadow:none}}
+
+/* ===== HEADER HUMAN -> AI LOGO (2026-12-25) =====
+   Same 4-strings AI-circle design as the hero sign, small in the top
+   menu bar, live sequential beat. Hero sign unchanged. */
+.logo-mark.human-ai-logo{width:98px;height:auto;flex:0 0 auto;overflow:visible;
+ filter:drop-shadow(0 0 7px rgba(240,199,94,.45)) drop-shadow(0 0 9px rgba(56,189,248,.3))}
+.logo:hover .logo-mark.human-ai-logo{transform:scale(1.04)}
+@media(max-width:1023px){.logo-mark.human-ai-logo{width:82px}}
+@media(max-width:640px){
+ .nav{gap:8px}
+ .logo{font-size:1.14rem;gap:6px}
+ .logo-mark.human-ai-logo{width:68px}
+ .nav-search{width:42px;height:42px}
+ .nav-subscribe{min-height:42px;padding:8px 13px;font-size:.72rem}}
+@media(max-width:430px){
+ .nav{gap:7px;padding-left:10px;padding-right:10px}
+ .logo{font-size:1.03rem;gap:5px}
+ .logo-mark.human-ai-logo{width:60px}
+ .menu-btn{padding:9px 11px;min-height:44px}
+ .nav-search{width:40px;height:40px}
+ .nav-subscribe{min-height:40px;padding:8px 10px;font-size:.66rem;letter-spacing:.03em}}
+@media(prefers-reduced-motion:reduce){.logo:hover .logo-mark.human-ai-logo{transform:none}}
