@@ -409,7 +409,7 @@ def articles_page():
 <section class="block"><div class="section-head"><h2>Featured</h2></div>{cards(featured,0)}</section>
 <section class="block"><div class="section-head"><h2>Browse by Category</h2></div><div class="chips">{chips}</div>
 {cards(ARTICLES,0)}</section>{ad_slot()}</div>""" + newsletter(0)
-    return write("articles.html", head(f"All Articles | {SITE_NAME}", "All The AI Pulse research articles, with category filtering and search.", "articles.html", 0) + body + foot(0))
+    return write("articles.html", head(f"All Articles | {SITE_NAME}", "Read every The AI Pulse article on AI and humanity: jobs, healthcare, education, privacy, deepfakes, the economy and life in 2050, sources included.", "articles.html", 0) + body + foot(0))
 
 def search_page():
     body = page_head("Search", "Search article titles, summaries, categories and keywords.",
@@ -421,7 +421,7 @@ def search_page():
     return write("search.html", head(f"Search | {SITE_NAME}", "Search The AI Pulse research articles.", "search.html", 0) + body + foot(0))
 
 POLICIES = {
-    "about.html": ("About Us", "About The AI Pulse: purpose, vision, independence and educational mission.",
+    "about.html": ("About Us", "About The AI Pulse: an independent, evidence-first research magazine examining how AI affects humanity, work, health, education and freedom.",
         """<h2>Our Purpose</h2><p>The AI Pulse is an independent educational and research-based digital publication exploring how artificial intelligence is transforming humanity, society, science, technology, education, healthcare, business and the future of civilization.</p>
 <h2>Our Vision</h2><p>AI is changing the world. We help international readers — students, researchers, educators, technology professionals and the general public — understand what it means for humanity, in clear language and with evidence.</p>
 <h2>Independence</h2><p>We are independent. We claim no university, institutional or corporate affiliation, and no organisation endorses or controls our editorial decisions. Sources we cite are credited in every article.</p>
