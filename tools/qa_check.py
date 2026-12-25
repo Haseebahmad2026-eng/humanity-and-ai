@@ -104,6 +104,10 @@ for f in html_files:
     if 'content="width=device-width, initial-scale=1"' not in t: errors.append(f"{f.relative_to(ROOT)}: readable responsive viewport missing")
     if 'width=1280' in t: errors.append(f"{f.relative_to(ROOT)}: fixed 1280 viewport makes phone text unreadable")
     if "user-scalable=no" in t or "maximum-scale" in t: errors.append(f"{f.relative_to(ROOT)}: pinch-zoom blocked")
+    # Pictures stay clean: no visible "AI picture" overlay/chip/label on images or cards.
+    # (Alt text and a discreet caption line under an article hero are allowed.)
+    if re.search(r">\s*AI picture\s*<", t, re.I) or re.search(r'class="[^"]*(ai-picture|picture-label|image-label|img-label|picture-chip|image-chip)[^"]*"', t, re.I):
+        errors.append(f"{f.relative_to(ROOT)}: visible AI picture label on image/card")
 for name in ["index.html","articles.html","latest.html","trending.html","research.html"]:
     t = (ROOT/name).read_text(encoding="utf-8")
     if "Read article" not in t and "Open research page" not in t: errors.append(f"{name}: short-card read affordance missing")

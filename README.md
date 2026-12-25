@@ -296,7 +296,9 @@ Each of the 24 articles has a photorealistic AI-generated picture of fictional
 real-looking people in a scene matching the article topic, under
 `assets/images/articles/people/<slug>.svg` (1400x788, JPEG embedded in SVG for GitHub text push). Used as article
 hero, short-card thumbnail, homepage/category/related image and OG image.
-Captioned on every article as an AI-generated illustration of fictional
-people — not a photograph of real individuals, not a researcher portrait and
-not research evidence. Researcher name cards are unchanged.
+Pictures are clean — no "AI picture" overlay, chip or label on any image or
+card (QA-enforced). Alt text (and, where present, a discreet caption line
+under the article hero) identifies each as an AI-generated illustration of
+fictional people — not a photograph of real individuals, not a researcher
+portrait and not research evidence. Researcher name cards are unchanged.
 - Pulse sign upgrade 2026-12-25: professional ECG heartbeat (P-wave/QRS/T-wave) with cinematic gold-to-beige-to-sky gradient + layered glow across logo.svg, favicon, masthead mark, homepage heartbeat-to-AI-circuit hero, pulse divider and graded accents; travelling-light animation, reduced-motion safe. Assets cache-busted ?v=20261225-pulse-grade.
