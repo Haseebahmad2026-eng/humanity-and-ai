@@ -941,3 +941,5 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:2fr 1fr 1fr}
 @media(max-width:1023px){footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:1fr 1fr}}
 @media(max-width:640px){footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:1fr}}
+.about-description{font-size:1.22rem;line-height:1.65;color:#43331D;border-left:4px solid #D9A62E;padding-left:18px;margin:0 0 34px}
+.owner-line{margin-top:38px;padding-top:18px;border-top:1px solid rgba(138,109,31,.35);font-weight:650;color:#43331D}

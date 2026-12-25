@@ -425,7 +425,7 @@ def search_page():
 
 POLICIES = {
     "about.html": ("About Us", "About The AI Pulse: an independent, evidence-first research magazine examining how AI affects humanity, work, health, education and freedom.",
-        """<h2>Our Purpose</h2><p>The AI Pulse is an independent educational and research-based digital publication exploring how artificial intelligence is transforming humanity, society, science, technology, education, healthcare, business and the future of civilization.</p>
+        """<p class="about-description">The AI Pulse is an independent research magazine exploring how artificial intelligence affects people, work, health, education, privacy and our shared future.</p><h2>Our Purpose</h2><p>The AI Pulse is an independent educational and research-based digital publication exploring how artificial intelligence is transforming humanity, society, science, technology, education, healthcare, business and the future of civilization.</p>
 <h2>Our Vision</h2><p>AI is changing the world. We help international readers — students, researchers, educators, technology professionals and the general public — understand what it means for humanity, in clear language and with evidence.</p>
 <h2>Independence</h2><p>We are independent. We claim no university, institutional or corporate affiliation, and no organisation endorses or controls our editorial decisions. Sources we cite are credited in every article.</p>
 <h2>Educational Mission</h2><p>We distinguish verified facts from opinion and prediction, present benefits and risks together, explain limitations and uncertainty, and never fabricate statistics, research papers, authors or quotations. No article is published without human fact-checking and editorial approval.</p>
@@ -436,7 +436,7 @@ POLICIES = {
 <li>Can AI threaten human freedom?</li>
 <li>How can humanity benefit from AI without losing control?</li></ul>
 <p>We are a serious independent research publication, not just a source of AI tools information: Learn. Research. Discover. Transform.</p>
-<h2>Who We Are</h2><p>Meet our <a href="authors/index.html">authors and editorial team</a>, read our <a href="editorial-policy.html">Editorial Policy</a>, or <a href="contact.html">contact us</a>.</p>"""),
+<h2>Who We Are</h2><p>Meet our <a href="authors/index.html">authors and editorial team</a>, read our <a href="editorial-policy.html">Editorial Policy</a>, or <a href="contact.html">contact us</a>.</p><p class="owner-line">Owner: Haseeb Ahmad</p>"""),
     "editorial-policy.html": ("Editorial Policy", "How The AI Pulse researches, fact-checks, references and corrects its articles.",
         """<h2>Research Standards</h2><p>Articles are based on reliable sources: peer-reviewed research, universities, research institutions and official reports where available. Every article includes references with direct source links.</p>
 <h2>Fact-Checking</h2><p>Drafts are reviewed by a human editor before publication. We never invent research, statistics, authors, quotations or references, and we separate evidence from prediction.</p>

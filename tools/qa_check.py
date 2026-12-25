@@ -156,6 +156,13 @@ if re.search(r'>\s*Follow\s*<', _about) or ">RSS Feed<" in _about:
 if not (ROOT / "rss.xml").exists():
     errors.append("rss.xml missing (keep feed file for SEO)")
 
+# About short description + owner final line; no location/Follow RSS.
+if 'class="about-description"' not in _about: errors.append("about.html: short website description missing")
+_main = re.search(r'<main id="main">(.*?)</main>', _about, re.S)
+if not _main or not _main.group(1).rstrip().endswith('<p class="owner-line">Owner: Haseeb Ahmad</p></div></div>'):
+    errors.append("about.html: Owner: Haseeb Ahmad is not the final line of About content")
+if _about.count("Owner: Haseeb Ahmad") != 1: errors.append("about.html: owner line missing/duplicated")
+
 # security guards (secure1)
 import json as _json
 for f in html_files:
