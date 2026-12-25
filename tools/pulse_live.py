@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-livepulse"
+CSS_VER = "20261225-livepulse3"
 
 GRAD = ('<linearGradient id="{i}" x1="0" y1="0" x2="1" y2="0">'
         '<stop offset="0" stop-color="#8A6D1F"/><stop offset=".28" stop-color="#E3B341"/>'
@@ -46,43 +46,30 @@ DIVIDER = ('<div class="pulse-divider" aria-hidden="true"><svg viewBox="0 0 1200
            '<circle class="pulse-node d2" cx="1196" cy="22" r="3.4" fill="#7DD3FC"/></svg></div>')
 
 CSS = """
-/* ===== LIVE HEARTBEAT PULSE SIGN (2026-12-25) =====
-   Heart-monitor trace: bright head + fading trail travel the ECG in
-   heartbeat rhythm (QRS burst, then rest), peak glows lub-dub, circuit
-   node blinks on arrival. CSS-only, light, reduced-motion safe. */
-.pulse-trail{stroke-dasharray:22 78;opacity:.55;animation:pulseTrail 2.8s linear infinite}
-.pulse-head{stroke-dasharray:4.5 95.5;filter:drop-shadow(0 0 5px rgba(255,243,214,.95)) drop-shadow(0 0 12px rgba(227,179,65,.75));animation:pulseHead 2.8s linear infinite}
-@keyframes pulseHead{
- 0%{stroke-dashoffset:4.5;opacity:0}4%{opacity:1}
- 16%{stroke-dashoffset:-17.5}27%{stroke-dashoffset:-33.5}
- 34%{stroke-dashoffset:-47.5}41%{stroke-dashoffset:-60.5}
- 52%{stroke-dashoffset:-76.5}63%{stroke-dashoffset:-90.5}
- 70%{stroke-dashoffset:-99.5;opacity:1}74%,100%{stroke-dashoffset:-99.5;opacity:0}}
-@keyframes pulseTrail{
- 0%{stroke-dashoffset:22;opacity:0}4%{opacity:.55}
- 16%{stroke-dashoffset:0}27%{stroke-dashoffset:-16}
- 34%{stroke-dashoffset:-30}41%{stroke-dashoffset:-43}
- 52%{stroke-dashoffset:-59}63%{stroke-dashoffset:-73}
- 70%{stroke-dashoffset:-82;opacity:.55}76%,100%{stroke-dashoffset:-82;opacity:0}}
-.pulse-peak{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(255,243,214,.9));animation:pulsePeak 2.8s linear infinite}
-@keyframes pulsePeak{
- 0%,26%{transform:scale(.75);opacity:.65}
- 32%{transform:scale(1.85);opacity:1}38%{transform:scale(1);opacity:.9}
- 43%{transform:scale(1.45);opacity:1}50%,100%{transform:scale(.75);opacity:.65}}
-.pulse-node{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(125,211,252,.9));animation:pulseNode 2.8s linear infinite}
-.pulse-node.d2{animation-delay:.28s}
-@keyframes pulseNode{
- 0%,58%{transform:scale(.8);opacity:.6}
- 66%{transform:scale(1.9);opacity:1}74%,100%{transform:scale(.8);opacity:.6}}
+/* ===== LIVE HEARTBEAT PULSE SIGN v3 (2026-12-25) =====
+   Original screenshot sign kept as-is (thin elegant gold ECG -> beige
+   circuit step -> sky node); only a subtle advance: a soft live beam
+   travels the trace like a heartbeat. v1 beam was too faint/invisible
+   on phones; v2 was too thick. v3: original strokes, visible beam. */
+.pulse-line{stroke-dasharray:none;animation:none}
+.pulse-trail{stroke-dasharray:26 74;opacity:.8;animation:pulseTrail 2.4s linear infinite}
+.pulse-head{stroke-dasharray:7 93;filter:drop-shadow(0 0 5px rgba(255,243,214,.95)) drop-shadow(0 0 11px rgba(227,179,65,.8));animation:pulseHead 2.4s linear infinite}
+@keyframes pulseHead{0%{stroke-dashoffset:7;opacity:0}5%{opacity:1}88%{stroke-dashoffset:-86;opacity:1}94%,100%{stroke-dashoffset:-93;opacity:0}}
+@keyframes pulseTrail{0%{stroke-dashoffset:26;opacity:0}5%{opacity:.8}88%{stroke-dashoffset:-55;opacity:.8}94%,100%{stroke-dashoffset:-74;opacity:0}}
+.pulse-peak{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(255,243,214,.9));animation:pulsePeak 2.4s linear infinite}
+@keyframes pulsePeak{0%,28%{transform:scale(.8);opacity:.7}36%{transform:scale(1.9);opacity:1}44%{transform:scale(1);opacity:.9}50%{transform:scale(1.5);opacity:1}60%,100%{transform:scale(.8);opacity:.7}}
+.pulse-node{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(125,211,252,.9));animation:pulseNode 2.4s linear infinite}
+.pulse-node.d2{animation-delay:.25s}
+@keyframes pulseNode{0%,74%{transform:scale(.85);opacity:.65}84%{transform:scale(2);opacity:1}94%,100%{transform:scale(.85);opacity:.65}}
 .circuit-live{stroke-dasharray:7 5;animation:circuitFlow 1.6s linear infinite}
 @keyframes circuitFlow{to{stroke-dashoffset:-24}}
 .pulse-divider{padding:0;line-height:0;background:linear-gradient(180deg,#070E1C,#0B1220 70%,transparent)}
-.pulse-divider svg{height:44px}
+.pulse-divider svg{height:44px;width:100%;display:block}
 .logo-mark{overflow:visible}
 @media(max-width:760px){.pulse-hero{display:block}.pulse-hero svg{max-width:350px}}
 @media(prefers-reduced-motion:reduce){
  .pulse-trail,.pulse-head,.pulse-peak,.pulse-node,.circuit-live{animation:none}
- .pulse-head{opacity:0}.pulse-trail{opacity:.3;stroke-dashoffset:-30}}
+ .pulse-head{opacity:1;stroke-dashoffset:-45}.pulse-trail{opacity:.6;stroke-dashoffset:-10}}
 @media print{.pulse-trail,.pulse-head{display:none}}
 """
 
