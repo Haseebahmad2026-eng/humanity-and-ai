@@ -223,6 +223,7 @@ CHROME_HEAD = """<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&amp;family=Inter:wght@400;550;650;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":{headline},"author":{{"@type":"Organization","name":{org}}},"publisher":{{"@type":"Organization","name":"HUMANITY & AI"}},"mainEntityOfPage":"{base}/research/{slug}.html","image":"{base}/assets/images/research/{slug}.svg","isBasedOn":{src}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"{base}/"}},{{"@type":"ListItem","position":2,"name":"Research","item":"{base}/research.html"}},{{"@type":"ListItem","position":3,"name":{org},"item":"{base}/research/{slug}.html"}}]}}</script>
 </head>
 <body class="research-page" style="--a:{accent}">
 <a class="skip" href="#main">Skip to content</a>

@@ -6,10 +6,10 @@ Total files: 196. Articles: 23 published. Research pages: 20.
 | File | Purpose | Size (bytes) |
 |---|---|---:|
 | `404.html` | Site page / asset | 4100 |
-| `MANIFEST.md` | This manifest | 13814 |
+| `MANIFEST.md` | This manifest | 18054 |
 | `QA-REPORT.md` | QA audit report | 9731 |
 | `README.md` | Deployment + publishing guide | 15478 |
-| `SEO-GUIDE.md` | SEO/Search Console guide | 3411 |
+| `SEO-GUIDE.md` | SEO/Search Console guide | 4597 |
 | `_headers` | Cloudflare security headers | 414 |
 | `about.html` | Site page / asset | 5868 |
 | `articles.html` | Site page / asset | 36502 |
@@ -145,26 +145,26 @@ Total files: 196. Articles: 23 published. Research pages: 20.
 | `latest.html` | Site page / asset | 30255 |
 | `privacy-policy.html` | Site page / asset | 4903 |
 | `research.html` | Site page / asset | 37584 |
-| `research/alphafold-protein-structure-database.html` | Research source page (name + picture, clickable) | 7910 |
-| `research/apa-chatbots-mental-health-advisory.html` | Research source page (name + picture, clickable) | 8427 |
-| `research/european-commission-ai-act.html` | Research source page (name + picture, clickable) | 8184 |
-| `research/fao-digital-agriculture.html` | Research source page (name + picture, clickable) | 8413 |
-| `research/iea-energy-and-ai.html` | Research source page (name + picture, clickable) | 7681 |
-| `research/ilo-automation-and-work.html` | Research source page (name + picture, clickable) | 7641 |
-| `research/imf-artificial-intelligence.html` | Research source page (name + picture, clickable) | 7777 |
-| `research/ipcc-climate-science.html` | Research source page (name + picture, clickable) | 8097 |
-| `research/nature-alphafold-paper.html` | Research source page (name + picture, clickable) | 7594 |
-| `research/nist-ai-risk-management-framework.html` | Research source page (name + picture, clickable) | 8861 |
-| `research/oecd-ai-policy-observatory.html` | Research source page (name + picture, clickable) | 8923 |
-| `research/ohchr-human-rights-and-ai.html` | Research source page (name + picture, clickable) | 7915 |
-| `research/stanford-ai-index.html` | Research source page (name + picture, clickable) | 9547 |
-| `research/unesco-ethics-of-ai.html` | Research source page (name + picture, clickable) | 9358 |
-| `research/unicef-ai-and-children.html` | Research source page (name + picture, clickable) | 7499 |
-| `research/united-nations-global-ai-governance.html` | Research source page (name + picture, clickable) | 7615 |
-| `research/wef-future-of-jobs-2025.html` | Research source page (name + picture, clickable) | 7564 |
-| `research/who-artificial-intelligence-health.html` | Research source page (name + picture, clickable) | 8505 |
-| `research/who-large-multi-modal-models.html` | Research source page (name + picture, clickable) | 8232 |
-| `research/world-bank-development-and-ai.html` | Research source page (name + picture, clickable) | 7784 |
+| `research/alphafold-protein-structure-database.html` | Research source page (name + picture, clickable) | 8405 |
+| `research/apa-chatbots-mental-health-advisory.html` | Research source page (name + picture, clickable) | 8922 |
+| `research/european-commission-ai-act.html` | Research source page (name + picture, clickable) | 8655 |
+| `research/fao-digital-agriculture.html` | Research source page (name + picture, clickable) | 8917 |
+| `research/iea-energy-and-ai.html` | Research source page (name + picture, clickable) | 8151 |
+| `research/ilo-automation-and-work.html` | Research source page (name + picture, clickable) | 8123 |
+| `research/imf-artificial-intelligence.html` | Research source page (name + picture, clickable) | 8257 |
+| `research/ipcc-climate-science.html` | Research source page (name + picture, clickable) | 8584 |
+| `research/nature-alphafold-paper.html` | Research source page (name + picture, clickable) | 8048 |
+| `research/nist-ai-risk-management-framework.html` | Research source page (name + picture, clickable) | 9373 |
+| `research/oecd-ai-policy-observatory.html` | Research source page (name + picture, clickable) | 9379 |
+| `research/ohchr-human-rights-and-ai.html` | Research source page (name + picture, clickable) | 8417 |
+| `research/stanford-ai-index.html` | Research source page (name + picture, clickable) | 10030 |
+| `research/unesco-ethics-of-ai.html` | Research source page (name + picture, clickable) | 9809 |
+| `research/unicef-ai-and-children.html` | Research source page (name + picture, clickable) | 7953 |
+| `research/united-nations-global-ai-governance.html` | Research source page (name + picture, clickable) | 8090 |
+| `research/wef-future-of-jobs-2025.html` | Research source page (name + picture, clickable) | 8033 |
+| `research/who-artificial-intelligence-health.html` | Research source page (name + picture, clickable) | 8990 |
+| `research/who-large-multi-modal-models.html` | Research source page (name + picture, clickable) | 8711 |
+| `research/world-bank-development-and-ai.html` | Research source page (name + picture, clickable) | 8249 |
 | `robots.txt` | Robots rules | 79 |
 | `rss.xml` | RSS feed | 14574 |
 | `search.html` | Site page / asset | 4314 |
@@ -199,5 +199,5 @@ Total files: 196. Articles: 23 published. Research pages: 20.
 | `tools/design_upgrade.py` | Generator / QA tool | 22762 |
 | `tools/generate.py` | Generator / QA tool | 50730 |
 | `tools/qa_check.py` | Generator / QA tool | 6006 |
-| `tools/research_pages.py` | Research pages + short cards generator | 36661 |
+| `tools/research_pages.py` | Research pages + short cards generator | 37023 |
 | `trending.html` | Site page / asset | 14884 |

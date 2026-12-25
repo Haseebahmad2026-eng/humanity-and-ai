@@ -14,8 +14,10 @@ This guide makes the site technically ready and easy to monitor.
 - Unique SEO title + meta description on every page (automated check in QA-REPORT.md)
 - Canonical URL on every page; clean, descriptive URLs
 - Open Graph + Twitter/X cards with image
-- Article JSON-LD on article pages; Breadcrumb JSON-LD; Organization JSON-LD on the
-  homepage (independent publication — no fake affiliation or address)
+- Article JSON-LD on article and research pages; Breadcrumb JSON-LD; Organization
+  JSON-LD on the homepage (independent publication — no fake affiliation/address)
+- 20 research-source pages (`research/<slug>.html`) in sitemap, internally linked
+  from every citing article card and the Research Library index
 - `sitemap.xml` (published pages only; drafts excluded), `robots.txt`, `rss.xml`
 - Descriptive image alt text; lazy-loaded, sized images; mobile-first responsive layout
 - Internal linking: nav, breadcrumbs, related articles, category chips
@@ -60,3 +62,20 @@ This guide makes the site technically ready and easy to monitor.
 - Optional Google Analytics: set `gaMeasurementId` in `assets/js/main.js`
   (update the Privacy Policy before enabling any analytics or AdSense).
 - Re-check monthly: indexing coverage, top queries, crawl errors, page speed.
+
+## After Cloudflare goes live — exact order (do not submit before live)
+
+1. Confirm the actual assigned `pages.dev` address opens the homepage, an
+   article, a research page, `sitemap.xml` and `robots.txt` in a browser.
+2. If the assigned subdomain differs from `humanity-and-ai.pages.dev`,
+   search-and-replace the canonical base everywhere and redeploy first.
+3. Search Console → Add property (URL prefix, actual address) → HTML-tag
+   verification → redeploy → Verify.
+4. Sitemaps → submit `sitemap.xml`; check it reads 74 URLs (23 articles,
+   20 research pages, indexes, categories, policy pages).
+5. URL Inspection → Request indexing: homepage, research.html, then top
+   articles. Indexing/ranking is Google's decision — never guaranteed,
+   and a new site commonly takes weeks to appear meaningfully.
+6. Note: pages use a fixed 1280 desktop viewport (owner's desktop-on-mobile
+   order), which can affect Google's mobile-usability signals; monitor
+   Search Console and reconsider if it harms indexing.
