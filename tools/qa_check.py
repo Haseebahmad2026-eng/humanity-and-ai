@@ -166,6 +166,18 @@ if not _main or not _main.group(1).rstrip().endswith('<p class="owner-line">Owne
     errors.append("about.html: Owner: Haseeb Ahmad is not the final line of About content")
 if _about.count("Owner: Haseeb Ahmad") != 1: errors.append("about.html: owner line missing/duplicated")
 
+# Categories pill/chip sections removed by owner order; nav Categories + category pages stay.
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    if 'class="chips"' in t or 'class="chip"' in t or 'class="chip ' in t:
+        errors.append(f"{f.relative_to(ROOT)}: categories pill/chip section present (must be removed)")
+    if "Browse by Category" in t or "Topics &amp; Categories" in t or "Related Categories" in t:
+        errors.append(f"{f.relative_to(ROOT)}: removed categories pill heading present")
+if 'href="categories.html">Categories</a>' not in (ROOT / "index.html").read_text(encoding="utf-8"):
+    errors.append("index.html: Categories nav/menu link missing (must keep)")
+if not (ROOT / "categories.html").exists():
+    errors.append("categories.html missing (must keep category pages)")
+
 # security guards (secure1)
 import json as _json
 for f in html_files:

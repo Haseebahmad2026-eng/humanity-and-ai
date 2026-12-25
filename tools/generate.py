@@ -347,11 +347,8 @@ def category_pages():
     out = []
     for slug, file, name, intro in CATEGORIES:
         arts = by_cat(slug)
-        related_cats = [c for c in CATEGORIES if c[0] != slug][:4]
         body = page_head(name, intro, f'<a href="../index.html">Home</a> › <a href="../categories.html">Categories</a> › {esc(name)}')
-        body += f'<div class="wrap"><section class="block"><div class="section-head"><h2>Articles in {esc(name)}</h2></div>{cards(arts,1)}</section>'
-        body += '<section class="block"><div class="section-head"><h2>Related Categories</h2></div><div class="chips">' + "".join(
-            f'<a class="chip" href="{c[1]}.html">{esc(c[2])}</a>' for c in related_cats) + "</div></section></div>" + newsletter(1)
+        body += f'<div class="wrap"><section class="block"><div class="section-head"><h2>Articles in {esc(name)}</h2></div>{cards(arts,1)}</section></div>' + newsletter(1)
         out.append(write(f"categories/{file}.html",
                          head(f"{name} | {SITE_NAME}", intro[:160], f"categories/{file}.html", 1) + body + foot(1)))
     # Categories index
@@ -389,16 +386,12 @@ def research_page():
                      '<a href="index.html">Home</a> › Research &amp; Studies')
     body += f"""<div class="wrap">
 <section class="block"><div class="section-head"><h2>Scientific Highlights</h2></div>{cards(highlights,0)}</section>
-<section class="block"><div class="section-head"><h2>Topics &amp; Categories</h2></div><div class="chips">""" + "".join(
-        f'<a class="chip" href="categories/{c[1]}.html">{esc(c[2])}</a>' for c in CATEGORIES) + f"""</div></section>
 <section class="block"><div class="prose"><h2>Sources We Rely On</h2>
 <p>Every article cites its sources with direct links and publication information where available. The institutions and publications below are sources we read and cite — not affiliations or endorsements.</p>
 <ol class="refs">{src_html}</ol></div></section></div>""" + newsletter(0)
     return write("research.html", head(f"Research & Studies | {SITE_NAME}", "AI research highlights and studies with direct source links.", "research.html", 0) + body + foot(0))
 
 def articles_page():
-    chips = '<button class="chip active" data-filter="all">All</button>' + "".join(
-        f'<button class="chip" data-filter="{c[0]}">{esc(c[2])}</button>' for c in CATEGORIES)
     featured = [a for a in ARTICLES if a.get("featured")]
     body = page_head("All Articles", "Every The AI Pulse research article, written in plain human language with sources you can check. Anything still labelled “In editorial review” is a draft awaiting approval.",
                      '<a href="index.html">Home</a> › Articles')
@@ -408,8 +401,7 @@ def articles_page():
 <div style="display:flex;gap:10px;flex-wrap:wrap"><input id="articles-search" name="q" type="search" placeholder="e.g. jobs, privacy, healthcare" style="flex:1;min-width:220px">
 <button type="submit">Search</button></div></form>
 <section class="block"><div class="section-head"><h2>Featured</h2></div>{cards(featured,0)}</section>
-<section class="block"><div class="section-head"><h2>Browse by Category</h2></div><div class="chips">{chips}</div>
-{cards(ARTICLES,0)}</section>{ad_slot()}</div>""" + newsletter(0)
+<section class="block">{cards(ARTICLES,0)}</section>{ad_slot()}</div>""" + newsletter(0)
     return write("articles.html", head(f"All Articles | {SITE_NAME}", "Read every The AI Pulse article on AI and humanity: jobs, healthcare, education, privacy, deepfakes, the economy and life in 2050, sources included.", "articles.html", 0) + body + foot(0))
 
 def search_page():
