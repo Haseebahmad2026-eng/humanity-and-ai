@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://humanity-and-ai.pages.dev/sitemap.xml
+Sitemap: https://the-ai-pulse.pages.dev/sitemap.xml

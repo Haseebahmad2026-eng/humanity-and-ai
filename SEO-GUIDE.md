@@ -1,9 +1,9 @@
 # The AI Pulse — SEO Guide
 
-Canonical base used throughout the package: **https://humanity-and-ai.pages.dev**
+Canonical base used throughout the package: **https://the-ai-pulse.pages.dev**
 (the expected free Cloudflare Pages address). If Cloudflare assigns a different
 subdomain, update it everywhere before submitting to Google: search-and-replace
-`https://humanity-and-ai.pages.dev` in the HTML files, `sitemap.xml`, `robots.txt`
+`https://the-ai-pulse.pages.dev` in the HTML files, `sitemap.xml`, `robots.txt`
 and `rss.xml` — or edit `SITE_URL` in `tools/generate.py` and regenerate.
 
 **No ranking or indexing is guaranteed.** Google decides what to index and rank.
@@ -26,7 +26,7 @@ This guide makes the site technically ready and easy to monitor.
 ## Google Search Console setup (free)
 
 1. Go to Google Search Console and sign in with your Google account.
-2. Add property → **URL prefix** → enter `https://humanity-and-ai.pages.dev`
+2. Add property → **URL prefix** → enter `https://the-ai-pulse.pages.dev`
    (or your actual assigned subdomain).
 3. Verify ownership with the **HTML tag** method: copy the verification code into
    the commented placeholder in every page `<head>`
@@ -40,7 +40,7 @@ This guide makes the site technically ready and easy to monitor.
 ## Checking indexing status
 
 - Search Console → **Pages** report: indexed vs not indexed, with reasons.
-- `site:humanity-and-ai.pages.dev` in Google search shows indexed pages (approximate).
+- `site:the-ai-pulse.pages.dev` in Google search shows indexed pages (approximate).
 - New sites take time; drafts with `noindex` correctly stay out until published.
 
 ## Fixing common crawl errors
@@ -67,7 +67,7 @@ This guide makes the site technically ready and easy to monitor.
 
 1. Confirm the actual assigned `pages.dev` address opens the homepage, an
    article, a research page, `sitemap.xml` and `robots.txt` in a browser.
-2. If the assigned subdomain differs from `humanity-and-ai.pages.dev`,
+2. If the assigned subdomain differs from `the-ai-pulse.pages.dev`,
    search-and-replace the canonical base everywhere and redeploy first.
 3. Search Console → Add property (URL prefix, actual address) → HTML-tag
    verification → redeploy → Verify.

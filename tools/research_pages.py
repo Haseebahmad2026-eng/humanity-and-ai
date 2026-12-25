@@ -15,7 +15,7 @@ import html, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://humanity-and-ai.pages.dev"
+BASE = "https://the-ai-pulse.pages.dev"
 
 # url -> slug, name, research title, initials, accent, finding, summary, benefit, danger, limit
 R = {

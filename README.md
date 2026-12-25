@@ -1,7 +1,7 @@
 # The AI Pulse — Static Website
 
 Independent AI research magazine.
-> **Rebrand 2026-12-25:** renamed from HUMANITY & AI to **The AI Pulse** (owner's choice). Address unchanged: https://humanity-and-ai.pages.dev/ — canonicals, repo name and article URLs unchanged. New pulse-line logo/favicon in `assets/images/logo.svg` + `favicon.svg`.
+> **Rebrand 2026-12-25:** renamed from HUMANITY & AI to **The AI Pulse** (owner's choice). Canonical address: https://the-ai-pulse.pages.dev/ (new Cloudflare Pages project `the-ai-pulse`, same GitHub repo; old humanity-and-ai.pages.dev still works). Repo name unchanged. New pulse-line logo/favicon in `assets/images/logo.svg` + `favicon.svg`.
  **Pure static HTML5 / CSS3 / vanilla JavaScript.**
 No server, no database, no paid API, no Node.js required to run or deploy.
 Works on Cloudflare Pages free tier with a free `pages.dev` subdomain and free HTTPS.
@@ -51,14 +51,14 @@ web hosting paths are case-sensitive.
    You should see the `humanity-and-ai/` folder with `index.html` inside it.
 2. In Chrome, open the Cloudflare dashboard, sign in (free account, no card for Pages free tier).
 3. **Workers & Pages → Create → Pages → Upload assets.**
-4. Project name: `humanity-and-ai` (this becomes `humanity-and-ai.pages.dev` if available).
+4. Project name: `the-ai-pulse` (this becomes `the-ai-pulse.pages.dev` if available).
 5. Upload the **contents of the `humanity-and-ai/` folder** (so `index.html` is at the root of the upload).
 6. **Build command: none / leave empty. Output directory: `/` (root).**
 7. Deploy. Open your `*.pages.dev` address and test Home, Articles, Categories, Search on your phone.
 8. HTTPS is automatic on `pages.dev`.
 
-If the subdomain differs from `humanity-and-ai.pages.dev`, update the canonical/sitemap
-domain: search-and-replace `https://humanity-and-ai.pages.dev` in the HTML files,
+If the subdomain differs from `the-ai-pulse.pages.dev`, update the canonical/sitemap
+domain: search-and-replace `https://the-ai-pulse.pages.dev` in the HTML files,
 `sitemap.xml`, `robots.txt`, `rss.xml` (or edit `SITE_URL` in `tools/generate.py` and regenerate).
 
 ## Deploy via GitHub (recommended for updates)
@@ -192,10 +192,10 @@ sitemap/RSS updates → upload those changed files to GitHub (Chrome, Desktop si
 Cloudflare auto-deploys on the commit to `main`. After you approve the article,
 remove its draft badge/`noindex` and confirm its sitemap/RSS entries in the same way.
 
-Expected free address: **https://humanity-and-ai.pages.dev** — Cloudflare assigns the
+Expected free address: **https://the-ai-pulse.pages.dev** — Cloudflare assigns the
 actual subdomain from the project name and its availability. If Cloudflare assigns a
 different name, update the canonical/sitemap base everywhere (search-and-replace
-`https://humanity-and-ai.pages.dev`, or edit `SITE_URL` in `tools/generate.py` and regenerate).
+`https://the-ai-pulse.pages.dev`, or edit `SITE_URL` in `tools/generate.py` and regenerate).
 
 ## Design system (professional upgrade, 2026-12-24)
 

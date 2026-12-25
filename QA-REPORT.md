@@ -2,7 +2,7 @@
 
 Date: 2026-12-24. Package: plain static HTML/CSS/JS for Cloudflare Pages.
 **Live URL: none yet** — pending the owner's GitHub/Cloudflare account step.
-Expected free address: https://humanity-and-ai.pages.dev (Cloudflare assigns the
+Expected free address: https://the-ai-pulse.pages.dev (Cloudflare assigns the
 actual subdomain by project name/availability; update canonical base if different).
 **GitHub repository:** https://github.com/Haseebahmad2026-eng/humanity-and-ai (files pushed to `main`). Hosting config: Cloudflare
 Pages, framework preset None, build command empty, output directory `/`, free
@@ -35,7 +35,7 @@ channel title (invalid XML); fixed in the generator and re-verified.
 ## SEO checklist
 
 - [x] Unique title + meta description every page (54/54)
-- [x] Canonical URLs (base https://humanity-and-ai.pages.dev, update if different)
+- [x] Canonical URLs (base https://the-ai-pulse.pages.dev, update if different)
 - [x] Open Graph + Twitter/X cards
 - [x] Article JSON-LD + Breadcrumb JSON-LD; Organization JSON-LD (no fake affiliation)
 - [x] XML sitemap, robots.txt, rss.xml (lowercase, case-sensitive hosting)
@@ -143,7 +143,7 @@ still pending the owner's GitHub authorization tap; the site is not live yet.
   74 unique titles/descriptions/canonicals, 23 articles, 20 research pages.
 - Local serve HTTP 200: /, article, research page, research index,
   sitemap, research SVG, CSS. JS syntax checked (node --check).
-- Cloudflare public site went LIVE 2026-12-25 at https://humanity-and-ai.pages.dev/ (verified HTTP 200).
+- Cloudflare public site went LIVE 2026-12-25 at humanity-and-ai.pages.dev (verified HTTP 200); canonical domain switched 2026-12-25 to https://the-ai-pulse.pages.dev/ (new Pages project, same repo; old address still works).
 
 ## Readable beige / vertical feed / interface QA (2026-12-25)
 - Fixed unreadable phone fonts: removed fixed width=1280 viewport from
@@ -158,14 +158,14 @@ still pending the owner's GitHub authorization tap; the site is not live yet.
 - tools/qa_check.py PASS after changes (74 pages, 3,070 links).
 
 ## Update 2026-12-25 — AI people pictures, live site
-Live at https://humanity-and-ai.pages.dev/ (Cloudflare Pages auto-deploy from
+Live at https://the-ai-pulse.pages.dev/ (Cloudflare Pages auto-deploy from
 GitHub main). 23/23 articles received topic-matched photorealistic
 AI-generated fictional-people JPEGs (1400x788, ~146-310 KB each), wired into
 heroes/cards/homepage/categories/related/articles.json/OG with
 "AI-generated illustration of fictional people" alt text and captions.
 QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
 
-- Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.
+- Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); repo unchanged; canonical address later switched to the-ai-pulse.pages.dev (2026-12-25).
 
 - 2026-12-25 top-notch detail polish: CSP font fix (Fraunces/Inter now load), theme-color/og:locale/apple-touch-icon, decoding=async + featured fetchpriority, reading progress, back-to-top, TOC scrollspy, menu/chip aria states + result counts, search escaping, nav underline, card sheen, print + forced-colours styles, cache headers. QA PASS.
 
@@ -176,3 +176,6 @@ QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
 - 2026-12-25 clean pictures: verified no visible "AI picture" overlay/chip/label on any image or card (alt text and discreet under-hero caption only); QA checker now fails if such a label returns.
 
 - 2026-12-25: short separate references + Read more verified across 24 articles (96 cards); QA PASS.
+
+## Canonical domain switch (2026-12-25)
+- Canonical base switched humanity-and-ai.pages.dev -> https://the-ai-pulse.pages.dev/ across canonicals, OG URLs, sitemap.xml, robots.txt, RSS, structured data, articles.json, templates and generator defaults (tools/generate.py SITE_URL, tools/research_pages.py BASE). Old address still serves the same site; both Cloudflare Pages projects auto-deploy from GitHub main.

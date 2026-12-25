@@ -23,7 +23,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools" / "article-sources"
-SITE_URL = "https://humanity-and-ai.pages.dev"  # change if your pages.dev subdomain differs
+SITE_URL = "https://the-ai-pulse.pages.dev"  # change if your pages.dev subdomain differs
 SITE_NAME = "The AI Pulse"
 TAGLINE = "AI Is Changing the World. Let’s Understand What It Means for Humanity."
 TODAY = date.today().isoformat()
@@ -552,7 +552,7 @@ def templates():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{SEO_TITLE}} | The AI Pulse</title>
 <meta name="description" content="{{SEO_DESCRIPTION}}">
-<link rel="canonical" href="https://humanity-and-ai.pages.dev/articles/{{FILE}}.html">
+<link rel="canonical" href="https://the-ai-pulse.pages.dev/articles/{{FILE}}.html">
 <meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{SUMMARY}}">
 <meta property="og:type" content="article">
 <meta name="robots" content="noindex"><!-- remove ONLY after editorial approval -->
@@ -596,7 +596,7 @@ def templates():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{CATEGORY}} | The AI Pulse</title>
 <meta name="description" content="{{CATEGORY_INTRO}}">
-<link rel="canonical" href="https://humanity-and-ai.pages.dev/categories/{{FILE}}.html">
+<link rel="canonical" href="https://the-ai-pulse.pages.dev/categories/{{FILE}}.html">
 <link rel="stylesheet" href="../assets/css/style.css"></head>
 <body><main id="main">
 <section class="page-head"><div class="wrap">

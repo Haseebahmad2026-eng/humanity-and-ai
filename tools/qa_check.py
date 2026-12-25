@@ -108,6 +108,15 @@ for f in html_files:
     # (Alt text and a discreet caption line under an article hero are allowed.)
     if re.search(r">\s*AI picture\s*<", t, re.I) or re.search(r'class="[^"]*(ai-picture|picture-label|image-label|img-label|picture-chip|image-chip)[^"]*"', t, re.I):
         errors.append(f"{f.relative_to(ROOT)}: visible AI picture label on image/card")
+# Canonical domain is the-ai-pulse.pages.dev; old domain must not return in served files.
+for f in html_files:
+    if "humanity-and-ai.pages.dev" in f.read_text(encoding="utf-8"):
+        errors.append(f"{f.relative_to(ROOT)}: old canonical domain humanity-and-ai.pages.dev")
+for name in ["sitemap.xml", "rss.xml", "robots.txt", "assets/data/articles.json"]:
+    if "humanity-and-ai.pages.dev" in (ROOT / name).read_text(encoding="utf-8"):
+        errors.append(f"{name}: old canonical domain humanity-and-ai.pages.dev")
+if "Sitemap: https://the-ai-pulse.pages.dev/sitemap.xml" not in robots:
+    errors.append("robots.txt: sitemap line not on canonical domain")
 for name in ["index.html","articles.html","latest.html","trending.html","research.html"]:
     t = (ROOT/name).read_text(encoding="utf-8")
     if "Read article" not in t and "Open research page" not in t: errors.append(f"{name}: short-card read affordance missing")
