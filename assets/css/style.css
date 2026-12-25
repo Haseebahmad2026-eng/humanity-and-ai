@@ -704,3 +704,10 @@ footer.site{border-top:3px solid transparent;border-image:var(--pulse-grad) 1}
   .pulse-flow{opacity:.3}
 }
 @media print{.pulse-flow{display:none}}
+/* short separate references */
+.references-short{margin-top:36px}
+.references-short>h2{margin-bottom:6px}
+.ref-intro{color:var(--muted);margin:0 0 16px}
+.researcher-card .r-writer{margin:0 0 6px;font-size:.8rem;font-weight:650;color:#7A5A12;letter-spacing:.01em}
+.researcher-card .r-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;background:var(--navy);color:#F3E9CF!important;text-decoration:none}
+.researcher-card .r-link:hover{background:#16263F}

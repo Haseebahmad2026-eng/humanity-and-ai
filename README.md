@@ -302,3 +302,5 @@ under the article hero) identifies each as an AI-generated illustration of
 fictional people — not a photograph of real individuals, not a researcher
 portrait and not research evidence. Researcher name cards are unchanged.
 - Pulse sign upgrade 2026-12-25: professional ECG heartbeat (P-wave/QRS/T-wave) with cinematic gold-to-beige-to-sky gradient + layered glow across logo.svg, favicon, masthead mark, homepage heartbeat-to-AI-circuit hero, pulse divider and graded accents; travelling-light animation, reduced-motion safe. Assets cache-busted ?v=20261225-pulse-grade.
+
+- 2026-12-25 references UX: every article complete (title/subtitle/picture/summary/sections/benefits/risks-limitations/conclusion/related/share/dates/reading time); references separate short cards (short researcher name, writer "The AI Pulse Research Desk", short finding, Read more → in-site research page, original source secondary); duplicated long Source List removed. QA guards this.

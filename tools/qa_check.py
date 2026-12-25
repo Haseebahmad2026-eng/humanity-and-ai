@@ -111,6 +111,15 @@ for f in html_files:
 for name in ["index.html","articles.html","latest.html","trending.html","research.html"]:
     t = (ROOT/name).read_text(encoding="utf-8")
     if "Read article" not in t and "Open research page" not in t: errors.append(f"{name}: short-card read affordance missing")
+# Article completeness + short separate references (Read more -> research page)
+for f in sorted((ROOT/"articles").glob("*.html")):
+    t=f.read_text(encoding="utf-8")
+    for label,pat in [("title",r"<h1"),("summary",r"summary-box"),("benefits",r'id="benefits'),("risks/limitations",r'id="risks'),("conclusion",r'id="conclusion"'),("references",r'id="references"'),("related",r"Related Articles"),("share",r'class="share"'),("reading time",r"min read"),("short writer byline",r"By .*The AI Pulse Research Desk")]:
+        if not re.search(pat,t): errors.append(f"{f.relative_to(ROOT)}: article missing {label}")
+    cards=t.count('class="researcher-card"')
+    if cards==0 or t.count("Read more →")<cards: errors.append(f"{f.relative_to(ROOT)}: reference cards missing Read more")
+    if t.count('class="r-writer"')<cards: errors.append(f"{f.relative_to(ROOT)}: reference card missing writer/researcher name")
+    if "Source List" in t: errors.append(f"{f.relative_to(ROOT)}: duplicated long Source List (references must be short)")
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

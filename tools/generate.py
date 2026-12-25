@@ -46,7 +46,7 @@ CATEGORIES = [
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 AUTHORS = {
-    "editorial-team": ("The AI Pulse Editorial Team", "Research & Editorial",
+    "editorial-team": ("The AI Pulse Research Desk", "Research & Editorial",
         "The AI Pulse editorial team researches how artificial intelligence is transforming society, science, education, healthcare, business and the future of civilization. Articles are written from reliable sources, reviewed before publication, and corrected transparently when needed."),
     "asher": ("Asher", "Founder & Editor",
         "Asher is the founder and editor of The AI Pulse, an independent educational publication exploring what artificial intelligence means for humanity. He oversees editorial review: no article is published without human fact-checking and approval."),
@@ -563,7 +563,7 @@ def templates():
 <p class="breadcrumbs"><a href="../index.html">Home</a> › <a href="../categories.html">Categories</a> › {{CATEGORY}}</p>
 <span class="badge draft">In editorial review</span> <span class="badge">{{CATEGORY}}</span>
 <h1>{{HEADLINE}}</h1><p class="subtitle">{{SUBTITLE}}</p>
-<p class="meta">By The AI Pulse Editorial Team · Published {{DATE}} · Last updated {{DATE}} · {{N}} min read</p>
+<p class="meta">By The AI Pulse Research Desk · Published {{DATE}} · Last updated {{DATE}} · {{N}} min read</p>
 </div></section>
 <div class="wrap">
 <img src="../assets/images/categories/{{CATEGORY_IMAGE}}.svg" alt="{{IMAGE_ALT}}" width="1200" height="600">

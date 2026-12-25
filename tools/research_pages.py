@@ -314,10 +314,10 @@ def main():
         def repl(m):
             url = html.unescape(m.group(6) or m.group(5)); meta = R[url]
             slug, name, title, initials, accent, finding = meta[:6]
-            return (f'<div class="researcher-card"><a class="researcher-avatar" href="../research/{slug}.html" aria-label="View research page: {esc(name)}">{esc(initials)}</a>'
+            return (f'<div class="researcher-card"><a class="researcher-avatar" href="../research/{slug}.html" aria-label="Read more: {esc(name)}">{esc(initials)}</a>'
                     f'<div><h4><a href="../research/{slug}.html">{esc(name)}</a></h4>'
                     f'<p class="r-inst">{esc(title)}</p><p class="r-finding">{esc(finding)}</p>'
-                    f'<a class="r-link" href="../research/{slug}.html">View research page →</a> '
+                    f'<a class="r-link" href="../research/{slug}.html">Read more →</a> '
                     f'<a class="r-src" href="{esc(url)}" rel="noopener">Original source ↗</a></div></div>')
         s2 = CARD.sub(repl, s)
         if s2 != s: f.write_text(s2, encoding="utf-8"); changed += 1
