@@ -147,6 +147,8 @@ def main():
         if f == ROOT / "index.html":
             t = re.sub(r"<strong>\d+</strong>Published articles",
                        f"<strong>{count}</strong>Published articles", t)
+            # User order 2026-12-25: remove this line from the top (meta description kept)
+            t = t.replace('<span>The AI Pulse is an independent research magazine on how artificial intelligence is changing jobs, healthcare, education, privacy and our future.</span>', '', 1)
             t = re.sub(r'<div class="ticker">.*?</div>\n', '', t, count=1, flags=re.S)
             if 'class="ticker"' not in t:
                 ticker = (f'<div class="ticker"><div class="wrap" style="display:flex;align-items:center;gap:16px;width:100%">'
