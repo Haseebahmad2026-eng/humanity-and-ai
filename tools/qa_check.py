@@ -196,6 +196,17 @@ for need in ["Strict-Transport-Security","Content-Security-Policy","X-Content-Ty
     if need not in _h:errors.append(f"_headers missing {need}")
 if not (ROOT/"_redirects").exists() or "/tools/*" not in (ROOT/"_redirects").read_text():errors.append("_redirects must block /tools/*")
 if not (ROOT/".well-known/security.txt").exists():errors.append("missing .well-known/security.txt")
+# Professional menu bar: menu button left of logo, search + Subscribe actions.
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    if not (0 <= t.find('class="menu-btn"') < t.find('class="logo"')):
+        errors.append(f"{f.relative_to(ROOT)}: menu button is not left of logo")
+    if 'class="menu-bars"' not in t or 'class="nav-actions"' not in t \
+            or 'class="nav-search"' not in t or 'class="nav-subscribe"' not in t:
+        errors.append(f"{f.relative_to(ROOT)}: professional menu bar elements missing")
+if "PROFESSIONAL MENU BAR" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
+    errors.append("style.css: professional menu bar CSS missing")
+
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

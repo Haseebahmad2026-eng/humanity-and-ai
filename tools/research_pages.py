@@ -229,8 +229,8 @@ CHROME_HEAD = """<!DOCTYPE html>
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="wrap">AI Is Changing the World. Let’s Understand What It Means for Humanity.</div></div>
 <header class="site"><div class="nav">
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label">Menu</span></button>
 <a class="logo" href="../index.html"><svg class="logo-mark" viewBox="-2 0 60 36" aria-hidden="true" focusable="false"><defs><linearGradient id="apPulse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6D1F"/><stop offset=".28" stop-color="#E3B341"/><stop offset=".52" stop-color="#FFF3D6"/><stop offset=".78" stop-color="#A8D8F0"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs><path d="M1 20h7q2.5-4.5 5 0h4.5l2.2 3.4L25 4.5l5 26L33.5 20q3.5-6 7 0h5l3-4.5h6.5" stroke="url(#apPulse)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8.6" opacity=".13"/><path d="M1 20h7q2.5-4.5 5 0h4.5l2.2 3.4L25 4.5l5 26L33.5 20q3.5-6 7 0h5l3-4.5h6.5" stroke="url(#apPulse)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.4" opacity=".22"/><path class="pulse-line" d="M1 20h7q2.5-4.5 5 0h4.5l2.2 3.4L25 4.5l5 26L33.5 20q3.5-6 7 0h5l3-4.5h6.5" stroke="url(#apPulse)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9"/><path class="pulse-trail" d="M1 20h7q2.5-4.5 5 0h4.5l2.2 3.4L25 4.5l5 26L33.5 20q3.5-6 7 0h5l3-4.5h6.5" fill="none" stroke="#E3B341" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/><path class="pulse-head" d="M1 20h7q2.5-4.5 5 0h4.5l2.2 3.4L25 4.5l5 26L33.5 20q3.5-6 7 0h5l3-4.5h6.5" fill="none" stroke="#FFFBEF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/><circle class="pulse-peak" cx="25" cy="4.5" r="2.4" fill="#FFF3D6"/><circle class="pulse-node" cx="55" cy="15.5" r="2.1" fill="#7DD3FC"/></svg>The AI <span>Pulse</span></a>
-<button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰ Menu</button>
 <nav id="main-nav" aria-label="Main">
 <a href="../index.html">Home</a>
 <a href="../research.html" aria-current="page">Research</a>
@@ -239,7 +239,7 @@ CHROME_HEAD = """<!DOCTYPE html>
 <a href="../about.html">About</a>
 <a href="../search.html">Search</a>
 <a href="../contact.html">Contact Us</a>
-</nav></div></header>
+</nav><div class="nav-actions"><a class="nav-search" href="../search.html" aria-label="Search articles"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></a><a class="nav-subscribe" href="../index.html#newsletter">Subscribe</a></div></div></header>
 """
 
 FOOTER = """<footer class="site"><div class="wrap">

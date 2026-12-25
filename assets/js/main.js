@@ -203,3 +203,31 @@ document.querySelectorAll("form[data-prevent-submit]").forEach((f) => f.addEvent
 const els=document.querySelectorAll(".card,.section-head,.top-story-grid,.hero-grid,.researcher-card,.trust-strip");
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px",threshold:.08});
 els.forEach(el=>{el.classList.add("reveal");io.observe(el)});})();
+
+// Professional menu bar: frosted header deepens/shrinks on scroll,
+// mobile glass menu closes on outside tap.
+(function () {
+  const header = document.querySelector("header.site");
+  if (header) {
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        header.classList.toggle("scrolled", scrollY > 24);
+        ticking = false;
+      });
+    };
+    addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  }
+  const btn = document.querySelector(".menu-btn");
+  const nav = document.getElementById("main-nav");
+  if (btn && nav) {
+    document.addEventListener("click", (e) => {
+      if (nav.classList.contains("open") && !e.target.closest("header.site")) {
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Open menu");
+      }
+    });
+  }
+})();
