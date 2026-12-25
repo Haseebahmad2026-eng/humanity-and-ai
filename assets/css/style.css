@@ -816,3 +816,18 @@ footer h3{text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;font-fam
   .pullquote{padding:8px 6px}
 }
 @media(prefers-reduced-motion:reduce){.card h3 a{transition:none}}
+
+/* ===== TOP STORY cover highlight (daily latest article) ===== */
+.top-story{background:linear-gradient(180deg,#0E1830,#0B1220);color:#F3E9CF;padding:34px 0 40px;border-bottom:3px solid #C9A227}
+.top-story-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center}
+.top-story-img{display:block;border:2px solid rgba(227,179,65,.85);border-radius:6px;overflow:hidden}
+.top-story-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.top-story-badge{display:inline-block;background:linear-gradient(180deg,#B03A2A,#8E2A1E);color:#FFF6DC;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;padding:8px 14px;border-radius:4px;margin-bottom:16px}
+.top-story-kicker{color:#E9CF8F;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.85rem;margin:0 0 10px}
+.top-story h2{font-family:var(--serif);font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.top-story h2 a{color:#F3E9CF;text-decoration:none}
+.top-story h2 a:hover{text-decoration:underline;text-decoration-color:#C9A227;text-underline-offset:6px}
+.top-story p.summary{font-size:1.18rem;line-height:1.65;color:#E8DCC3;margin:0 0 20px}
+.top-story .meta{color:#CBBd97;text-transform:uppercase;letter-spacing:.07em;font-size:.84rem;margin-bottom:22px}
+.top-story .btn{background:#C9A227;color:#0B1220}
+@media(max-width:860px){.top-story-grid{grid-template-columns:1fr;gap:24px}.top-story{padding:26px 0 32px}}

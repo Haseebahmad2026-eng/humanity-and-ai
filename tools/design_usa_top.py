@@ -4,10 +4,10 @@ Original design inspired by the calibre of MIT Technology Review /
 The Verge / Wired — no copied logos, text or layouts.
 Keeps: beige readable fonts, vertical feed, pulse branding, navy/gold,
 AdSense slots, contact email, footer bottom only 'The AI Pulse'."""
-import json, re
+import html, json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-VER = "20261225-usa-top"
+VER = "20261225-top-story"
 
 CSS = r"""
 /* ===== USA TOP MAGAZINE LAYER (2026-12-25) =====
@@ -109,6 +109,23 @@ footer h3{text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;font-fam
 @media(prefers-reduced-motion:reduce){.card h3 a{transition:none}}
 """
 
+TOP_CSS = r"""
+/* ===== TOP STORY cover highlight (daily latest article) ===== */
+.top-story{background:linear-gradient(180deg,#0E1830,#0B1220);color:#F3E9CF;padding:34px 0 40px;border-bottom:3px solid #C9A227}
+.top-story-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center}
+.top-story-img{display:block;border:2px solid rgba(227,179,65,.85);border-radius:6px;overflow:hidden}
+.top-story-img img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.top-story-badge{display:inline-block;background:linear-gradient(180deg,#B03A2A,#8E2A1E);color:#FFF6DC;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;padding:8px 14px;border-radius:4px;margin-bottom:16px}
+.top-story-kicker{color:#E9CF8F;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:.85rem;margin:0 0 10px}
+.top-story h2{font-family:var(--serif);font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.top-story h2 a{color:#F3E9CF;text-decoration:none}
+.top-story h2 a:hover{text-decoration:underline;text-decoration-color:#C9A227;text-underline-offset:6px}
+.top-story p.summary{font-size:1.18rem;line-height:1.65;color:#E8DCC3;margin:0 0 20px}
+.top-story .meta{color:#CBBd97;text-transform:uppercase;letter-spacing:.07em;font-size:.84rem;margin-bottom:22px}
+.top-story .btn{background:#C9A227;color:#0B1220}
+@media(max-width:860px){.top-story-grid{grid-template-columns:1fr;gap:24px}.top-story{padding:26px 0 32px}}
+"""
+
 JS = r"""
 // USA magazine dateline in the topbar (reader's local date, en-US)
 (function () {
@@ -127,6 +144,10 @@ def main():
     if "USA TOP MAGAZINE LAYER" not in s:
         css.write_text(s.rstrip() + "\n" + CSS, encoding="utf-8")
         print("css layer added")
+    if "TOP STORY cover highlight" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
+        c = ROOT / "assets/css/style.css"
+        c.write_text(c.read_text(encoding="utf-8").rstrip() + "\n" + TOP_CSS, encoding="utf-8")
+        print("top-story css added")
     js = ROOT / "assets/js/main.js"
     s = js.read_text(encoding="utf-8")
     if "topbar-date" not in s:
@@ -156,6 +177,22 @@ def main():
                           f'<a href="{latest["url"]}">{latest["title"]}</a>'
                           f'<a class="ticker-more" href="latest.html">All latest →</a></div></div>\n')
                 t = t.replace('<main id="main">', '<main id="main">\n' + ticker, 1)
+            # Daily latest article = highlighted TOP STORY at very top (auto from articles.json)
+            t = re.sub(r'<section class="top-story">.*?</section>\n', '', t, count=1, flags=re.S)
+            esc = html.escape
+            top = (
+              '<section class="top-story"><div class="wrap top-story-grid">'
+              f'<a class="top-story-img" href="{esc(latest["url"])}" aria-label="Top story: {esc(latest["title"])}">'
+              f'<img decoding="async" fetchpriority="high" src="{esc(latest.get("image",""))}" alt="{esc(latest["title"])}" width="1400" height="788"></a>'
+              '<div><span class="top-story-badge">★ Top Story · Latest</span>'
+              f'<p class="top-story-kicker">{esc(latest.get("category",""))}</p>'
+              f'<h2><a href="{esc(latest["url"])}">{esc(latest["title"])}</a></h2>'
+              f'<p class="summary">{esc(latest.get("summary") or latest.get("subtitle",""))}</p>'
+              f'<p class="meta">{esc(latest.get("pubDate",""))} · {latest.get("readingTime","")} min read · {esc(latest.get("author",""))}</p>'
+              f'<a class="btn" href="{esc(latest["url"])}">Read the top story →</a></div>'
+              '</div></section>\n')
+            t = t.replace('<section class="hero">', top + '<section class="hero">', 1)
+
         if t != orig:
             f.write_text(t, encoding="utf-8"); changed += 1
     print(f"html updated: {changed}, articles: {count}, latest: {latest['title']}")
