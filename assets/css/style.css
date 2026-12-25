@@ -957,32 +957,6 @@ footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:2fr 1fr 1fr
 @media(max-width:640px){.share{gap:8px}.share a{flex:1 1 auto;justify-content:center;padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){.share a{transition:none}.share a:hover{transform:none}}
 
-/* ===== LIVE HEARTBEAT PULSE SIGN v3 (2026-12-25) =====
-   Original screenshot sign kept as-is (thin elegant gold ECG -> beige
-   circuit step -> sky node); only a subtle advance: a soft live beam
-   travels the trace like a heartbeat. v1 beam was too faint/invisible
-   on phones; v2 was too thick. v3: original strokes, visible beam. */
-.pulse-line{stroke-dasharray:none;animation:none}
-.pulse-trail{stroke-dasharray:26 74;opacity:.8;animation:pulseTrail 2.4s linear infinite}
-.pulse-head{stroke-dasharray:7 93;filter:drop-shadow(0 0 5px rgba(255,243,214,.95)) drop-shadow(0 0 11px rgba(227,179,65,.8));animation:pulseHead 2.4s linear infinite}
-@keyframes pulseHead{0%{stroke-dashoffset:7;opacity:0}5%{opacity:1}88%{stroke-dashoffset:-86;opacity:1}94%,100%{stroke-dashoffset:-93;opacity:0}}
-@keyframes pulseTrail{0%{stroke-dashoffset:26;opacity:0}5%{opacity:.8}88%{stroke-dashoffset:-55;opacity:.8}94%,100%{stroke-dashoffset:-74;opacity:0}}
-.pulse-peak{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(255,243,214,.9));animation:pulsePeak 2.4s linear infinite}
-@keyframes pulsePeak{0%,28%{transform:scale(.8);opacity:.7}36%{transform:scale(1.9);opacity:1}44%{transform:scale(1);opacity:.9}50%{transform:scale(1.5);opacity:1}60%,100%{transform:scale(.8);opacity:.7}}
-.pulse-node{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(125,211,252,.9));animation:pulseNode 2.4s linear infinite}
-.pulse-node.d2{animation-delay:.25s}
-@keyframes pulseNode{0%,74%{transform:scale(.85);opacity:.65}84%{transform:scale(2);opacity:1}94%,100%{transform:scale(.85);opacity:.65}}
-.circuit-live{stroke-dasharray:7 5;animation:circuitFlow 1.6s linear infinite}
-@keyframes circuitFlow{to{stroke-dashoffset:-24}}
-.pulse-divider{padding:0;line-height:0;background:linear-gradient(180deg,#070E1C,#0B1220 70%,transparent)}
-.pulse-divider svg{height:44px;width:100%;display:block}
-.logo-mark{overflow:visible}
-@media(max-width:760px){.pulse-hero{display:block}.pulse-hero svg{max-width:350px}}
-@media(prefers-reduced-motion:reduce){
- .pulse-trail,.pulse-head,.pulse-peak,.pulse-node,.circuit-live{animation:none}
- .pulse-head{opacity:1;stroke-dashoffset:-45}.pulse-trail{opacity:.6;stroke-dashoffset:-10}}
-@media print{.pulse-trail,.pulse-head{display:none}}
-
 /* ===== PROFESSIONAL MENU BAR (2026-12-25) =====
    Top-website masthead: menu LEFT, centred pulse logo, search + Subscribe
    right, clean uppercase nav row (Contact Us last), frosted sticky glass,
@@ -1084,3 +1058,29 @@ header.site.scrolled .nav{padding-top:9px}
  .nav nav.open{animation:none}
  .menu-btn:active,.nav-search:hover,.nav-subscribe:hover{transform:none}}
 @media print{.nav-actions{display:none!important}}
+
+/* ===== LIVE HEARTBEAT PULSE SIGN v3 (2026-12-25) =====
+   Original screenshot sign kept as-is (thin elegant gold ECG -> beige
+   circuit step -> sky node); only a subtle advance: a soft live beam
+   travels the trace like a heartbeat. v1 beam was too faint/invisible
+   on phones; v2 was too thick. v3: original strokes, visible beam. */
+.pulse-line{stroke-dasharray:none;animation:none}
+.pulse-trail{stroke-dasharray:26 74;opacity:.8;animation:pulseTrail 2.4s linear infinite}
+.pulse-head{stroke-dasharray:7 93;filter:drop-shadow(0 0 5px rgba(255,243,214,.95)) drop-shadow(0 0 11px rgba(227,179,65,.8));animation:pulseHead 2.4s linear infinite}
+@keyframes pulseHead{0%{stroke-dashoffset:7;opacity:0}5%{opacity:1}88%{stroke-dashoffset:-86;opacity:1}94%,100%{stroke-dashoffset:-93;opacity:0}}
+@keyframes pulseTrail{0%{stroke-dashoffset:26;opacity:0}5%{opacity:.8}88%{stroke-dashoffset:-55;opacity:.8}94%,100%{stroke-dashoffset:-74;opacity:0}}
+.pulse-peak{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(255,243,214,.9));animation:pulsePeak 2.4s linear infinite}
+@keyframes pulsePeak{0%,28%{transform:scale(.8);opacity:.7}36%{transform:scale(1.9);opacity:1}44%{transform:scale(1);opacity:.9}50%{transform:scale(1.5);opacity:1}60%,100%{transform:scale(.8);opacity:.7}}
+.pulse-node{transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 6px rgba(125,211,252,.9));animation:pulseNode 2.4s linear infinite}
+.pulse-node.d2{animation-delay:.25s}
+@keyframes pulseNode{0%,74%{transform:scale(.85);opacity:.65}84%{transform:scale(2);opacity:1}94%,100%{transform:scale(.85);opacity:.65}}
+.circuit-live{stroke-dasharray:7 5;animation:circuitFlow 1.6s linear infinite}
+@keyframes circuitFlow{to{stroke-dashoffset:-24}}
+.pulse-divider{padding:0;line-height:0;background:linear-gradient(180deg,#070E1C,#0B1220 70%,transparent)}
+.pulse-divider svg{height:44px;width:100%;display:block}
+.logo-mark{overflow:visible}
+@media(max-width:760px){.pulse-hero{display:block}.pulse-hero svg{max-width:350px}}
+@media(prefers-reduced-motion:reduce){
+ .pulse-trail,.pulse-head,.pulse-peak,.pulse-node,.circuit-live{animation:none}
+ .pulse-head{opacity:1;stroke-dashoffset:-45}.pulse-trail{opacity:.6;stroke-dashoffset:-10}}
+@media print{.pulse-trail,.pulse-head{display:none}}

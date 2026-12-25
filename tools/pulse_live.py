@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-livepulse3"
+CSS_VER = "20261225-livepulse4"
 
 GRAD = ('<linearGradient id="{i}" x1="0" y1="0" x2="1" y2="0">'
         '<stop offset="0" stop-color="#8A6D1F"/><stop offset=".28" stop-color="#E3B341"/>'
@@ -26,6 +26,7 @@ LOGO = ('<svg class="logo-mark" viewBox="-2 0 60 36" aria-hidden="true" focusabl
         f'<path class="pulse-line" d="{LOGO_D}" stroke="url(#apPulse)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9"/>'
         f'<path class="pulse-trail" d="{LOGO_D}" fill="none" stroke="#E3B341" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>'
         f'<path class="pulse-head" d="{LOGO_D}" fill="none" stroke="#FFFBEF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>'
+        '<circle r="3.2" fill="#FFFBEF"><animateMotion dur="2.2s" repeatCount="indefinite" path="'+LOGO_D+'"/></circle>'
         '<circle class="pulse-peak" cx="25" cy="4.5" r="2.4" fill="#FFF3D6"/>'
         '<circle class="pulse-node" cx="55" cy="15.5" r="2.1" fill="#7DD3FC"/></svg>')
 
@@ -41,6 +42,7 @@ DIVIDER = ('<div class="pulse-divider" aria-hidden="true"><svg viewBox="0 0 1200
            f'<path class="pulse-line" d="{DIV_D}" stroke="url(#dividerGrad)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>'
            f'<path class="pulse-trail" d="{DIV_D}" fill="none" stroke="#E3B341" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>'
            f'<path class="pulse-head" d="{DIV_D}" fill="none" stroke="#FFFBEF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>'
+           '<circle r="5" fill="#FFFBEF"><animateMotion dur="2.6s" repeatCount="indefinite" path="'+DIV_D+'"/></circle>'
            '<circle class="pulse-peak" cx="411" cy="4" r="3.2" fill="#FFF3D6"/>'
            '<circle class="pulse-node" cx="806" cy="10" r="3" fill="#7DD3FC"/>'
            '<circle class="pulse-node d2" cx="1196" cy="22" r="3.4" fill="#7DD3FC"/></svg></div>')
