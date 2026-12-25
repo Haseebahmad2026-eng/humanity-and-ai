@@ -175,7 +175,7 @@ def foot(depth):
 <div><h3>Policies</h3><a href="{r}editorial-policy.html">Editorial Policy</a><a href="{r}fact-checking-policy.html">Fact-Checking Policy</a><a href="{r}privacy-policy.html">Privacy Policy</a><a href="{r}terms.html">Terms &amp; Conditions</a><a href="{r}disclaimer.html">Disclaimer</a></div>
 <div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>
 </div>
-<p class="copyright">© {date.today().year} The AI Pulse. Original research articles; sources are credited in every article. Read our editorial and fact-checking policies to see how we work.</p>
+<p class="copyright">The AI Pulse</p>
 </div></footer>
 <script src="{r}assets/js/main.js" defer></script>
 </body>
