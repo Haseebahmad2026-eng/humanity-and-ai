@@ -180,3 +180,13 @@ if (researchInput) {
     byId.forEach((a, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 })();
+
+// USA magazine dateline in the topbar (reader's local date, en-US)
+(function () {
+  const bar = document.querySelector(".topbar-in");
+  if (!bar || bar.querySelector(".topbar-date")) return;
+  const d = document.createElement("span");
+  d.className = "topbar-date";
+  d.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  bar.prepend(d);
+})();
