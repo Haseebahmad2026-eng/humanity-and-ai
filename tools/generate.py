@@ -12,7 +12,9 @@ Edit a source, re-run this script, then re-upload / push to GitHub.
 Set `draft: false` in a source ONLY after human fact-checking and editorial
 approval; drafts are labelled "In editorial review" everywhere.
 """
-import html, json, re, shutil
+import html, json, re, shutil, sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from share_buttons import share_block
 from pathlib import Path
 from datetime import date
 
@@ -331,11 +333,7 @@ def article_page(a):
 {body_html}
 <h2 id="source-list">Source List</h2><ol class="refs">{refs}</ol>
 <p class="meta">Tags: {esc(', '.join(a.get('tags', [])))}</p>
-<div class="share" aria-label="Share this article">
-<a href="https://www.facebook.com/sharer/sharer.php?u={share_url}" rel="noopener">Share on Facebook</a>
-<a href="https://twitter.com/intent/tweet?url={share_url}&text={esc(a['title'])}" rel="noopener">Share on X</a>
-<a href="https://www.linkedin.com/sharing/share-offsite/?url={share_url}" rel="noopener">Share on LinkedIn</a>
-<a href="https://wa.me/?text={esc(a['title'])}%20{share_url}" rel="noopener">Share on WhatsApp</a></div>
+{share_block(a['title'], share_url)}
 {ad_slot()}
 <p class="writer-byline">Writer: Haseeb Ahmad</p>
 </article></div>
@@ -582,7 +580,8 @@ def templates():
 <h2 id="future-implications">Future Implications</h2><p>{{...}}</p>
 <h2 id="conclusion">Conclusion</h2><p>{{...}}</p>
 <h2 id="references">References</h2><ol class="refs"><li>{{Source — Publisher. URL}}</li></ol>
-<div class="share"><!-- copy share links from an existing article --></div>
+<!-- Share buttons: run python3 tools/share_buttons.py after creating the article; it inserts Facebook / X / Gmail buttons here, above the writer byline. -->
+<div class="share" aria-label="Share this article"><span class="share-label">Share</span><!-- Facebook / X / Gmail buttons inserted by tools/share_buttons.py --></div>
 <p class="writer-byline">Writer: Haseeb Ahmad</p>
 </article></div>
 <section class="block"><h2>Related Articles</h2><!-- copy 3 article cards --></section>

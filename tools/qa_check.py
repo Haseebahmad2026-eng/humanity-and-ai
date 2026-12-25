@@ -130,6 +130,9 @@ for f in sorted((ROOT/"articles").glob("*.html")):
     if t.count('class="r-writer"')<cards: errors.append(f"{f.relative_to(ROOT)}: reference card missing writer/researcher name")
     if "Source List" in t: errors.append(f"{f.relative_to(ROOT)}: duplicated long Source List (references must be short)")
     if t.count('<p class="writer-byline">Writer: Haseeb Ahmad</p>') != 1: errors.append(f"{f.relative_to(ROOT)}: small writer byline missing/duplicated")
+    for cls,pat in [("Facebook",r'class="share-facebook" href="https://www\.facebook\.com/sharer/sharer\.php\?u=https%3A%2F%2Fthe-ai-pulse\.pages\.dev%2Farticles%2F'),("X",r'class="share-x" href="https://x\.com/intent/tweet\?url=https%3A%2F%2Fthe-ai-pulse\.pages\.dev%2Farticles%2F'),("Gmail",r'class="share-gmail" href="mailto:\?subject=')]:
+        if not re.search(pat,t): errors.append(f"{f.relative_to(ROOT)}: {cls} share button missing/malformed")
+    if t.count('rel="noopener') < 3: errors.append(f"{f.relative_to(ROOT)}: share buttons missing rel=noopener")
 # Location must not return anywhere served; footer bottom only The AI Pulse.
 for f in html_files:
     t = f.read_text(encoding="utf-8")

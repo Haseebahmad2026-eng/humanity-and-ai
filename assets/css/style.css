@@ -943,3 +943,16 @@ footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:2fr 1fr 1fr
 @media(max-width:640px){footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:1fr}}
 .about-description{font-size:1.22rem;line-height:1.65;color:#43331D;border-left:4px solid #D9A62E;padding-left:18px;margin:0 0 34px}
 .owner-line{margin-top:38px;padding-top:18px;border-top:1px solid rgba(138,109,31,.35);font-weight:650;color:#43331D}
+
+/* Share buttons: Facebook / X / Gmail (share_buttons.py) */
+.share{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:30px 0 6px;padding-top:22px;border-top:1px solid rgba(138,109,31,.35)}
+.share-label{font-size:.82rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#8A6D1F;margin-right:2px}
+.share a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid transparent;color:#fff;font-size:.92rem;font-weight:700;letter-spacing:.01em;text-transform:none;text-decoration:none;box-shadow:0 8px 20px rgba(11,18,32,.18);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.share a:hover{transform:translateY(-2px);filter:brightness(1.08);color:#fff;text-decoration:none;box-shadow:0 12px 26px rgba(11,18,32,.24)}
+.share a:focus-visible{outline:3px solid #D9A62E;outline-offset:2px}
+.share a svg{flex:0 0 auto}
+.share .share-facebook{background:linear-gradient(180deg,#2B7FFF,#166FE5)}
+.share .share-x{background:linear-gradient(180deg,#2b2f36,#000)}
+.share .share-gmail{background:linear-gradient(180deg,#E4574D,#C5221F)}
+@media(max-width:640px){.share{gap:8px}.share a{flex:1 1 auto;justify-content:center;padding:9px 12px}}
+@media(prefers-reduced-motion:reduce){.share a{transition:none}.share a:hover{transform:none}}
