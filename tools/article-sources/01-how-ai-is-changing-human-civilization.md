@@ -26,7 +26,7 @@ sourceLinks:
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
-seoTitle: "How AI Is Changing Human Civilization | HUMANITY & AI"
+seoTitle: "How AI Is Changing Human Civilization | The AI Pulse"
 seoDescription: "How artificial intelligence is changing civilization, work, learning and governance — evidence, benefits, risks and future implications."
 tags: ["artificial intelligence", "humanity", "civilization", "society", "ethics", "future"]
 featured: true

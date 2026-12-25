@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.who.int/health-topics/artificial-intelligence"
   - "https://oecd.ai/"
   - "https://www.unicef.org/"
-seoTitle: "AI and the Future of Human Relationships | HUMANITY & AI"
+seoTitle: "AI and the Future of Human Relationships | The AI Pulse"
 seoDescription: "AI and the future of human relationships: friendships, dating, family life and trust, from helpful communication tools to companion chatbots."
 tags: ["AI relationships", "companionship", "loneliness", "trust", "social media"]
 featured: false

@@ -1,4 +1,4 @@
-# HUMANITY & AI — SEO Guide
+# The AI Pulse — SEO Guide
 
 Canonical base used throughout the package: **https://humanity-and-ai.pages.dev**
 (the expected free Cloudflare Pages address). If Cloudflare assigns a different
@@ -79,3 +79,5 @@ This guide makes the site technically ready and easy to monitor.
 6. Note: responsive viewport restored 2026-12-25 (fixed 1280 viewport
    removed — phone text was unreadable), which also helps Google
    mobile-usability signals.
+
+- Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.

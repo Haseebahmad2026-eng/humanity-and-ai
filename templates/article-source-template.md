@@ -14,7 +14,7 @@ references:
     url: "https://example.org/"
 sourceLinks:
   - "https://example.org/"
-seoTitle: "Your Article Title | HUMANITY & AI"
+seoTitle: "Your Article Title | The AI Pulse"
 seoDescription: "Under 160 characters."
 tags: ["artificial intelligence"]
 featured: false

@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.ipcc.ch/"
   - "https://www.worldbank.org/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "What Could Human Life Look Like in 2050? | HUMANITY & AI"
+seoTitle: "What Could Human Life Look Like in 2050? | The AI Pulse"
 seoDescription: "What could human life look like in 2050? AI, work, cities, health, climate and ageing — with uncertainties clearly explained."
 tags: ["2050", "future", "climate", "cities", "work", "health"]
 featured: false

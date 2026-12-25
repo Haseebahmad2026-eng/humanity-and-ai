@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.who.int/health-topics/artificial-intelligence"
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "A Companion That Never Sleeps: Chatbots and Loneliness | HUMANITY & AI"
+seoTitle: "A Companion That Never Sleeps: Chatbots and Loneliness | The AI Pulse"
 seoDescription: "Chatbots that listen at 2am can comfort lonely people, but comfort is not care. What research and experts say about AI companions."
 tags: ["AI companions", "loneliness", "psychology", "chatbots", "mental health", "relationships"]
 featured: false

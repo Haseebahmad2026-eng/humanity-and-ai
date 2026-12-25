@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.nature.com/articles/s41586-021-03819-2"
   - "https://aiindex.stanford.edu/report/"
   - "https://oecd.ai/"
-seoTitle: "How AI Is Accelerating Scientific Discoveries | HUMANITY & AI"
+seoTitle: "How AI Is Accelerating Scientific Discoveries | The AI Pulse"
 seoDescription: "How AI is accelerating scientific discoveries in protein science, medicine and climate research, with evidence, limits and human oversight."
 tags: ["science", "research", "AlphaFold", "discovery", "medicine"]
 featured: true

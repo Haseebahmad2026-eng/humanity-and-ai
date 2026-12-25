@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.who.int/health-topics/artificial-intelligence"
   - "https://aiindex.stanford.edu/report/"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
-seoTitle: "When the Doctor Is Far Away: AI and Our Health | HUMANITY & AI"
+seoTitle: "When the Doctor Is Far Away: AI and Our Health | The AI Pulse"
 seoDescription: "AI health tools can help when doctors are far, but they can also mislead. What WHO guidance says about benefits, risks and human care."
 tags: ["AI healthcare", "health", "WHO", "doctors", "patients", "medical AI", "rural health"]
 featured: true

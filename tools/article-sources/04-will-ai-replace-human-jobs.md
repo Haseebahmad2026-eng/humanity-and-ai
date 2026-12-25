@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.ilo.org/"
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "Will AI Replace Human Jobs? | HUMANITY & AI"
+seoTitle: "Will AI Replace Human Jobs? | The AI Pulse"
 seoDescription: "Will AI replace human jobs? Evidence on task automation, new skills, worker transitions, benefits, risks and future implications."
 tags: ["ai jobs", "future of work", "automation", "employment", "skills", "labour"]
 featured: false

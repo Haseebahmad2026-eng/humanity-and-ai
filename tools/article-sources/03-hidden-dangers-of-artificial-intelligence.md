@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.nist.gov/itl/ai-risk-management-framework"
   - "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
   - "https://oecd.ai/"
-seoTitle: "Hidden Risks and Dangers of AI | HUMANITY & AI"
+seoTitle: "Hidden Risks and Dangers of AI | The AI Pulse"
 seoDescription: "Hidden risks and dangers of AI: bias, misinformation, privacy loss, manipulation and unclear accountability — evidence, limits and safeguards."
 tags: ["risks of ai", "ai safety", "bias", "privacy", "misinformation", "accountability"]
 featured: false

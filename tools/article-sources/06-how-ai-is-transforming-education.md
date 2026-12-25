@@ -26,7 +26,7 @@ sourceLinks:
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
   - "https://www.unicef.org/"
-seoTitle: "How AI Is Transforming Education | HUMANITY & AI"
+seoTitle: "How AI Is Transforming Education | The AI Pulse"
 seoDescription: "How AI is changing learning, teaching and assessment, what evidence shows, and the risks schools must manage."
 tags: ["AI in education", "learning", "teachers", "students", "EdTech"]
 featured: false

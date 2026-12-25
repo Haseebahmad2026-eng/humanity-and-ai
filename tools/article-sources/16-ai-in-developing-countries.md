@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "AI and the Future of Developing Countries | HUMANITY & AI"
+seoTitle: "AI and the Future of Developing Countries | The AI Pulse"
 seoDescription: "AI and the future of developing countries: health, education and farming, and why access, skills and governance decide who benefits."
 tags: ["developing countries", "inequality", "development", "access", "global south"]
 featured: false

@@ -1,4 +1,4 @@
-# HUMANITY & AI — Manifest
+# The AI Pulse — Manifest
 
 Every file in the package, with purpose and size.
 
@@ -203,3 +203,5 @@ Total files: 219. Articles: 23 published. Research pages: 20.
 | `trending.html` | Site page / asset | 14935 |
 
 - `assets/images/articles/people/` — 23 AI-generated fictional-people article pictures (JPEG, topic-matched, captioned as AI illustrations).
+
+- Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.

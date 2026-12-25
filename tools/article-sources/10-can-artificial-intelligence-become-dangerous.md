@@ -26,7 +26,7 @@ sourceLinks:
   - "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "Can Humanity Control Advanced AI? | HUMANITY & AI"
+seoTitle: "Can Humanity Control Advanced AI? | The AI Pulse"
 seoDescription: "Can humanity control advanced AI? Governance of today's systems, alignment research, and the open question of hypothetical superintelligence."
 tags: ["AI control", "AI safety", "alignment", "governance", "superintelligence"]
 featured: false

@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "Benefits of AI for Humanity | HUMANITY & AI"
+seoTitle: "Benefits of AI for Humanity | The AI Pulse"
 seoDescription: "Benefits of AI for humanity: evidence on health, learning, accessibility and safety, plus the risks that can cancel the gains."
 tags: ["benefits of ai", "quality of life", "wellbeing", "accessibility", "health", "education"]
 featured: false

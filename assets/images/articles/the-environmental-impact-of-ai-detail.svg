@@ -4,5 +4,5 @@
 <rect width="1200" height="600" fill="url(#g)"/><rect width="1200" height="600" fill="url(#glow)"/><path d="M0 90 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><path d="M0 185 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><path d="M0 280 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><path d="M0 375 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><path d="M0 470 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><path d="M0 565 H1200" stroke="#A8C4E4" stroke-width="1" opacity=".1"/><rect x="355" y="55" width="490" height="490" rx="36" fill="none" stroke="#93BC5E" stroke-width="2" opacity=".3"/>
 <path d="M800 130C560 150 410 300 400 520c220-10 370-160 400-390z" stroke="#93BC5E" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M420 500C540 380 660 270 790 150" stroke="#93BC5E" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="560" cy="380" r="14" fill="#93BC5E"/><circle cx="660" cy="285" r="14" fill="#93BC5E"/>
 <rect x="60" y="500" width="72" height="4" fill="#C9A227"/>
-<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">HUMANITY &amp; AI</text>
+<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">The AI Pulse</text>
 </svg>

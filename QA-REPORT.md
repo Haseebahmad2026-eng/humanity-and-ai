@@ -1,4 +1,4 @@
-# HUMANITY & AI — QA Report
+# The AI Pulse — QA Report
 
 Date: 2026-12-24. Package: plain static HTML/CSS/JS for Cloudflare Pages.
 **Live URL: none yet** — pending the owner's GitHub/Cloudflare account step.
@@ -164,3 +164,5 @@ AI-generated fictional-people JPEGs (1400x788, ~146-310 KB each), wired into
 heroes/cards/homepage/categories/related/articles.json/OG with
 "AI-generated illustration of fictional people" alt text and captions.
 QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
+
+- Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-HUMANITY & AI static site generator (optional tool — the delivered site is
+The AI Pulse static site generator (optional tool — the delivered site is
 plain HTML/CSS/JS and needs NO build step to deploy).
 
 Usage:
@@ -24,7 +24,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools" / "article-sources"
 SITE_URL = "https://humanity-and-ai.pages.dev"  # change if your pages.dev subdomain differs
-SITE_NAME = "HUMANITY & AI"
+SITE_NAME = "The AI Pulse"
 TAGLINE = "AI Is Changing the World. Let’s Understand What It Means for Humanity."
 TODAY = date.today().isoformat()
 
@@ -46,10 +46,10 @@ CATEGORIES = [
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 AUTHORS = {
-    "editorial-team": ("HUMANITY & AI Editorial Team", "Research & Editorial",
-        "The HUMANITY & AI editorial team researches how artificial intelligence is transforming society, science, education, healthcare, business and the future of civilization. Articles are written from reliable sources, reviewed before publication, and corrected transparently when needed."),
+    "editorial-team": ("The AI Pulse Editorial Team", "Research & Editorial",
+        "The AI Pulse editorial team researches how artificial intelligence is transforming society, science, education, healthcare, business and the future of civilization. Articles are written from reliable sources, reviewed before publication, and corrected transparently when needed."),
     "asher": ("Asher", "Founder & Editor",
-        "Asher is the founder and editor of HUMANITY & AI, an independent educational publication exploring what artificial intelligence means for humanity. He oversees editorial review: no article is published without human fact-checking and approval."),
+        "Asher is the founder and editor of The AI Pulse, an independent educational publication exploring what artificial intelligence means for humanity. He oversees editorial review: no article is published without human fact-checking and approval."),
 }
 # The five article filenames named in the project structure map to these sources.
 FILE_MAP = {
@@ -152,7 +152,7 @@ def head(title, description, path, depth, og_type="website", extra=""):
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="wrap">{esc(TAGLINE)}</div></div>
 <header class="site"><div class="nav">
-<a class="logo" href="{rel(depth)}index.html">HUMANITY <span>&amp; AI</span></a>
+<a class="logo" href="{rel(depth)}index.html"><svg class="logo-mark" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M2 16h9l4-9 7 18 5-13 3 4h16" fill="none" stroke="#C9A227" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="7" r="2.6" fill="#F3E9CF"/></svg>The AI <span>Pulse</span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰ Menu</button>
 <nav id="main-nav" aria-label="Main">
 <a href="{rel(depth)}index.html">Home</a>
@@ -170,12 +170,12 @@ def foot(depth):
     return f"""</main>
 <footer class="site"><div class="wrap">
 <div class="cols">
-<div><h3>HUMANITY &amp; AI</h3><p>{esc(TAGLINE)}</p><p>Independent, research-based and free to read.</p></div>
+<div><h3>The AI Pulse</h3><p>{esc(TAGLINE)}</p><p>Independent, research-based and free to read.</p></div>
 <div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="{r}contact.html">Contact Us</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a></div>
 <div><h3>Policies</h3><a href="{r}editorial-policy.html">Editorial Policy</a><a href="{r}fact-checking-policy.html">Fact-Checking Policy</a><a href="{r}privacy-policy.html">Privacy Policy</a><a href="{r}terms.html">Terms &amp; Conditions</a><a href="{r}disclaimer.html">Disclaimer</a></div>
 <div><h3>Follow</h3><a href="https://www.youtube.com/" rel="noopener">YouTube</a><a href="https://www.facebook.com/" rel="noopener">Facebook</a><a href="https://www.instagram.com/" rel="noopener">Instagram</a><a href="https://x.com/" rel="noopener">X</a><a href="{r}rss.xml">RSS Feed</a></div>
 </div>
-<p class="copyright">© {date.today().year} HUMANITY &amp; AI. Original research articles; sources are credited in every article. AdSense approval is not guaranteed and no advertising is shown until a publisher account is approved.</p>
+<p class="copyright">© {date.today().year} The AI Pulse. Original research articles; sources are credited in every article. AdSense approval is not guaranteed and no advertising is shown until a publisher account is approved.</p>
 </div></footer>
 <script src="{r}assets/js/main.js" defer></script>
 </body>
@@ -204,7 +204,7 @@ def cards(arts, depth, cls="grid"):
 
 def newsletter(depth):
     return """<div class="wrap"><section class="newsletter" aria-labelledby="nl-h">
-<h2 id="nl-h">The Humanity &amp; AI Briefing</h2>
+<h2 id="nl-h">The AI Pulse Briefing</h2>
 <p>One thoughtful email on the research that matters — benefits, risks and what it means for people. Free, no spam, unsubscribe any time.</p>
 <form id="newsletter-form" novalidate>
 <label class="hp" for="nl-website">Leave this field empty</label><input class="hp" id="nl-website" name="website" tabindex="-1" autocomplete="off">
@@ -269,7 +269,7 @@ def homepage():
 <li>Will machines replace human creativity?</li>
 <li>Can AI threaten human freedom?</li>
 <li>How can humanity benefit from AI without losing control?</li></ul>
-<p>HUMANITY &amp; AI is a serious independent research publication — not just AI tools information. Learn. Research. Discover. Transform.</p></div></section>
+<p>The AI Pulse is a serious independent research publication — not just AI tools information. Learn. Research. Discover. Transform.</p></div></section>
 <section class="block"><div class="section-head"><h2>Research Highlights</h2><a href="research.html">Research &amp; studies →</a></div>{cards(ARTICLES[6:9],0)}</section>
 <section class="block"><div class="section-head"><h2>Popular Articles</h2><a href="articles.html">All articles →</a></div>{cards(ARTICLES[9:12],0)}</section>
 <section class="block"><div class="section-head"><h2>Trending Articles</h2><a href="trending.html">Trending →</a></div>{cards(trending,0)}</section>
@@ -358,16 +358,16 @@ def category_pages():
     body = page_head("Categories", "Thirteen research areas covering how artificial intelligence affects humanity, society, science and the future of civilization.",
                      '<a href="index.html">Home</a> › Categories')
     body += f'<div class="wrap"><section class="block"><div class="cat-list">{items}</div></section></div>' + newsletter(0)
-    out.append(write("categories.html", head(f"Categories | {SITE_NAME}", "All 13 HUMANITY & AI research categories.", "categories.html", 0) + body + foot(0)))
+    out.append(write("categories.html", head(f"Categories | {SITE_NAME}", "All 13 The AI Pulse research categories.", "categories.html", 0) + body + foot(0)))
     return out
 
 def author_pages():
     out = []
     items = "".join(f'<article class="card"><div class="pad"><span class="badge">{esc(role)}</span><h3><a href="{slug}.html">{esc(name)}</a></h3><p>{esc(bio)}</p></div></article>' for slug, (name, role, bio) in AUTHORS.items())
-    body = page_head("Authors", "The people and editorial team behind HUMANITY & AI. No university or institutional affiliation is claimed.",
+    body = page_head("Authors", "The people and editorial team behind The AI Pulse. No university or institutional affiliation is claimed.",
                      '<a href="../index.html">Home</a> › Authors')
     body += f'<div class="wrap"><section class="block"><div class="grid two">{items}</div></section></div>'
-    out.append(write("authors/index.html", head(f"Authors | {SITE_NAME}", "HUMANITY & AI authors and editorial team.", "authors/index.html", 1) + body + foot(1)))
+    out.append(write("authors/index.html", head(f"Authors | {SITE_NAME}", "The AI Pulse authors and editorial team.", "authors/index.html", 1) + body + foot(1)))
     for slug, (name, role, bio) in AUTHORS.items():
         arts = [a for a in ARTICLES if a["author"] == slug]
         body = page_head(name, role, f'<a href="../index.html">Home</a> › <a href="index.html">Authors</a> › {esc(name)}')
@@ -399,7 +399,7 @@ def articles_page():
     chips = '<button class="chip active" data-filter="all">All</button>' + "".join(
         f'<button class="chip" data-filter="{c[0]}">{esc(c[2])}</button>' for c in CATEGORIES)
     featured = [a for a in ARTICLES if a.get("featured")]
-    body = page_head("All Articles", "Every HUMANITY & AI research article, written in plain human language with sources you can check. Anything still labelled “In editorial review” is a draft awaiting approval.",
+    body = page_head("All Articles", "Every The AI Pulse research article, written in plain human language with sources you can check. Anything still labelled “In editorial review” is a draft awaiting approval.",
                      '<a href="index.html">Home</a> › Articles')
     body += f"""<div class="wrap">
 <form action="search.html" method="get" role="search" style="margin:26px 0">
@@ -409,20 +409,20 @@ def articles_page():
 <section class="block"><div class="section-head"><h2>Featured</h2></div>{cards(featured,0)}</section>
 <section class="block"><div class="section-head"><h2>Browse by Category</h2></div><div class="chips">{chips}</div>
 {cards(ARTICLES,0)}</section>{ad_slot()}</div>""" + newsletter(0)
-    return write("articles.html", head(f"All Articles | {SITE_NAME}", "All HUMANITY & AI research articles, with category filtering and search.", "articles.html", 0) + body + foot(0))
+    return write("articles.html", head(f"All Articles | {SITE_NAME}", "All The AI Pulse research articles, with category filtering and search.", "articles.html", 0) + body + foot(0))
 
 def search_page():
     body = page_head("Search", "Search article titles, summaries, categories and keywords.",
                      '<a href="index.html">Home</a> › Search')
     body += """<div class="wrap"><form role="search" style="margin:26px 0" onsubmit="return false">
-<label for="search-input">Search HUMANITY &amp; AI</label>
+<label for="search-input">Search The AI Pulse</label>
 <input id="search-input" type="search" placeholder="Type a keyword, e.g. education" autocomplete="off"></form>
 <section class="block"><div id="search-results" class="grid" aria-live="polite"></div></section></div>"""
-    return write("search.html", head(f"Search | {SITE_NAME}", "Search HUMANITY & AI research articles.", "search.html", 0) + body + foot(0))
+    return write("search.html", head(f"Search | {SITE_NAME}", "Search The AI Pulse research articles.", "search.html", 0) + body + foot(0))
 
 POLICIES = {
-    "about.html": ("About Us", "About HUMANITY & AI: purpose, vision, independence and educational mission.",
-        """<h2>Our Purpose</h2><p>HUMANITY &amp; AI is an independent educational and research-based digital publication exploring how artificial intelligence is transforming humanity, society, science, technology, education, healthcare, business and the future of civilization.</p>
+    "about.html": ("About Us", "About The AI Pulse: purpose, vision, independence and educational mission.",
+        """<h2>Our Purpose</h2><p>The AI Pulse is an independent educational and research-based digital publication exploring how artificial intelligence is transforming humanity, society, science, technology, education, healthcare, business and the future of civilization.</p>
 <h2>Our Vision</h2><p>AI is changing the world. We help international readers — students, researchers, educators, technology professionals and the general public — understand what it means for humanity, in clear language and with evidence.</p>
 <h2>Independence</h2><p>We are independent. We claim no university, institutional or corporate affiliation, and no organisation endorses or controls our editorial decisions. Sources we cite are credited in every article.</p>
 <h2>Educational Mission</h2><p>We distinguish verified facts from opinion and prediction, present benefits and risks together, explain limitations and uncertainty, and never fabricate statistics, research papers, authors or quotations. No article is published without human fact-checking and editorial approval.</p>
@@ -434,7 +434,7 @@ POLICIES = {
 <li>How can humanity benefit from AI without losing control?</li></ul>
 <p>We are a serious independent research publication, not just a source of AI tools information: Learn. Research. Discover. Transform.</p>
 <h2>Who We Are</h2><p>Meet our <a href="authors/index.html">authors and editorial team</a>, read our <a href="editorial-policy.html">Editorial Policy</a>, or <a href="contact.html">contact us</a>.</p>"""),
-    "editorial-policy.html": ("Editorial Policy", "How HUMANITY & AI researches, fact-checks, references and corrects its articles.",
+    "editorial-policy.html": ("Editorial Policy", "How The AI Pulse researches, fact-checks, references and corrects its articles.",
         """<h2>Research Standards</h2><p>Articles are based on reliable sources: peer-reviewed research, universities, research institutions and official reports where available. Every article includes references with direct source links.</p>
 <h2>Fact-Checking</h2><p>Drafts are reviewed by a human editor before publication. We never invent research, statistics, authors, quotations or references, and we separate evidence from prediction.</p>
 <h2>Our Editorial Principle</h2>
@@ -442,23 +442,23 @@ POLICIES = {
 <h2>Balance and Independence</h2><p>We present positive and negative consequences, disclose limitations and uncertainty, and keep editorial decisions independent of advertisers or sponsors. We claim no institutional affiliation.</p>
 <h2>Corrections</h2><p>When we make a mistake, we correct it transparently and update the article's “last updated” date. Readers can report errors via the <a href="contact.html">contact page</a>.</p>
 <h2>Responsible AI Reporting</h2><p>AI tools may assist research and drafting, but automatically generated articles are never published without human fact-checking and editorial approval. Drafts in review are labelled as such and excluded from search indexing.</p>"""),
-    "fact-checking-policy.html": ("Fact-Checking Policy", "How HUMANITY & AI verifies claims, sources and statistics before publication.",
+    "fact-checking-policy.html": ("Fact-Checking Policy", "How The AI Pulse verifies claims, sources and statistics before publication.",
         """<h2>Verification</h2><p>Claims are checked against primary or authoritative sources. Statistics are used only when they come from a cited, verifiable source; otherwise we describe findings qualitatively.</p>
 <h2>Sources</h2><p>We prefer peer-reviewed journals, universities, research institutions and official reports, with direct links and publication dates where available.</p>
 <h2>Uncertainty</h2><p>Where evidence is limited or experts disagree, we say so. Predictions about the future are labelled as predictions, not facts.</p>
 <h2>Corrections</h2><p>Verified errors are corrected promptly, the update date is changed, and significant corrections are noted in the article.</p>"""),
-    "privacy-policy.html": ("Privacy Policy", "What data HUMANITY & AI does and does not collect.",
+    "privacy-policy.html": ("Privacy Policy", "What data The AI Pulse does and does not collect.",
         """<h2>What We Collect</h2><p>As delivered, this static website collects no personal data, sets no tracking cookies, and runs no analytics or advertising scripts. Reading articles requires no account.</p>
 <h2>Forms</h2><p>The newsletter and contact forms only transmit data if the site owner connects a free form endpoint (documented in the README). Until then, submitting a form sends nothing and the page tells you so.</p>
 <h2>Optional Services</h2><p>If the owner later enables Google Analytics, Cloudflare Web Analytics or Google AdSense, those services may process usage data under their own policies, and this policy must be updated before they are switched on.</p>
 <h2>External Links</h2><p>Articles link to external sources. We are not responsible for the privacy practices of other websites.</p>"""),
-    "terms.html": ("Terms & Conditions", "Terms of use for HUMANITY & AI.",
-        """<h2>Educational Use</h2><p>Content on HUMANITY &amp; AI is provided for general education and information. It is not medical, legal, financial or professional advice.</p>
-<h2>Intellectual Property</h2><p>Original articles, design and branding belong to HUMANITY &amp; AI. You may share links and quote short excerpts with attribution and a link back. Cited sources remain the property of their respective publishers.</p>
+    "terms.html": ("Terms & Conditions", "Terms of use for The AI Pulse.",
+        """<h2>Educational Use</h2><p>Content on The AI Pulse is provided for general education and information. It is not medical, legal, financial or professional advice.</p>
+<h2>Intellectual Property</h2><p>Original articles, design and branding belong to The AI Pulse. You may share links and quote short excerpts with attribution and a link back. Cited sources remain the property of their respective publishers.</p>
 <h2>Acceptable Use</h2><p>Do not misuse the site, attempt to disrupt it, or present our draft/in-review material as published research.</p>
 <h2>Changes</h2><p>These terms may be updated; the current version on this page applies.</p>"""),
-    "disclaimer.html": ("Disclaimer", "Educational disclaimer for HUMANITY & AI.",
-        """<h2>Educational Disclaimer</h2><p>HUMANITY &amp; AI publishes independent educational research and analysis. Articles summarise and interpret sources; they are not a substitute for the original research or for professional advice.</p>
+    "disclaimer.html": ("Disclaimer", "Educational disclaimer for The AI Pulse.",
+        """<h2>Educational Disclaimer</h2><p>The AI Pulse publishes independent educational research and analysis. Articles summarise and interpret sources; they are not a substitute for the original research or for professional advice.</p>
 <h2>Accuracy</h2><p>We work to be accurate and to correct errors, but we cannot guarantee that every statement is complete or current. Always check cited sources for decisions that matter.</p>
 <h2>Drafts</h2><p>Material labelled “In editorial review” is a draft awaiting human fact-checking and approval and should not be cited as published research.</p>
 <h2>No Affiliation</h2><p>We claim no university or institutional affiliation. Naming a source does not imply endorsement by that source.</p>"""),
@@ -477,9 +477,9 @@ def contact_page():
 <label class="hp" for="c-website">Leave this field empty</label><input class="hp" id="c-website" name="website" tabindex="-1" autocomplete="off">
 <button type="submit">Send message</button>
 <p class="form-msg" role="status"></p></form></div></div>"""
-    return write("contact.html", head(f"Contact Us | {SITE_NAME}", "Contact HUMANITY & AI.", "contact.html", 0) + body + foot(0))
+    return write("contact.html", head(f"Contact Us | {SITE_NAME}", "Contact The AI Pulse.", "contact.html", 0) + body + foot(0))
 
-def svg_image(title, subtitle="HUMANITY & AI"):
+def svg_image(title, subtitle="The AI Pulse"):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="{esc(title)}">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#17305e"/></linearGradient>
 <radialGradient id="orb" cx="50%" cy="45%"><stop offset="0" stop-color="#7dd3fc"/><stop offset="60%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0B1220"/></radialGradient></defs>
@@ -496,7 +496,7 @@ def assets():
     out = []
     for slug, file, name, intro in CATEGORIES:
         out.append(write(f"assets/images/categories/{file}.svg", svg_image(name)))
-    out.append(write("assets/images/og-cover.svg", svg_image("HUMANITY & AI", "Understanding AI. Protecting Humanity.")))
+    out.append(write("assets/images/og-cover.svg", svg_image("The AI Pulse", "Understanding AI. Protecting Humanity.")))
     out.append(write("assets/images/favicon.svg",
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0B1220"/><circle cx="32" cy="32" r="17" fill="#2563EB"/><ellipse cx="32" cy="32" rx="27" ry="10" fill="none" stroke="#38bdf8" stroke-width="2.5" transform="rotate(-18 32 32)"/><text x="32" y="40" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff" font-weight="bold">AI</text></svg>\n'))
     # JSON article index — search / filter / latest / featured / related read this.
@@ -526,7 +526,7 @@ def seo_files(pages):
 <guid>{SITE_URL}/articles/{a['_file']}</guid><pubDate>{a['pubDate']}</pubDate>
 <description>{esc(a['summary'])}</description><category>{esc(CAT[a['category']][2])}</category></item>\n""" for a in PUBLISHED)
     if not items:
-        items = f"""<item><title>HUMANITY &amp; AI — first articles in editorial review</title><link>{SITE_URL}/articles.html</link>
+        items = f"""<item><title>The AI Pulse — first articles in editorial review</title><link>{SITE_URL}/articles.html</link>
 <guid>{SITE_URL}/articles.html</guid><pubDate>{TODAY}</pubDate>
 <description>Our first research articles are in editorial review and will appear here after human fact-checking and approval.</description></item>\n"""
     write("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -544,13 +544,13 @@ def seo_files(pages):
 
 def templates():
     write("templates/article-template.html", """<!DOCTYPE html>
-<!-- HUMANITY & AI article template. Copy this file to articles/your-article.html,
+<!-- The AI Pulse article template. Copy this file to articles/your-article.html,
      replace every {{FIELD}}, then update assets/data/articles.json, sitemap.xml
      and rss.xml (see README "Publishing a new article"). Keep the draft notice
      and noindex tag until human fact-checking and editorial approval are done. -->
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{SEO_TITLE}} | HUMANITY &amp; AI</title>
+<title>{{SEO_TITLE}} | The AI Pulse</title>
 <meta name="description" content="{{SEO_DESCRIPTION}}">
 <link rel="canonical" href="https://humanity-and-ai.pages.dev/articles/{{FILE}}.html">
 <meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{SUMMARY}}">
@@ -563,7 +563,7 @@ def templates():
 <p class="breadcrumbs"><a href="../index.html">Home</a> › <a href="../categories.html">Categories</a> › {{CATEGORY}}</p>
 <span class="badge draft">In editorial review</span> <span class="badge">{{CATEGORY}}</span>
 <h1>{{HEADLINE}}</h1><p class="subtitle">{{SUBTITLE}}</p>
-<p class="meta">By HUMANITY &amp; AI Editorial Team · Published {{DATE}} · Last updated {{DATE}} · {{N}} min read</p>
+<p class="meta">By The AI Pulse Editorial Team · Published {{DATE}} · Last updated {{DATE}} · {{N}} min read</p>
 </div></section>
 <div class="wrap">
 <img src="../assets/images/categories/{{CATEGORY_IMAGE}}.svg" alt="{{IMAGE_ALT}}" width="1200" height="600">
@@ -589,12 +589,12 @@ def templates():
 <script src="../assets/js/main.js" defer></script></body></html>
 """)
     write("templates/category-template.html", """<!DOCTYPE html>
-<!-- HUMANITY & AI category template. Copy to categories/your-category.html,
+<!-- The AI Pulse category template. Copy to categories/your-category.html,
      replace {{FIELDS}}, add article cards, and link it from categories.html.
      Header/footer: copy from any existing category page. -->
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{CATEGORY}} | HUMANITY &amp; AI</title>
+<title>{{CATEGORY}} | The AI Pulse</title>
 <meta name="description" content="{{CATEGORY_INTRO}}">
 <link rel="canonical" href="https://humanity-and-ai.pages.dev/categories/{{FILE}}.html">
 <link rel="stylesheet" href="../assets/css/style.css"></head>
@@ -622,7 +622,7 @@ references:
     url: "https://example.org/"
 sourceLinks:
   - "https://example.org/"
-seoTitle: "Your Article Title | HUMANITY & AI"
+seoTitle: "Your Article Title | The AI Pulse"
 seoDescription: "Under 160 characters."
 tags: ["artificial intelligence"]
 featured: false
@@ -667,7 +667,7 @@ def main():
     pages = []
     pages.append(write("index.html", homepage()))
     pages.append(research_page()); pages.append(articles_page()); pages.append(search_page())
-    pages.append(listing_page("latest.html", "Latest Articles", "The most recent HUMANITY & AI research, newest first. Drafts are labelled until editorial approval.", sorted(ARTICLES, key=lambda a: (a["pubDate"], a["_file"]), reverse=True)))
+    pages.append(listing_page("latest.html", "Latest Articles", "The most recent The AI Pulse research, newest first. Drafts are labelled until editorial approval.", sorted(ARTICLES, key=lambda a: (a["pubDate"], a["_file"]), reverse=True)))
     pages.append(listing_page("trending.html", "Trending Articles", "The research readers are exploring most. Drafts are labelled until editorial approval.", ARTICLES[3:12]))
     for fname, (title, desc, body) in POLICIES.items():
         pages.append(simple_page(fname, title, desc, body))

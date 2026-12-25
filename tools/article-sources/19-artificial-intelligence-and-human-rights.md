@@ -26,7 +26,7 @@ sourceLinks:
   - "https://oecd.ai/"
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://www.who.int/health-topics/artificial-intelligence"
-seoTitle: "AI in Everyday Life | HUMANITY & AI"
+seoTitle: "AI in Everyday Life | The AI Pulse"
 seoDescription: "AI in everyday life: phones, search, recommendations, home and work — benefits, attention and dependence risks, and accessibility gains."
 tags: ["AI in everyday life", "smartphones", "recommendations", "attention", "accessibility"]
 featured: false

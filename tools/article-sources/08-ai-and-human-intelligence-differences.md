@@ -26,7 +26,7 @@ sourceLinks:
   - "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
   - "https://aiindex.stanford.edu/report/"
   - "https://www.who.int/health-topics/artificial-intelligence"
-seoTitle: "Can Machines Understand Human Emotions? | HUMANITY & AI"
+seoTitle: "Can Machines Understand Human Emotions? | The AI Pulse"
 seoDescription: "Can machines understand human emotions? Evidence on emotion recognition and affective computing, its limits, and privacy and manipulation risks."
 tags: ["emotion recognition", "affective computing", "human emotions", "psychology", "privacy"]
 featured: false

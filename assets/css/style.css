@@ -1,4 +1,4 @@
-/* HUMANITY & AI — professional editorial design system, colour-graded.
+/* The AI Pulse — professional editorial design system, colour-graded.
    Cinematic grade: deep navy #0B1220 shadows, warm paper highlights,
    refined blue accent, gold #C9A227 highlights; per-article hues muted
    to one saturation/lightness family (tools/design_upgrade.py THEMES).
@@ -530,3 +530,7 @@ a{transition:color .16s ease}
   .section-head{margin-bottom:22px}
 }
 @media(prefers-reduced-motion:reduce){.btn,.card{transition:none}.btn:hover,.card:hover{transform:none}}
+
+/* The AI Pulse wordmark (2026-12-25 rebrand) */
+.logo{display:inline-flex;align-items:center;gap:.5rem}
+.logo-mark{width:2.1em;height:1.4em;flex:none}

@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://oecd.ai/"
   - "https://www.un.org/en/"
-seoTitle: "Deepfakes and the Future of Truth | HUMANITY & AI"
+seoTitle: "Deepfakes and the Future of Truth | The AI Pulse"
 seoDescription: "Deepfakes challenge trust in audio, images and video. Explore risks, detection limits, provenance, law and media literacy."
 tags: ["deepfakes", "misinformation", "trust", "media", "democracy"]
 featured: false

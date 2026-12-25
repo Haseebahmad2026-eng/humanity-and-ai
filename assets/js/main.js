@@ -1,4 +1,4 @@
-/* HUMANITY & AI — main.js: mobile menu, client-side search, honest form handling.
+/* The AI Pulse — main.js: mobile menu, client-side search, honest form handling.
    CONFIG: fill these in when you create the free accounts (see README).
    Empty = feature off; forms then explain that instead of faking success. */
 const CONFIG = {
@@ -43,7 +43,7 @@ async function handleForm(form, endpoint, successText) {
   if (!endpoint) {
     if (CONFIG.contactEmail && form.id === "contact-form") {
       const data = new FormData(form);
-      const subject = encodeURIComponent(data.get("subject") || "HUMANITY & AI contact");
+      const subject = encodeURIComponent(data.get("subject") || "The AI Pulse contact");
       const body = encodeURIComponent((data.get("name") || "") + "\n\n" + (data.get("message") || ""));
       window.location.href = "mailto:" + CONFIG.contactEmail + "?subject=" + subject + "&body=" + body;
       if (msg) msg.textContent = "Opening your email app…";

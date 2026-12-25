@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "The Impact of AI on Children's Development | HUMANITY & AI"
+seoTitle: "The Impact of AI on Children's Development | The AI Pulse"
 seoDescription: "The impact of AI on children's development: learning, privacy, play and safety, with evidence, risks, and safeguards for families and schools."
 tags: ["children", "education", "child safety", "privacy", "future"]
 featured: false

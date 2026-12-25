@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="HUMANITY &amp; AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="The AI Pulse">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#17305e"/></linearGradient>
-<radialGradient id="orb" cx="50%" cy="45%"><stop offset="0" stop-color="#7dd3fc"/><stop offset="60%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0B1220"/></radialGradient></defs>
+<radialGradient id="orb" cx="50%" cy="45%"><stop offset="0" stop-color="#3b5b8f"/><stop offset="60%" stop-color="#16294d"/><stop offset="100%" stop-color="#0B1220"/></radialGradient></defs>
 <rect width="1200" height="600" fill="url(#bg)"/>
-<circle cx="950" cy="300" r="150" fill="url(#orb)" opacity=".92"/>
-<ellipse cx="950" cy="300" rx="235" ry="82" fill="none" stroke="#38bdf8" stroke-width="3" transform="rotate(-16 950 300)"/>
-<ellipse cx="950" cy="300" rx="235" ry="82" fill="none" stroke="#2563EB" stroke-width="3" transform="rotate(22 950 300)"/>
-<text x="950" y="345" text-anchor="middle" font-family="Georgia,serif" font-size="110" fill="#ffffff" font-weight="bold">AI</text>
-<text x="80" y="255" font-family="Georgia,serif" font-size="58" fill="#ffffff" font-weight="bold">HUMANITY &amp; AI</text>
-<text x="82" y="320" font-family="Arial,sans-serif" font-size="30" fill="#9db4d8">Understanding AI. Protecting Humanity.</text></svg>
+<circle cx="950" cy="300" r="170" fill="url(#orb)" opacity=".95"/>
+<ellipse cx="950" cy="300" rx="240" ry="84" fill="none" stroke="#C9A227" stroke-width="3" opacity=".65" transform="rotate(-16 950 300)"/>
+<path d="M800 300h55l28-72 48 144 32-96 20 24h117" fill="none" stroke="#C9A227" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="883" cy="228" r="10" fill="#F3E9CF"/>
+<text x="80" y="255" font-family="Georgia,serif" font-size="72" fill="#F3E9CF" font-weight="bold">The AI <tspan fill="#C9A227">Pulse</tspan></text>
+<text x="82" y="325" font-family="Arial,sans-serif" font-size="30" fill="#E8DCC3">Understanding AI. Protecting Humanity.</text>
+<text x="82" y="372" font-family="Arial,sans-serif" font-size="24" fill="#b9c6de">AI Is Changing the World. Let&#8217;s Understand</text>
+<text x="82" y="408" font-family="Arial,sans-serif" font-size="24" fill="#b9c6de">What It Means for Humanity.</text></svg>

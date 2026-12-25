@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated QA for the HUMANITY & AI static package.
+"""Automated QA for the AI Pulse static package.
 Checks: internal links/assets resolve, unique title+description+canonical,
 SEO meta presence, duplicate article URLs, sitemap/robots validity,
 placeholder text, draft labelling. Run: python3 tools/qa_check.py"""

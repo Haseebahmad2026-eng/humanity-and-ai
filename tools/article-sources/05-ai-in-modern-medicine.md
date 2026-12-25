@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "AI in Healthcare: Opportunities and Challenges | HUMANITY & AI"
+seoTitle: "AI in Healthcare: Opportunities and Challenges | The AI Pulse"
 seoDescription: "AI in healthcare: opportunities for diagnosis and access, challenges of bias and error, evidence, safeguards and future implications."
 tags: ["ai healthcare", "medicine", "diagnosis", "patient safety", "medical ethics", "health"]
 featured: true

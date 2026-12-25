@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate clickable in-website RESEARCH PAGES for HUMANITY & AI.
+"""Generate clickable in-website RESEARCH PAGES for The AI Pulse.
 
 Each unique cited research/institution (deduped by source URL from the 92
 researcher cards in articles/) gets research/<slug>.html with name +
@@ -203,33 +203,33 @@ CHROME_HEAD = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | HUMANITY &amp; AI</title>
+<title>{title} | The AI Pulse</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}/research/{slug}.html">
-<meta property="og:site_name" content="HUMANITY &amp; AI">
-<meta property="og:title" content="{title} | HUMANITY &amp; AI">
+<meta property="og:site_name" content="The AI Pulse">
+<meta property="og:title" content="{title} | The AI Pulse">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{base}/research/{slug}.html">
 <meta property="og:image" content="{base}/assets/images/research/{slug}.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{title} | HUMANITY &amp; AI">
+<meta name="twitter:title" content="{title} | The AI Pulse">
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{base}/assets/images/research/{slug}.svg">
 <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="HUMANITY &amp; AI RSS" href="../rss.xml">
+<link rel="alternate" type="application/rss+xml" title="The AI Pulse RSS" href="../rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&amp;family=Inter:wght@400;550;650;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":{headline},"author":{{"@type":"Organization","name":{org}}},"publisher":{{"@type":"Organization","name":"HUMANITY & AI"}},"mainEntityOfPage":"{base}/research/{slug}.html","image":"{base}/assets/images/research/{slug}.svg","isBasedOn":{src}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":{headline},"author":{{"@type":"Organization","name":{org}}},"publisher":{{"@type":"Organization","name":"The AI Pulse"}},"mainEntityOfPage":"{base}/research/{slug}.html","image":"{base}/assets/images/research/{slug}.svg","isBasedOn":{src}}}</script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"{base}/"}},{{"@type":"ListItem","position":2,"name":"Research","item":"{base}/research.html"}},{{"@type":"ListItem","position":3,"name":{org},"item":"{base}/research/{slug}.html"}}]}}</script>
 </head>
 <body class="research-page" style="--a:{accent}">
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="wrap">AI Is Changing the World. Let’s Understand What It Means for Humanity.</div></div>
 <header class="site"><div class="nav">
-<a class="logo" href="../index.html">HUMANITY <span>&amp; AI</span></a>
+<a class="logo" href="../index.html"><svg class="logo-mark" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M2 16h9l4-9 7 18 5-13 3 4h16" fill="none" stroke="#C9A227" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15" cy="7" r="2.6" fill="#F3E9CF"/></svg>The AI <span>Pulse</span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">☰ Menu</button>
 <nav id="main-nav" aria-label="Main">
 <a href="../index.html">Home</a>
@@ -243,12 +243,12 @@ CHROME_HEAD = """<!DOCTYPE html>
 
 FOOTER = """<footer class="site"><div class="wrap">
 <div class="cols">
-<div><h3>HUMANITY &amp; AI</h3><p>AI Is Changing the World. Let’s Understand What It Means for Humanity.</p><p>Independent, research-based and free to read.</p></div>
+<div><h3>The AI Pulse</h3><p>AI Is Changing the World. Let’s Understand What It Means for Humanity.</p><p>Independent, research-based and free to read.</p></div>
 <div><h3>Publication</h3><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../research.html">Research &amp; Studies</a><a href="../authors/index.html">Authors</a></div>
 <div><h3>Policies</h3><a href="../editorial-policy.html">Editorial Policy</a><a href="../fact-checking-policy.html">Fact-Checking Policy</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Conditions</a><a href="../disclaimer.html">Disclaimer</a></div>
 <div><h3>Follow</h3><a href="https://www.youtube.com/" rel="noopener">YouTube</a><a href="https://www.facebook.com/" rel="noopener">Facebook</a><a href="https://www.instagram.com/" rel="noopener">Instagram</a><a href="https://x.com/" rel="noopener">X</a><a href="../rss.xml">RSS Feed</a></div>
 </div>
-<p class="copyright">© 2026 HUMANITY &amp; AI. Original research articles; sources are credited in every article. Research pages summarise cited sources — the institutions named are sources we cite, not affiliations or endorsements.</p>
+<p class="copyright">© 2026 The AI Pulse. Original research articles; sources are credited in every article. Research pages summarise cited sources — the institutions named are sources we cite, not affiliations or endorsements.</p>
 </div></footer>
 <script src="../assets/js/main.js" defer></script>
 </body>

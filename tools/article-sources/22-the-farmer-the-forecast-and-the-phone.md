@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.iea.org/"
   - "https://www.ipcc.ch/"
   - "https://oecd.ai/"
-seoTitle: "The Farmer, the Forecast and the Phone: AI in Farming | HUMANITY & AI"
+seoTitle: "The Farmer, the Forecast and the Phone: AI in Farming | The AI Pulse"
 seoDescription: "Weather forecasts, crop advice and a phone in a farmer's pocket: how AI helps food growers, and where it can still go wrong."
 tags: ["AI agriculture", "farming", "food", "climate", "environment", "farmers", "weather"]
 featured: false

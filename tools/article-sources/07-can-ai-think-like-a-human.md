@@ -26,7 +26,7 @@ sourceLinks:
   - "https://oecd.ai/"
   - "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
   - "https://www.nist.gov/itl/ai-risk-management-framework"
-seoTitle: "AI vs Human Intelligence | HUMANITY & AI"
+seoTitle: "AI vs Human Intelligence | The AI Pulse"
 seoDescription: "AI vs human intelligence compared: learning, memory, reasoning, emotion, creativity and judgement — evidence, limits and why they work best together."
 tags: ["AI vs human intelligence", "cognition", "reasoning", "consciousness", "human intelligence"]
 featured: false

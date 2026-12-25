@@ -26,7 +26,7 @@ sourceLinks:
   - "https://oecd.ai/"
   - "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "AI and Personal Privacy | HUMANITY & AI"
+seoTitle: "AI and Personal Privacy | The AI Pulse"
 seoDescription: "AI and personal privacy: how AI uses personal data, where privacy risks arise, and what laws, design choices and user controls can protect people."
 tags: ["privacy", "data protection", "ethics", "human rights", "surveillance"]
 featured: false

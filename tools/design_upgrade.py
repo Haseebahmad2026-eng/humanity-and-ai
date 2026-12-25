@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Professional design upgrade for HUMANITY & AI (idempotent).
+"""Professional design upgrade for The AI Pulse (idempotent).
 
 - Adds Google Fonts (Fraunces + Inter, display=swap) to every page.
 - Gives each of the 20 articles a distinct theme: accent colour, hero
@@ -89,7 +89,7 @@ def make_svg(slug, a, a2, motif, variant):
 <rect width="1200" height="600" fill="url(#g)"/><rect width="1200" height="600" fill="url(#glow)"/>{pat}{ring}
 {motif_svg(motif, a, a2)}
 <rect x="60" y="500" width="72" height="4" fill="#C9A227"/>
-<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">HUMANITY &amp; AI</text>
+<text x="60" y="548" font-family="Georgia,serif" font-size="30" letter-spacing="4" fill="#E8DFC8">The AI Pulse</text>
 </svg>
 '''
 
@@ -219,7 +219,7 @@ for f in sorted(ROOT.rglob("*.html")):
             fig = (f'<figure class="article-figure"><img src="../assets/images/articles/{slug}-detail.svg" '
                    f'alt="Editorial illustration: {alt} (detail view)" loading="lazy" width="1200" height="600" '
                    f'style="border-radius:14px;width:100%"><figcaption class="meta" style="margin-top:8px">'
-                   f'Illustration created for HUMANITY &amp; AI. Artwork only — not research evidence.</figcaption></figure>\n')
+                   f'Illustration created for The AI Pulse. Artwork only — not research evidence.</figcaption></figure>\n')
             s = s.replace('<h2 id="real-world-applications"', fig + '<h2 id="real-world-applications"', 1)
     # cards everywhere: point card image at the article's own image
     def card_img(m):

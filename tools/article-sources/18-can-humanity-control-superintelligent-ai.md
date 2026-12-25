@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.ohchr.org/en/"
   - "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
   - "https://oecd.ai/"
-seoTitle: "AI Ethics and Human Rights | HUMANITY & AI"
+seoTitle: "AI Ethics and Human Rights | The AI Pulse"
 seoDescription: "AI ethics and human rights: fairness, privacy, dignity, transparency and accountability when automated systems affect people's lives."
 tags: ["AI ethics", "human rights", "fairness", "accountability", "dignity"]
 featured: false

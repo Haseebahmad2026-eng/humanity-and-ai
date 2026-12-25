@@ -1,6 +1,8 @@
-# HUMANITY & AI — Static Website
+# The AI Pulse — Static Website
 
-Independent AI research magazine. **Pure static HTML5 / CSS3 / vanilla JavaScript.**
+Independent AI research magazine.
+> **Rebrand 2026-12-25:** renamed from HUMANITY & AI to **The AI Pulse** (owner's choice). Address unchanged: https://humanity-and-ai.pages.dev/ — canonicals, repo name and article URLs unchanged. New pulse-line logo/favicon in `assets/images/logo.svg` + `favicon.svg`.
+ **Pure static HTML5 / CSS3 / vanilla JavaScript.**
 No server, no database, no paid API, no Node.js required to run or deploy.
 Works on Cloudflare Pages free tier with a free `pages.dev` subdomain and free HTTPS.
 
@@ -111,7 +113,7 @@ consistently. Then upload/push the changed files.
   "summary": "Two-sentence summary used on cards and in search.",
   "category": "AI & Humanity",
   "categorySlug": "ai-humanity",
-  "author": "HUMANITY & AI Editorial Team",
+  "author": "The AI Pulse Editorial Team",
   "pubDate": "2026-12-24",
   "updatedDate": "2026-12-24",
   "readingTime": 6,
@@ -172,7 +174,7 @@ Edit the `CONFIG` block at the top of `assets/js/main.js`:
 
 Copy-paste this to Muse whenever you want a new article:
 
-> Publish a new research article on HUMANITY & AI using the existing design and
+> Publish a new research article on The AI Pulse using the existing design and
 > article template. Topic: [YOUR TOPIC]. Write an original headline and a
 > research-based article with reliable, verifiable references, a featured image,
 > summary, category, publication date, reading time, SEO title and description,

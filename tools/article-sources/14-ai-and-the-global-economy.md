@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.worldbank.org/"
   - "https://oecd.ai/"
   - "https://aiindex.stanford.edu/report/"
-seoTitle: "AI and the Global Economy | HUMANITY & AI"
+seoTitle: "AI and the Global Economy | The AI Pulse"
 seoDescription: "AI and the global economy: how AI may affect productivity, jobs, trade and inequality worldwide, with evidence, risks and policy choices."
 tags: ["economy", "jobs", "productivity", "inequality", "development"]
 featured: false

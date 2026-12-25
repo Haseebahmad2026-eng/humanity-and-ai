@@ -26,7 +26,7 @@ sourceLinks:
   - "https://www.ipcc.ch/"
   - "https://aiindex.stanford.edu/report/"
   - "https://oecd.ai/"
-seoTitle: "The Environmental Impact of AI | HUMANITY & AI"
+seoTitle: "The Environmental Impact of AI | The AI Pulse"
 seoDescription: "The environmental impact of AI: energy, water and materials footprint, how it is measured, and how cleaner, more efficient AI can reduce harm."
 tags: ["environment", "climate", "energy", "data centres", "sustainability"]
 featured: false
