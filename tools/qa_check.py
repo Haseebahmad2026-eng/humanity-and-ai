@@ -89,7 +89,7 @@ print(f"HTML pages checked: {len(html_files)}")
 print(f"Internal links/assets checked: {link_count}")
 print(f"Unique titles: {len(titles)} | unique descriptions: {len(descs)} | unique canonicals: {len(canonicals)}")
 print(f"Articles in index: {len(data['articles'])} (drafts: {sum(a['draft'] for a in data['articles'])})")
-# Research pages + short cards + desktop-on-mobile viewport
+# Research pages + short cards + readable responsive viewport
 rp = data.get("researchPages", [])
 print(f"Research pages in index: {len(rp)}")
 for r in rp:
@@ -101,7 +101,8 @@ for r in rp:
             errors.append(f"{a}: card does not link to {r['url']}")
 for f in html_files:
     t = f.read_text(encoding="utf-8")
-    if 'content="width=1280"' not in t: errors.append(f"{f.relative_to(ROOT)}: desktop-on-mobile viewport missing")
+    if 'content="width=device-width, initial-scale=1"' not in t: errors.append(f"{f.relative_to(ROOT)}: readable responsive viewport missing")
+    if 'width=1280' in t: errors.append(f"{f.relative_to(ROOT)}: fixed 1280 viewport makes phone text unreadable")
     if "user-scalable=no" in t or "maximum-scale" in t: errors.append(f"{f.relative_to(ROOT)}: pinch-zoom blocked")
 for name in ["index.html","articles.html","latest.html","trending.html","research.html"]:
     t = (ROOT/name).read_text(encoding="utf-8")

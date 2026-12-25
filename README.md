@@ -258,12 +258,32 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
 - Lists show SHORT preview cards only (picture, title, short summary,
   category, reading time, "Read article →"); image/title/button click
   opens the full article. Search results render the same short cards.
-- Desktop version opens on mobile too (owner order): every page uses
-  `<meta name="viewport" content="width=1280">`, so phones render the
-  1280px desktop magazine layout scaled to fit the screen. Pinch-zoom
-  stays allowed. Trade-off: text and tap targets appear small until
-  zoomed — that is the requested desktop look, not a bug.
+- Desktop version opens on mobile too (owner order) — SUPERSEDED
+  2026-12-25: the fixed 1280 viewport made phone fonts unreadable
+  ("Font baht chote hain"), so the responsive viewport was restored
+  (see readable beige section below).
 - Further colour grading: teal-navy shadows, warm gold highlights,
   harmonised jewel-tone research accents, graded images, soft vignettes;
   WCAG AA contrast audited (all research accents >=4.5:1 on paper after
   darkening UNICEF blue; body text 14.01:1).
+
+## Readable beige fonts, vertical feed, professional interface (2026-12-25)
+
+- Responsive viewport restored on all pages
+  (`width=device-width, initial-scale=1`); mobile shows the same
+  desktop-style magazine design adapted readably, not tiny scaled
+  desktop. Desktop >=1024px keeps the wide layout/sticky TOC.
+- Larger fonts: body 18px (18.5px mobile), article text ~19px/1.82
+  line-height, card titles ~23-26px, summaries ~17px, nav/menu/chips/
+  buttons >=44px tap targets.
+- Beige font colour: warm beige #E8DCC3/#F3E9CF on dark navy;
+  deep beige-brown #43331D headings / #4A3A22 body / #5D4A2F muted
+  on light paper (WCAG AA: 7.7-15.5:1).
+- Articles arranged top-to-bottom in a vertical editorial feed
+  (professional rows: picture, title, summary, category, reading
+  time, Read article) on home/articles/latest/trending/categories/
+  research lists; stacked cards on mobile.
+- Professional interface polish: masthead/nav states, hero, cards,
+  buttons, search/filter chips, categories, article/research pages,
+  footer — consistent spacing, hover/focus states, smooth surfing.
+- Stylesheet cache-busted (`style.css?v=20261225-beige-readable`).

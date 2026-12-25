@@ -76,6 +76,6 @@ This guide makes the site technically ready and easy to monitor.
 5. URL Inspection → Request indexing: homepage, research.html, then top
    articles. Indexing/ranking is Google's decision — never guaranteed,
    and a new site commonly takes weeks to appear meaningfully.
-6. Note: pages use a fixed 1280 desktop viewport (owner's desktop-on-mobile
-   order), which can affect Google's mobile-usability signals; monitor
-   Search Console and reconsider if it harms indexing.
+6. Note: responsive viewport restored 2026-12-25 (fixed 1280 viewport
+   removed — phone text was unreadable), which also helps Google
+   mobile-usability signals.

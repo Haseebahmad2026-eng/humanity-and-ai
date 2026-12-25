@@ -143,4 +143,16 @@ still pending the owner's GitHub authorization tap; the site is not live yet.
   74 unique titles/descriptions/canonicals, 23 articles, 20 research pages.
 - Local serve HTTP 200: /, article, research page, research index,
   sitemap, research SVG, CSS. JS syntax checked (node --check).
-- Cloudflare public site still NOT live; waits on owner authorization.
+- Cloudflare public site went LIVE 2026-12-25 at https://humanity-and-ai.pages.dev/ (verified HTTP 200).
+
+## Readable beige / vertical feed / interface QA (2026-12-25)
+- Fixed unreadable phone fonts: removed fixed width=1280 viewport from
+  all 74 pages (+templates/tools); responsive viewport everywhere,
+  QA now fails if width=1280 returns.
+- Font sizes: body 18px/18.5px mobile, article ~19px lh 1.82, card
+  title 23-26px, summary 17px, tap targets >=44px.
+- Beige contrast audit PASS: beige on navy 13.78:1, beige-bright
+  15.48:1, heading on paper 11.04:1, body 9.95:1, muted 7.69:1.
+- Vertical article feed (1-column rows desktop, stacked mobile);
+  desktop >=1024px wide layout + sticky TOC retained.
+- tools/qa_check.py PASS after changes (74 pages, 3,070 links).

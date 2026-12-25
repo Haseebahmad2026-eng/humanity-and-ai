@@ -202,7 +202,7 @@ CHROME_HEAD = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1280">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | HUMANITY &amp; AI</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}/research/{slug}.html">
@@ -376,16 +376,16 @@ def main():
         "citedIn": [f"articles/{fn}" for fn, _ in citing.get(u, [])]}
         for u, m in sorted(R.items(), key=lambda kv: kv[1][1].lower())]
     jp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    # Desktop version on mobile too (user order): fixed 1280 layout viewport
-    # scales the desktop magazine design to fit phone screens; pinch-zoom
-    # stays allowed (no maximum-scale / user-scalable=no).
+    # Readable responsive viewport (owner correction 2026-12-25: fixed
+    # 1280 desktop viewport made phone text unreadably small). Desktop
+    # magazine design adapts responsively; pinch-zoom stays allowed.
     vp = 0
     for f in ROOT.rglob("*.html"):
         if "templates" in f.parts: continue
         t = f.read_text(encoding="utf-8")
-        t2 = re.sub(r'<meta name="viewport" content="[^"]*">', '<meta name="viewport" content="width=1280">', t)
+        t2 = re.sub(r'<meta name="viewport" content="[^"]*">', '<meta name="viewport" content="width=device-width, initial-scale=1">', t)
         if t2 != t: f.write_text(t2, encoding="utf-8"); vp += 1
-    print(f"viewport desktop-on-mobile updated files: {vp}")
+    print(f"viewport readable-responsive updated files: {vp}")
     print(f"research pages: {len(R)} | article files card-updated: {changed} | short-card files: {short_changed} | cards total: {sum(len(v) for v in citing.values())}")
 
 if __name__ == "__main__":
