@@ -142,8 +142,7 @@ def head(title, description, path, depth, og_type="website", extra=""):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{SITE_URL}/assets/images/og-cover.svg">
-<!-- Google Search Console: paste your verification content value below, then remove this comment wrapper.
-<meta name="google-site-verification" content="YOUR_VERIFICATION_CODE"> -->
+<meta name="google-site-verification" content="t-WdIDZ9pKG4CEAunu0GuwyCmiNP07i0fwPE6Aa3-vY" />
 <link rel="icon" href="{rel(depth)}assets/images/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME} RSS" href="{rel(depth)}rss.xml">
 <link rel="stylesheet" href="{rel(depth)}assets/css/style.css">
