@@ -139,6 +139,23 @@ for name in ["assets/data/articles.json", "sitemap.xml", "rss.xml"]:
     if "dera ghazi khan" in (ROOT / name).read_text(encoding="utf-8").lower():
         errors.append(f"{name}: Dera Ghazi Khan location present")
 
+# Contact Us last in nav + footer Publication; About has no Follow/RSS element (rss.xml kept for SEO).
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    nav = re.search(r'<nav id="main-nav".*?</nav>', t, re.S)
+    nav_links = re.findall(r'>([^<]+)</a>', nav.group(0)) if nav else []
+    if not nav_links or nav_links[-1].strip() != "Contact Us":
+        errors.append(f"{f.relative_to(ROOT)}: Contact Us is not last in navigation/menu")
+    pub = re.search(r'<div><h[23]>Publication</h[23]>(.*?)</div>', t, re.S)
+    pub_links = re.findall(r'>([^<]+)</a>', pub.group(1)) if pub else []
+    if not pub_links or pub_links[-1].strip() != "Contact Us":
+        errors.append(f"{f.relative_to(ROOT)}: Contact Us is not last in footer Publication links")
+_about = (ROOT / "about.html").read_text(encoding="utf-8")
+if re.search(r'>\s*Follow\s*<', _about) or ">RSS Feed<" in _about:
+    errors.append("about.html: Follow/RSS Feed element must be removed")
+if not (ROOT / "rss.xml").exists():
+    errors.append("rss.xml missing (keep feed file for SEO)")
+
 # security guards (secure1)
 import json as _json
 for f in html_files:

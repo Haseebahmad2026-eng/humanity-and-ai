@@ -161,19 +161,21 @@ def head(title, description, path, depth, og_type="website", extra=""):
 <a href="{rel(depth)}categories.html">Categories</a>
 <a href="{rel(depth)}about.html">About</a>
 <a href="{rel(depth)}search.html">Search</a>
+<a href="{rel(depth)}contact.html">Contact Us</a>
 </nav></div></header>
 <main id="main">
 """
 
-def foot(depth):
+def foot(depth, follow=True):
     r = rel(depth)
+    follow_col = f'<div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>' if follow else ""
     return f"""</main>
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div><h3>The AI Pulse</h3><p>{esc(TAGLINE)}</p><p>Independent, research-based and free to read.</p></div>
-<div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="{r}contact.html">Contact Us</a><a href="mailto:asherhaseeb2026@gmail.com">asherhaseeb2026@gmail.com</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a></div>
+<div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="mailto:asherhaseeb2026@gmail.com">asherhaseeb2026@gmail.com</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a><a href="{r}contact.html">Contact Us</a></div>
 <div><h3>Policies</h3><a href="{r}editorial-policy.html">Editorial Policy</a><a href="{r}fact-checking-policy.html">Fact-Checking Policy</a><a href="{r}privacy-policy.html">Privacy Policy</a><a href="{r}terms.html">Terms &amp; Conditions</a><a href="{r}disclaimer.html">Disclaimer</a></div>
-<div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>
+{follow_col}
 </div>
 <p class="copyright">The AI Pulse</p>
 </div></footer>
@@ -289,7 +291,7 @@ def listing_page(fname, title, intro, arts, depth=0, path=None):
 def simple_page(fname, title, description, body_html, depth=0):
     body = page_head(title, description, f'<a href="{rel(depth)}index.html">Home</a> › {esc(title)}')
     body += f'<div class="wrap prose-page"><div class="prose">{body_html}</div></div>'
-    return write(fname, head(f"{title} | {SITE_NAME}", description[:160], fname, depth) + body + foot(depth))
+    return write(fname, head(f"{title} | {SITE_NAME}", description[:160], fname, depth) + body + foot(depth, follow=fname != "about.html"))
 
 def article_page(a):
     cat = CAT[a["category"]]; author = AUTHORS[a["author"]]

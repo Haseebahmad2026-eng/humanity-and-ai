@@ -937,3 +937,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card img,.top-story-img,.btn{transition:none}.card:hover,.btn:hover{transform:none}.reveal{opacity:1;transform:none;transition:none}}
+/* About footer has no Follow/RSS column: balance remaining columns */
+footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:2fr 1fr 1fr}
+@media(max-width:1023px){footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:1fr 1fr}}
+@media(max-width:640px){footer .cols:has(>div:nth-child(3):last-child){grid-template-columns:1fr}}
