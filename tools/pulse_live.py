@@ -65,8 +65,6 @@ CSS = """
 @keyframes pulseNode{0%,74%{transform:scale(.85);opacity:.65}84%{transform:scale(2);opacity:1}94%,100%{transform:scale(.85);opacity:.65}}
 .circuit-live{stroke-dasharray:7 5;animation:circuitFlow 1.6s linear infinite}
 @keyframes circuitFlow{to{stroke-dashoffset:-24}}
-.pulse-divider{padding:0;line-height:0;background:linear-gradient(180deg,#070E1C,#0B1220 70%,transparent)}
-.pulse-divider svg{height:44px;width:100%;display:block}
 .logo-mark{overflow:visible}
 @media(max-width:760px){.pulse-hero{display:block}.pulse-hero svg{max-width:350px}}
 @media(prefers-reduced-motion:reduce){
@@ -77,7 +75,8 @@ CSS = """
 
 def patch_html(s):
     s = re.sub(r'<svg class="logo-mark".*?</svg>', LOGO, s, flags=re.S)
-    s = re.sub(r'<div class="pulse-divider".*?</div>', DIVIDER, s, flags=re.S)
+    # pulse divider removed 2026-12-25 (owner: "Ye hata do") - strip, never re-add
+    s = re.sub(r'<div class="pulse-divider".*?</div>', '', s, flags=re.S)
     # hero ECG: add trail/head over existing trace, tag peak/node/circuit
     hero_d = "M6 150h28q8-13 16 0h16l7 9 13-63 15 92 9-38q10-18 20 0h20"
     if hero_d in s and 'pulse-hero' in s and s.count('pulse-trail') < 3:

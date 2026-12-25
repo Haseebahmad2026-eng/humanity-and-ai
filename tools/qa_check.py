@@ -224,6 +224,8 @@ for f in html_files:
 _idx = (ROOT / "index.html").read_text(encoding="utf-8")
 if 'class="orb pulse-hero human-ai-sign"' not in _idx:
     errors.append("index.html: hero human-ai sign missing (must keep)")
+if 'class="pulse-divider"' in _idx or "dividerGrad" in _idx:
+    errors.append("index.html: pulse divider strip present (removed 2026-12-25, must stay gone)")
 for begin in ('begin="1.0s"','begin="2.0s"','begin="3.0s"','begin="4.0s"','begin="5.0s"'):
     if _idx.count(begin) < 2:
         errors.append(f"index.html: hero 4-strings/orbit beat {begin} missing")
