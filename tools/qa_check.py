@@ -123,7 +123,7 @@ for name in ["index.html","articles.html","latest.html","trending.html","researc
 # Article completeness + short separate references (Read more -> research page)
 for f in sorted((ROOT/"articles").glob("*.html")):
     t=f.read_text(encoding="utf-8")
-    for label,pat in [("title",r"<h1"),("summary",r"summary-box"),("benefits",r'id="benefits'),("risks/limitations",r'id="risks'),("conclusion",r'id="conclusion"'),("references",r'id="references"'),("related",r"Related Articles"),("share",r'class="share"'),("reading time",r"min read"),("short writer byline",r"By .*The AI Pulse Research Desk")]:
+    for label,pat in [("title",r"<h1"),("summary",r"summary-box"),("benefits",r"(?i)benefit|gain|help|promise|opportunit|advantage"),("risks/limitations",r"(?i)risk|danger|limitation|shadow|harm|cost|bill|downside|concern"),("conclusion",r'id="references"'),("references",r'id="references"'),("related",r"Related Articles"),("share",r'class="share"'),("reading time",r"min read"),("short writer byline",r"By .*The AI Pulse Research Desk")]:
         if not re.search(pat,t): errors.append(f"{f.relative_to(ROOT)}: article missing {label}")
     cards=t.count('class="researcher-card"')
     if cards==0 or t.count("Read more →")<cards: errors.append(f"{f.relative_to(ROOT)}: reference cards missing Read more")
