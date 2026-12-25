@@ -4,7 +4,7 @@
 const CONFIG = {
   newsletterEndpoint: "", // e.g. a free Formspree/Web3Forms endpoint
   contactEndpoint: "",    // e.g. a free Formspree/Web3Forms endpoint
-  contactEmail: "",       // optional public editorial email (enables mailto fallback)
+  contactEmail: "asherhaseeb2026@gmail.com", // public editorial email (enables mailto fallback)
   gaMeasurementId: "",    // optional Google Analytics ID, e.g. "G-XXXXXXXXXX"
   adsensePublisherId: "ca-pub-1955707310300013", // owner AdSense publisher ID; ads serve after Google review/approval
 };

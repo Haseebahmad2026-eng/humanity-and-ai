@@ -244,11 +244,11 @@ CHROME_HEAD = """<!DOCTYPE html>
 FOOTER = """<footer class="site"><div class="wrap">
 <div class="cols">
 <div><h3>The AI Pulse</h3><p>AI Is Changing the World. Let’s Understand What It Means for Humanity.</p><p>Independent, research-based and free to read.</p></div>
-<div><h3>Publication</h3><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="../research.html">Research &amp; Studies</a><a href="../authors/index.html">Authors</a></div>
+<div><h3>Publication</h3><a href="../about.html">About Us</a><a href="../contact.html">Contact Us</a><a href="mailto:asherhaseeb2026@gmail.com">asherhaseeb2026@gmail.com</a><a href="../research.html">Research &amp; Studies</a><a href="../authors/index.html">Authors</a></div>
 <div><h3>Policies</h3><a href="../editorial-policy.html">Editorial Policy</a><a href="../fact-checking-policy.html">Fact-Checking Policy</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms.html">Terms &amp; Conditions</a><a href="../disclaimer.html">Disclaimer</a></div>
 <div><h3>Follow</h3><a href="../rss.xml">RSS Feed</a></div>
 </div>
-<p class="copyright">© 2026 The AI Pulse. Original research articles; sources are credited in every article. Research pages summarise cited sources — the institutions named are sources we cite, not affiliations or endorsements.</p>
+<p class="copyright">The AI Pulse</p>
 </div></footer>
 <script src="../assets/js/main.js" defer></script>
 </body>

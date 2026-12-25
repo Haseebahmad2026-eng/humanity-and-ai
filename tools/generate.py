@@ -171,7 +171,7 @@ def foot(depth):
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div><h3>The AI Pulse</h3><p>{esc(TAGLINE)}</p><p>Independent, research-based and free to read.</p></div>
-<div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="{r}contact.html">Contact Us</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a></div>
+<div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="{r}contact.html">Contact Us</a><a href="mailto:asherhaseeb2026@gmail.com">asherhaseeb2026@gmail.com</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a></div>
 <div><h3>Policies</h3><a href="{r}editorial-policy.html">Editorial Policy</a><a href="{r}fact-checking-policy.html">Fact-Checking Policy</a><a href="{r}privacy-policy.html">Privacy Policy</a><a href="{r}terms.html">Terms &amp; Conditions</a><a href="{r}disclaimer.html">Disclaimer</a></div>
 <div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>
 </div>
@@ -468,7 +468,8 @@ def contact_page():
     body = page_head("Contact Us", "Questions, corrections and research suggestions are welcome.",
                      '<a href="index.html">Home</a> › Contact')
     body += """<div class="wrap prose-page">
-<div class="notice"><strong>How this form works:</strong> this is a static website with no paid backend. If the site owner has connected a free form endpoint, your message is sent through it. If not, the form will tell you honestly that nothing was sent — and if a public editorial email is configured, it will open your email app instead. We never fake a successful submission.</div>
+<div class="notice"><strong>We read every message.</strong> Spotted an error in an article? Have a question the research left unanswered, or a topic you would like us to explore? Write to the desk below. Corrections are especially welcome — they make the publication better, and we will always tell you honestly whether your message was sent.</div>
+<div class="notice"><strong>Email us directly:</strong> <a href="mailto:asherhaseeb2026@gmail.com">asherhaseeb2026@gmail.com</a> — questions, corrections and research suggestions are all welcome.</div>
 <div class="prose"><form id="contact-form" novalidate>
 <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" required autocomplete="name"></div>
 <div class="field"><label for="c-email">Your email</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
@@ -477,7 +478,7 @@ def contact_page():
 <label class="hp" for="c-website">Leave this field empty</label><input class="hp" id="c-website" name="website" tabindex="-1" autocomplete="off">
 <button type="submit">Send message</button>
 <p class="form-msg" role="status"></p></form></div></div>"""
-    return write("contact.html", head(f"Contact Us | {SITE_NAME}", "Contact The AI Pulse.", "contact.html", 0) + body + foot(0))
+    return write("contact.html", head(f"Contact Us | {SITE_NAME}", "Contact The AI Pulse by email at asherhaseeb2026@gmail.com.", "contact.html", 0) + body + foot(0))
 
 def svg_image(title, subtitle="The AI Pulse"):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="{esc(title)}">
