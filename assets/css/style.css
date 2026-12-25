@@ -1087,12 +1087,13 @@ header.site.scrolled .nav{padding-top:9px}
 
 /* ===== HUMAN -> AI CIRCLE SIGN (2026-12-25, Asher's chosen design) ===== */
 .human-ai-sign{order:-1;width:100%;padding:18px 10px 8px;border-radius:22px;
- background:radial-gradient(circle at 78% 42%,rgba(56,189,248,.16),transparent 46%),
- radial-gradient(circle at 12% 88%,rgba(232,163,61,.14),transparent 42%),
+ background:radial-gradient(circle at 78% 42%,rgba(56,189,248,.22),transparent 48%),
+ radial-gradient(circle at 8% 96%,rgba(232,163,61,.24),transparent 46%),
+ radial-gradient(circle at 50% 0%,rgba(255,243,214,.08),transparent 42%),
  linear-gradient(rgba(125,211,252,.055) 1px,transparent 1px),
  linear-gradient(90deg,rgba(125,211,252,.055) 1px,transparent 1px),
- linear-gradient(160deg,#0C1B33,#060D1B 72%);
- background-size:auto,auto,44px 44px,44px 44px,auto;
+ linear-gradient(160deg,#0D2142,#050B16 72%);
+ background-size:auto,auto,auto,44px 44px,44px 44px,auto;
  border:1px solid rgba(240,199,94,.38);
  box-shadow:0 26px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,243,214,.12)}
 .human-ai-sign svg{width:100%;height:auto;max-width:560px;margin:0 auto;display:block;
@@ -1102,7 +1103,7 @@ header.site.scrolled .nav{padding-top:9px}
 @media print{.human-ai-sign{box-shadow:none}}
 
 /* ===== HEADER HUMAN -> AI LOGO (2026-12-25) =====
-   Same 6-strings AI-orbit design as the hero sign, small in the top
+   Same 4-strings AI-orbit design as the hero sign, small in the top
    menu bar, live sequential beat. Hero sign unchanged. */
 .logo-mark.human-ai-logo{width:98px;height:auto;flex:0 0 auto;overflow:visible;
  filter:drop-shadow(0 0 7px rgba(240,199,94,.45)) drop-shadow(0 0 9px rgba(56,189,248,.3))}

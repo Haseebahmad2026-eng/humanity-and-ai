@@ -1,33 +1,31 @@
 #!/usr/bin/env python3
-"""HUMAN one beat -> 6 strings -> AI circle orbit hero sign (2026-12-25).
+"""HUMAN one beat -> 4 strings -> AI circle orbit hero sign (2026-12-25).
 
-One beat from HUMAN converts into six strings, each string carrying its own beat one by one in sequence, then a beat keeps orbiting around the AI circle passing its 4 corners (each corner flashes as the beat reaches it), smooth spline SMIL (Android/in-app browsers, no cached-CSS dependency).
+One beat from HUMAN converts into four strings, each string carrying its own beat one by one in sequence, then a beat keeps orbiting around the AI circle passing its 4 corners (each corner flashes as the beat reaches it), smooth spline SMIL (Android/in-app browsers, no cached-CSS dependency).
 Idempotent. Run after regeneration.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-6strings-orbit1"
+CSS_VER = "20261225-screenshot4strings1"
 
 ECG = "M18 208h42q10-16 20 0h22l9 12 17-82 19 118 12-48q12-22 24 0h24"
 STRINGS = [
-    ("M207 208 C285 168 365 156 450 172", "#E8A33D"),
-    ("M207 208 C288 184 368 178 448 188", "#F2C063"),
-    ("M207 208 C290 198 370 196 447 202", "#FFF3D6"),
-    ("M207 208 C290 218 370 220 447 216", "#CDEBFF"),
-    ("M207 208 C288 232 368 238 448 230", "#7DD3FC"),
-    ("M207 208 C285 248 365 260 450 246", "#38BDF8"),
+    ("M207 208 C285 162 368 150 452 170", "#E8A33D"),
+    ("M207 208 C290 190 370 188 448 196", "#FFF3D6"),
+    ("M207 208 C290 220 370 222 448 218", "#A8D8F0"),
+    ("M207 208 C285 250 368 262 452 244", "#38BDF8"),
 ]
 
-# Timeline (11.0s loop, smooth professional): ONE beat from HUMAN
-# (0-1.0s), then it converts into SIX strings, each string carrying its
-# own beat one by one in sequence (1.0-7.0s), then a beat orbits around
-# the AI circle passing its 4 corners (7.0-10.6s), brief pause, loop.
-CYCLE = 11.0
+# Timeline (9.0s loop, smooth professional): ONE beat from HUMAN
+# (0-1.0s), then it converts into FOUR strings, each string carrying its
+# own beat one by one in sequence (1.0-5.0s), then a beat orbits around
+# the AI circle passing its 4 corners (5.0-8.6s), brief pause, loop.
+CYCLE = 9.0
 ECG_DUR = 1.0
 STRING_DUR = 1.0
-ORBIT_BEGIN = ECG_DUR + 6 * STRING_DUR
+ORBIT_BEGIN = ECG_DUR + 4 * STRING_DUR
 ORBIT_DUR = 3.6
 
 def _frac(t):
@@ -35,7 +33,7 @@ def _frac(t):
 
 def _travel(path, begin, seg, r, fill, stroke=None, sw=2, max_opacity=1, cls=None):
     """Dot that travels `path` only during [begin, begin+seg] of each
-    11.0s cycle and is invisible the rest of the cycle."""
+    9.0s cycle and is invisible the rest of the cycle."""
     end = _frac(seg)
     fade_in = _frac(min(0.08, seg / 4))
     fade_out = _frac(max(seg - 0.08, seg / 2))
@@ -129,9 +127,9 @@ def _orbit():
     return "".join(out)
 
 def _medallion_glow():
-    """AI centre glows as each of the six string beats arrives."""
+    """AI centre glows as each of the four string beats arrives."""
     vals, times = ["0"], ["0"]
-    for i in range(6):
+    for i in range(4):
         hit = ECG_DUR + (i + 1) * STRING_DUR
         vals += ["0", ".9", "0"]
         times += [_frac(hit - .25), _frac(hit), _frac(hit + .3)]
@@ -145,7 +143,7 @@ def _medallion_glow():
 SIGN = (
     '<div class="orb pulse-hero human-ai-sign">'
     '<svg viewBox="-6 0 652 420" role="img" '
-    'aria-label="One human heartbeat beat converting into six strings, each carrying its own beat in sequence into an AI intelligence circle, then a beat orbiting around its four corners">'
+    'aria-label="One human heartbeat beat converting into four strings, each carrying its own beat in sequence into an AI intelligence circle, then a beat orbiting around its four corners">'
     '<defs>'
     '<radialGradient id="haCircle" cx="50%" cy="42%">'
     '<stop offset="0%" stop-color="#1D3A66"/><stop offset="62%" stop-color="#10233F"/>'
@@ -178,7 +176,7 @@ SIGN = (
     f'<animate attributeName="opacity" values=".7;1;.7;.7" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
     '<text x="112" y="300" text-anchor="middle" font-family="Arial,sans-serif" '
     'font-size="19" letter-spacing="6" fill="#E8DCC3">HUMAN</text>'
-    # six strings into the AI centre, one beat each in sequence
+    # four strings into the AI centre, one beat each in sequence
     + _strings() +
     # AI centre
     '<circle cx="478" cy="208" r="52" fill="#071426" stroke="url(#haRing)" stroke-width="3.4"/>'
@@ -195,12 +193,13 @@ SIGN = (
 CSS = """
 /* ===== HUMAN -> AI CIRCLE SIGN (2026-12-25, Asher's chosen design) ===== */
 .human-ai-sign{order:-1;width:100%;padding:18px 10px 8px;border-radius:22px;
- background:radial-gradient(circle at 78% 42%,rgba(56,189,248,.16),transparent 46%),
- radial-gradient(circle at 12% 88%,rgba(232,163,61,.14),transparent 42%),
+ background:radial-gradient(circle at 78% 42%,rgba(56,189,248,.22),transparent 48%),
+ radial-gradient(circle at 8% 96%,rgba(232,163,61,.24),transparent 46%),
+ radial-gradient(circle at 50% 0%,rgba(255,243,214,.08),transparent 42%),
  linear-gradient(rgba(125,211,252,.055) 1px,transparent 1px),
  linear-gradient(90deg,rgba(125,211,252,.055) 1px,transparent 1px),
- linear-gradient(160deg,#0C1B33,#060D1B 72%);
- background-size:auto,auto,44px 44px,44px 44px,auto;
+ linear-gradient(160deg,#0D2142,#050B16 72%);
+ background-size:auto,auto,auto,44px 44px,44px 44px,auto;
  border:1px solid rgba(240,199,94,.38);
  box-shadow:0 26px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,243,214,.12)}
 .human-ai-sign svg{width:100%;height:auto;max-width:560px;margin:0 auto;display:block;
