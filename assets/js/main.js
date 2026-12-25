@@ -48,7 +48,7 @@ async function handleForm(form, endpoint, successText) {
       window.location.href = "mailto:" + CONFIG.contactEmail + "?subject=" + subject + "&body=" + body;
       if (msg) msg.textContent = "Opening your email app…";
     } else if (msg) {
-      msg.textContent = "This form is not connected yet. The site owner can connect a free form endpoint in assets/js/main.js (see README). Your message has NOT been sent.";
+      msg.textContent = "Sorry — our inbox form is not receiving messages just yet, so nothing was sent. Please try again soon; we would genuinely like to hear from you.";
     }
     return;
   }

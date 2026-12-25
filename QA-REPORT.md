@@ -179,3 +179,5 @@ QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
 
 ## Canonical domain switch (2026-12-25)
 - Canonical base switched humanity-and-ai.pages.dev -> https://the-ai-pulse.pages.dev/ across canonicals, OG URLs, sitemap.xml, robots.txt, RSS, structured data, articles.json, templates and generator defaults (tools/generate.py SITE_URL, tools/research_pages.py BASE). Old address still serves the same site; both Cloudflare Pages projects auto-deploy from GitHub main.
+
+- 2026-12-25: Human editorial presence pass — removed automated/admin-sounding copy (footer advertising-approval line, generic social links, robotic form/contact text), warmer About/Contact/newsletter voice, "Human-edited" trust line, plain "Advertisement" slot label. No fabricated staff/testimonials.

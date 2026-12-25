@@ -172,9 +172,9 @@ def foot(depth):
 <div><h3>The AI Pulse</h3><p>{esc(TAGLINE)}</p><p>Independent, research-based and free to read.</p></div>
 <div><h3>Publication</h3><a href="{r}about.html">About Us</a><a href="{r}contact.html">Contact Us</a><a href="{r}research.html">Research &amp; Studies</a><a href="{r}authors/index.html">Authors</a></div>
 <div><h3>Policies</h3><a href="{r}editorial-policy.html">Editorial Policy</a><a href="{r}fact-checking-policy.html">Fact-Checking Policy</a><a href="{r}privacy-policy.html">Privacy Policy</a><a href="{r}terms.html">Terms &amp; Conditions</a><a href="{r}disclaimer.html">Disclaimer</a></div>
-<div><h3>Follow</h3><a href="https://www.youtube.com/" rel="noopener">YouTube</a><a href="https://www.facebook.com/" rel="noopener">Facebook</a><a href="https://www.instagram.com/" rel="noopener">Instagram</a><a href="https://x.com/" rel="noopener">X</a><a href="{r}rss.xml">RSS Feed</a></div>
+<div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>
 </div>
-<p class="copyright">© {date.today().year} The AI Pulse. Original research articles; sources are credited in every article. AdSense approval is not guaranteed and no advertising is shown until a publisher account is approved.</p>
+<p class="copyright">© {date.today().year} The AI Pulse. Original research articles; sources are credited in every article. Read our editorial and fact-checking policies to see how we work.</p>
 </div></footer>
 <script src="{r}assets/js/main.js" defer></script>
 </body>
@@ -213,7 +213,7 @@ def newsletter(depth):
 <p class="form-msg" role="status"></p></form></section></div>"""
 
 def ad_slot():
-    return '<div class="ad-slot" aria-hidden="true">Advertisement space (AdSense-compatible; shown only after publisher approval)</div>'
+    return '<div class="ad-slot" aria-hidden="true">Advertisement</div>'
 
 ORB = """<svg viewBox="0 0 300 300" role="img" aria-label="Glowing blue orbital emblem representing artificial intelligence">
 <defs><radialGradient id="g" cx="50%" cy="45%"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="55%" stop-color="#2563EB"/><stop offset="100%" stop-color="#0B1220"/></radialGradient></defs>
