@@ -44,7 +44,11 @@ async function handleForm(form, endpoint, successText) {
   const honeypot = form.querySelector('input[name="website"]');
   if (honeypot && honeypot.value) return; // spam bot: silently ignore
   if (!endpoint) {
-    if (CONFIG.contactEmail && form.id === "contact-form") {
+    if (CONFIG.contactEmail && form.id === "newsletter-form") {
+      const data = new FormData(form);
+      window.location.href = "mailto:" + CONFIG.contactEmail + "?subject=" + encodeURIComponent("Subscribe to The AI Pulse") + "&body=" + encodeURIComponent("Please subscribe " + (data.get("email") || "") + " to The AI Pulse newsletter.");
+      if (msg) msg.textContent = "Opening your email app to confirm…";
+    } else if (CONFIG.contactEmail && form.id === "contact-form") {
       const data = new FormData(form);
       const subject = encodeURIComponent(data.get("subject") || "The AI Pulse contact");
       const body = encodeURIComponent((data.get("name") || "") + "\n\n" + (data.get("message") || ""));
@@ -76,9 +80,10 @@ if (searchInput) {
 }
 function initSearch() {
   const results = document.getElementById("search-results");
-  const render = (items, q) => {
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); // secure1
+    const render = (items, q) => {
     results.innerHTML = items.length
-      ? items.map((a) => `<article class="card"><a class="card-img-link" href="${a.url}" aria-label="Read: ${a.title}"><img decoding="async" src="${a.image}" alt="" loading="lazy" width="640" height="320"></a><div class="pad"><span class="badge">${a.category}</span><h3><a href="${a.url}">${a.title}</a></h3><p>${a.summary}</p><p class="meta">${a.readingTime} min read</p><p><a class="read-link" href="${a.url}">Read article →</a></p></div></article>`).join("")
+      ? items.map((a) => `<article class="card"><a class="card-img-link" href="${esc(a.url)}" aria-label="Read: ${esc(a.title)}"><img decoding="async" src="${esc(a.image)}" alt="" loading="lazy" width="640" height="320"></a><div class="pad"><span class="badge">${esc(a.category)}</span><h3><a href="${esc(a.url)}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><p class="meta">${esc(a.readingTime)} min read</p><p><a class="read-link" href="${esc(a.url)}">Read article →</a></p></div></article>`).join("")
       : `<p>No results for “${q.replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}”. Try another keyword, or browse <a href="categories.html">all categories</a>.</p>`;
   };
   const run = () => {
@@ -190,3 +195,5 @@ if (researchInput) {
   d.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
   bar.prepend(d);
 })();
+
+document.querySelectorAll("form[data-prevent-submit]").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));

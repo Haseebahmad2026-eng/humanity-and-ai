@@ -138,6 +138,25 @@ for f in html_files:
 for name in ["assets/data/articles.json", "sitemap.xml", "rss.xml"]:
     if "dera ghazi khan" in (ROOT / name).read_text(encoding="utf-8").lower():
         errors.append(f"{name}: Dera Ghazi Khan location present")
+
+# security guards (secure1)
+import json as _json
+for f in html_files:
+    t=f.read_text(encoding="utf-8")
+    for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>',t,re.S):
+        try:_json.loads(j)
+        except Exception as e:errors.append(f"{f.relative_to(ROOT)}: invalid JSON-LD {e}")
+    if "YOUR_VERIFICATION" in t:errors.append(f"{f.relative_to(ROOT)}: verification placeholder")
+    if re.search(r'\son\w+="',t):errors.append(f"{f.relative_to(ROOT)}: inline event handler")
+    if "http://" in re.sub(r'https?://(?:www\.w3\.org|schema\.org)','',t) and 'href="http://' in t:errors.append(f"{f.relative_to(ROOT)}: mixed-content http link")
+    for tag in re.findall(r'<a\b[^>]*href="https?://(?!(?:the-ai-pulse|humanity-and-ai)\.pages\.dev)[^"]*"[^>]*>',t):
+        if 'rel="noopener noreferrer"' not in tag:errors.append(f"{f.relative_to(ROOT)}: external link missing rel noopener noreferrer");break
+_h=(ROOT/"_headers").read_text() if (ROOT/"_headers").exists() else ""
+for need in ["Strict-Transport-Security","Content-Security-Policy","X-Content-Type-Options: nosniff","frame-ancestors 'self'","object-src 'none'","Permissions-Policy","ca-pub" ]:
+    if need=="ca-pub":continue
+    if need not in _h:errors.append(f"_headers missing {need}")
+if not (ROOT/"_redirects").exists() or "/tools/*" not in (ROOT/"_redirects").read_text():errors.append("_redirects must block /tools/*")
+if not (ROOT/".well-known/security.txt").exists():errors.append("missing .well-known/security.txt")
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

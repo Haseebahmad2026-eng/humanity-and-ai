@@ -415,7 +415,7 @@ def articles_page():
 def search_page():
     body = page_head("Search", "Search article titles, summaries, categories and keywords.",
                      '<a href="index.html">Home</a> › Search')
-    body += """<div class="wrap"><form role="search" style="margin:26px 0" onsubmit="return false">
+    body += """<div class="wrap"><form role="search" style="margin:26px 0" data-prevent-submit>
 <label for="search-input">Search The AI Pulse</label>
 <input id="search-input" type="search" placeholder="Type a keyword, e.g. education" autocomplete="off"></form>
 <section class="block"><div id="search-results" class="grid" aria-live="polite"></div></section></div>"""
@@ -536,13 +536,9 @@ def seo_files(pages):
 <description>{esc(TAGLINE)}</description><language>en</language><lastBuildDate>{TODAY}</lastBuildDate>
 {items}</channel></rss>
 """)
-    write("_headers", """/*
-  X-Content-Type-Options: nosniff
-  X-Frame-Options: SAMEORIGIN
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com; connect-src 'self' https:; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https:
-""")
+    from security_harden import HEADERS as _H, REDIRECTS as _R, SECURITY_TXT as _S
+    write("_headers", _H); write("_redirects", _R)
+    (ROOT/".well-known").mkdir(exist_ok=True); write(".well-known/security.txt", _S)
 
 def templates():
     write("templates/article-template.html", """<!DOCTYPE html>

@@ -834,3 +834,14 @@ footer h3{text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;font-fam
 
 /* Writer byline under every article (small, nothing else) */
 .writer-byline{font-size:.9rem;color:var(--beige-muted,#5D4A2F);margin:26px 0 4px;padding-top:16px;border-top:1px solid rgba(180,155,94,.45)}
+
+/* secure1: flaw-fix layer */
+html,body{overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+pre,table{display:block;max-width:100%;overflow-x:auto}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+footer h2{text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;font-family:var(--sans);font-weight:800;color:#E9CF8F}
+.researcher-card h3{margin:2px 0 3px;font-size:1.12rem;line-height:1.3}
+.researcher-card h3 a{color:var(--beige-ink)}
+a,button,input,textarea,select{touch-action:manipulation}
+:focus-visible{outline:3px solid #E3B341;outline-offset:2px}

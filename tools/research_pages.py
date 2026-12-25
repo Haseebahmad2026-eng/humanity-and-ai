@@ -336,7 +336,7 @@ def main():
 <p><a class="read-link" href="research/{slug}.html">Open research page →</a></p></div></article>''')
     library = f'''<section class="block" id="research-library"><div class="section-head"><h2>Research Library — Every Source, Its Own Page</h2></div>
 <p class="library-intro">Every research source cited in our articles has its own page inside this website, with the name and picture of whose research it is. Click any card to open it.</p>
-<form role="search" class="research-search" onsubmit="return false"><label for="research-search-input">Search research sources</label>
+<form role="search" class="research-search" data-prevent-submit><label for="research-search-input">Search research sources</label>
 <input id="research-search-input" type="search" placeholder="Type a name, e.g. UNESCO, health, jobs…" autocomplete="off"></form>
 <div class="grid" id="research-grid">{''.join(cards)}</div>
 <p id="research-empty" hidden>No research source matches that search yet. Try another word.</p></section>'''
