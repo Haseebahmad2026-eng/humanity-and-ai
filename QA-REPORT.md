@@ -156,3 +156,11 @@ still pending the owner's GitHub authorization tap; the site is not live yet.
 - Vertical article feed (1-column rows desktop, stacked mobile);
   desktop >=1024px wide layout + sticky TOC retained.
 - tools/qa_check.py PASS after changes (74 pages, 3,070 links).
+
+## Update 2026-12-25 — AI people pictures, live site
+Live at https://humanity-and-ai.pages.dev/ (Cloudflare Pages auto-deploy from
+GitHub main). 23/23 articles received topic-matched photorealistic
+AI-generated fictional-people JPEGs (1400x788, ~146-310 KB each), wired into
+heroes/cards/homepage/categories/related/articles.json/OG with
+"AI-generated illustration of fictional people" alt text and captions.
+QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.

@@ -287,3 +287,12 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
   buttons, search/filter chips, categories, article/research pages,
   footer — consistent spacing, hover/focus states, smooth surfing.
 - Stylesheet cache-busted (`style.css?v=20261225-beige-readable`).
+
+## AI people pictures (2026-12-25)
+Each of the 23 articles has a photorealistic AI-generated picture of fictional
+real-looking people in a scene matching the article topic, under
+`assets/images/articles/people/<slug>.svg` (1400x788, JPEG embedded in SVG for GitHub text push). Used as article
+hero, short-card thumbnail, homepage/category/related image and OG image.
+Captioned on every article as an AI-generated illustration of fictional
+people — not a photograph of real individuals, not a researcher portrait and
+not research evidence. Researcher name cards are unchanged.

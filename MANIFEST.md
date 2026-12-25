@@ -2,7 +2,7 @@
 
 Every file in the package, with purpose and size.
 
-Total files: 196. Articles: 23 published. Research pages: 20.
+Total files: 219. Articles: 23 published. Research pages: 20.
 | File | Purpose | Size (bytes) |
 |---|---|---:|
 | `404.html` | Site page / asset | 4151 |
@@ -201,3 +201,5 @@ Total files: 196. Articles: 23 published. Research pages: 20.
 | `tools/qa_check.py` | Generator / QA tool | 6150 |
 | `tools/research_pages.py` | Research pages + short cards generator | 37076 |
 | `trending.html` | Site page / asset | 14935 |
+
+- `assets/images/articles/people/` — 23 AI-generated fictional-people article pictures (JPEG, topic-matched, captioned as AI illustrations).

@@ -22,7 +22,7 @@
     "future"
    ],
    "url": "articles/ai-and-humanity.html",
-   "image": "assets/images/articles/ai-and-humanity.svg"
+   "image": "assets/images/articles/people/ai-and-humanity.svg"
   },
   {
    "title": "Benefits of AI for Humanity",
@@ -45,7 +45,7 @@
     "education"
    ],
    "url": "articles/benefits-of-ai-for-humanity.html",
-   "image": "assets/images/articles/benefits-of-ai-for-humanity.svg"
+   "image": "assets/images/articles/people/benefits-of-ai-for-humanity.svg"
   },
   {
    "title": "Hidden Risks and Dangers of AI",
@@ -68,7 +68,7 @@
     "accountability"
    ],
    "url": "articles/ai-risks.html",
-   "image": "assets/images/articles/ai-risks.svg"
+   "image": "assets/images/articles/people/ai-risks.svg"
   },
   {
    "title": "Will Artificial Intelligence Replace Human Jobs?",
@@ -91,7 +91,7 @@
     "labour"
    ],
    "url": "articles/ai-and-jobs.html",
-   "image": "assets/images/articles/ai-and-jobs.svg"
+   "image": "assets/images/articles/people/ai-and-jobs.svg"
   },
   {
    "title": "AI in Healthcare: Opportunities and Challenges",
@@ -114,7 +114,7 @@
     "health"
    ],
    "url": "articles/ai-in-healthcare.html",
-   "image": "assets/images/articles/ai-in-healthcare.svg"
+   "image": "assets/images/articles/people/ai-in-healthcare.svg"
   },
   {
    "title": "How AI Is Transforming Education",
@@ -136,7 +136,7 @@
     "EdTech"
    ],
    "url": "articles/ai-in-education.html",
-   "image": "assets/images/articles/ai-in-education.svg"
+   "image": "assets/images/articles/people/ai-in-education.svg"
   },
   {
    "title": "AI vs Human Intelligence",
@@ -158,7 +158,7 @@
     "human intelligence"
    ],
    "url": "articles/ai-vs-human-intelligence.html",
-   "image": "assets/images/articles/ai-vs-human-intelligence.svg"
+   "image": "assets/images/articles/people/ai-vs-human-intelligence.svg"
   },
   {
    "title": "Can Machines Understand Human Emotions?",
@@ -180,7 +180,7 @@
     "privacy"
    ],
    "url": "articles/can-machines-understand-human-emotions.html",
-   "image": "assets/images/articles/can-machines-understand-human-emotions.svg"
+   "image": "assets/images/articles/people/can-machines-understand-human-emotions.svg"
   },
   {
    "title": "AI and the Future of Human Relationships",
@@ -202,7 +202,7 @@
     "social media"
    ],
    "url": "articles/ai-and-the-future-of-human-relationships.html",
-   "image": "assets/images/articles/ai-and-the-future-of-human-relationships.svg"
+   "image": "assets/images/articles/people/ai-and-the-future-of-human-relationships.svg"
   },
   {
    "title": "Can Humanity Control Advanced AI?",
@@ -224,7 +224,7 @@
     "superintelligence"
    ],
    "url": "articles/can-humanity-control-advanced-ai.html",
-   "image": "assets/images/articles/can-humanity-control-advanced-ai.svg"
+   "image": "assets/images/articles/people/can-humanity-control-advanced-ai.svg"
   },
   {
    "title": "The Impact of AI on Children's Development",
@@ -246,7 +246,7 @@
     "future"
    ],
    "url": "articles/the-impact-of-ai-on-children-s-development.html",
-   "image": "assets/images/articles/the-impact-of-ai-on-children-s-development.svg"
+   "image": "assets/images/articles/people/the-impact-of-ai-on-children-s-development.svg"
   },
   {
    "title": "AI and Personal Privacy",
@@ -268,7 +268,7 @@
     "surveillance"
    ],
    "url": "articles/ai-and-personal-privacy.html",
-   "image": "assets/images/articles/ai-and-personal-privacy.svg"
+   "image": "assets/images/articles/people/ai-and-personal-privacy.svg"
   },
   {
    "title": "How AI Is Accelerating Scientific Discoveries",
@@ -290,7 +290,7 @@
     "medicine"
    ],
    "url": "articles/how-ai-is-accelerating-scientific-discoveries.html",
-   "image": "assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg"
+   "image": "assets/images/articles/people/how-ai-is-accelerating-scientific-discoveries.svg"
   },
   {
    "title": "AI and the Global Economy",
@@ -312,7 +312,7 @@
     "development"
    ],
    "url": "articles/ai-and-the-global-economy.html",
-   "image": "assets/images/articles/ai-and-the-global-economy.svg"
+   "image": "assets/images/articles/people/ai-and-the-global-economy.svg"
   },
   {
    "title": "The Environmental Impact of AI",
@@ -334,7 +334,7 @@
     "sustainability"
    ],
    "url": "articles/the-environmental-impact-of-ai.html",
-   "image": "assets/images/articles/the-environmental-impact-of-ai.svg"
+   "image": "assets/images/articles/people/the-environmental-impact-of-ai.svg"
   },
   {
    "title": "AI and the Future of Developing Countries",
@@ -356,7 +356,7 @@
     "global south"
    ],
    "url": "articles/ai-and-the-future-of-developing-countries.html",
-   "image": "assets/images/articles/ai-and-the-future-of-developing-countries.svg"
+   "image": "assets/images/articles/people/ai-and-the-future-of-developing-countries.svg"
   },
   {
    "title": "Deepfakes and the Future of Truth",
@@ -378,7 +378,7 @@
     "democracy"
    ],
    "url": "articles/deepfakes-and-the-future-of-truth.html",
-   "image": "assets/images/articles/deepfakes-and-the-future-of-truth.svg"
+   "image": "assets/images/articles/people/deepfakes-and-the-future-of-truth.svg"
   },
   {
    "title": "AI Ethics and Human Rights",
@@ -400,7 +400,7 @@
     "dignity"
    ],
    "url": "articles/ai-ethics-and-human-rights.html",
-   "image": "assets/images/articles/ai-ethics-and-human-rights.svg"
+   "image": "assets/images/articles/people/ai-ethics-and-human-rights.svg"
   },
   {
    "title": "AI in Everyday Life",
@@ -422,7 +422,7 @@
     "accessibility"
    ],
    "url": "articles/ai-in-everyday-life.html",
-   "image": "assets/images/articles/ai-in-everyday-life.svg"
+   "image": "assets/images/articles/people/ai-in-everyday-life.svg"
   },
   {
    "title": "What Could Human Life Look Like in 2050?",
@@ -445,7 +445,7 @@
     "health"
    ],
    "url": "articles/what-could-human-life-look-like-in-2050.html",
-   "image": "assets/images/articles/what-could-human-life-look-like-in-2050.svg"
+   "image": "assets/images/articles/people/what-could-human-life-look-like-in-2050.svg"
   },
   {
    "title": "When the Doctor Is Far Away: What AI Can and Cannot Do for Our Health",
@@ -469,7 +469,7 @@
     "rural health"
    ],
    "url": "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html",
-   "image": "assets/images/articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.svg"
+   "image": "assets/images/articles/people/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.svg"
   },
   {
    "title": "The Farmer, the Forecast and the Phone: AI in the Fields We Eat From",
@@ -493,7 +493,7 @@
     "weather"
    ],
    "url": "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html",
-   "image": "assets/images/articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.svg"
+   "image": "assets/images/articles/people/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.svg"
   },
   {
    "title": "A Companion That Never Sleeps: Loneliness, Chatbots and the Human Heart",
@@ -516,7 +516,7 @@
     "relationships"
    ],
    "url": "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
-   "image": "assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg"
+   "image": "assets/images/articles/people/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg"
   }
  ],
  "researchPages": [
