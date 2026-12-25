@@ -298,7 +298,7 @@ def article_page(a):
     related = [x for x in ARTICLES if x is not a and x["category"] == a["category"]][:3] or [x for x in ARTICLES if x is not a][:3]
     url = f"{SITE_URL}/articles/{a['_file']}"
     jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
-              "description": a["seoDescription"], "author": {"@type": "Organization", "name": author[0]},
+              "description": a["seoDescription"], "author": {"@type": "Person", "name": "Haseeb Ahmad"},
               "datePublished": a["pubDate"], "dateModified": a["updatedDate"],
               "mainEntityOfPage": url, "image": f"{SITE_URL}/assets/images/categories/{cat[1]}.svg"}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -335,6 +335,7 @@ def article_page(a):
 <a href="https://www.linkedin.com/sharing/share-offsite/?url={share_url}" rel="noopener">Share on LinkedIn</a>
 <a href="https://wa.me/?text={esc(a['title'])}%20{share_url}" rel="noopener">Share on WhatsApp</a></div>
 {ad_slot()}
+<p class="writer-byline">Writer: Haseeb Ahmad</p>
 </article></div>
 <section class="block"><div class="section-head"><h2>Related Articles</h2></div>{cards(related,1)}</section>
 </div>"""
@@ -584,6 +585,7 @@ def templates():
 <h2 id="conclusion">Conclusion</h2><p>{{...}}</p>
 <h2 id="references">References</h2><ol class="refs"><li>{{Source — Publisher. URL}}</li></ol>
 <div class="share"><!-- copy share links from an existing article --></div>
+<p class="writer-byline">Writer: Haseeb Ahmad</p>
 </article></div>
 <section class="block"><h2>Related Articles</h2><!-- copy 3 article cards --></section>
 </div></main>

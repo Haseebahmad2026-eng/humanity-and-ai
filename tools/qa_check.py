@@ -129,6 +129,15 @@ for f in sorted((ROOT/"articles").glob("*.html")):
     if cards==0 or t.count("Read more →")<cards: errors.append(f"{f.relative_to(ROOT)}: reference cards missing Read more")
     if t.count('class="r-writer"')<cards: errors.append(f"{f.relative_to(ROOT)}: reference card missing writer/researcher name")
     if "Source List" in t: errors.append(f"{f.relative_to(ROOT)}: duplicated long Source List (references must be short)")
+    if t.count('<p class="writer-byline">Writer: Haseeb Ahmad</p>') != 1: errors.append(f"{f.relative_to(ROOT)}: small writer byline missing/duplicated")
+# Location must not return anywhere served; footer bottom only The AI Pulse.
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    if "dera ghazi khan" in t.lower(): errors.append(f"{f.relative_to(ROOT)}: Dera Ghazi Khan location present")
+    if '<p class="copyright">The AI Pulse</p>' not in t: errors.append(f"{f.relative_to(ROOT)}: footer bottom is not only The AI Pulse")
+for name in ["assets/data/articles.json", "sitemap.xml", "rss.xml"]:
+    if "dera ghazi khan" in (ROOT / name).read_text(encoding="utf-8").lower():
+        errors.append(f"{name}: Dera Ghazi Khan location present")
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

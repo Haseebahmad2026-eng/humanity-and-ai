@@ -831,3 +831,6 @@ footer h3{text-transform:uppercase;letter-spacing:.12em;font-size:.9rem;font-fam
 .top-story .meta{color:#CBBd97;text-transform:uppercase;letter-spacing:.07em;font-size:.84rem;margin-bottom:22px}
 .top-story .btn{background:#C9A227;color:#0B1220}
 @media(max-width:860px){.top-story-grid{grid-template-columns:1fr;gap:24px}.top-story{padding:26px 0 32px}}
+
+/* Writer byline under every article (small, nothing else) */
+.writer-byline{font-size:.9rem;color:var(--beige-muted,#5D4A2F);margin:26px 0 4px;padding-top:16px;border-top:1px solid rgba(180,155,94,.45)}
