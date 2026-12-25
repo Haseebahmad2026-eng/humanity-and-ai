@@ -8,7 +8,7 @@ Total files: 155. Articles: 23 published.
 | `404.html` | Site page / asset | 4125 |
 | `MANIFEST.md` | This manifest | 12389 |
 | `QA-REPORT.md` | QA audit report | 7859 |
-| `README.md` | Deployment + publishing guide | 12990 |
+| `README.md` | Deployment + publishing guide | 13970 |
 | `SEO-GUIDE.md` | SEO/Search Console guide | 3411 |
 | `_headers` | Cloudflare security headers | 414 |
 | `about.html` | Site page / asset | 5893 |
@@ -36,7 +36,7 @@ Total files: 155. Articles: 23 published.
 | `articles/what-could-human-life-look-like-in-2050.html` | Article page (published, human voice) | 24088 |
 | `articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html` | Article page (published, human voice) | 22906 |
 | `articles.html` | Site page / asset | 30766 |
-| `assets/css/style.css` | Stylesheet (design + colour grading) | 21453 |
+| `assets/css/style.css` | Stylesheet (design + colour grading) | 24956 |
 | `assets/data/articles.json` | Article index (search/filter/latest) | 24248 |
 | `assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart-detail.svg` | Article topic illustration (SVG) | 1982 |
 | `assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg` | Article topic illustration (SVG) | 2387 |

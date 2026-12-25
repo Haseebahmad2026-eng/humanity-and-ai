@@ -225,3 +225,21 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
   card, featured and in-article images, with a gentle hover lift on cards.
 - Text contrast audited WCAG AA: all body/UI pairs >= 4.5:1 (worst
   per-article theme text pair 5.13:1; body text 14:1 on paper).
+
+## Desktop edition (2026-12-25)
+
+- Responsive desktop layout in the same site (no separate duplicate):
+  breakpoints at 1024px, 1280px and 1440px; container widens to
+  1320px / 1400px with comfortable gutters.
+- Desktop masthead with full navigation (no hamburger), utility topbar,
+  search in nav; cover-story split hero with larger headline and orb.
+- Homepage: 3-column featured/latest grids (long grids 4-across at
+  1440px+), Benefits vs Risks side-by-side, wide newsletter band,
+  multi-column footer.
+- Articles: sticky left table-of-contents rail, ~72ch readable measure,
+  wide hero, researcher name cards in a 2-column grid, related 3-column.
+- Smooth surfing: smooth scrolling (prefers-reduced-motion respected),
+  lazy images with width/height + aspect-ratio (no layout shift),
+  transform/opacity-only transitions, sticky nav/TOC, lightweight JS
+  (main.js ~5.4 KB, unchanged), font preconnect retained.
+- Mobile layout unchanged (menu under 640px, single column).

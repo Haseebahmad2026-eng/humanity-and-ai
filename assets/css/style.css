@@ -236,3 +236,89 @@ footer a:hover{color:#fff}
 .researcher-card .r-finding{margin:0 0 8px;font-size:.92rem;line-height:1.55}
 .researcher-card .r-link{font-size:.88rem;font-weight:650}
 @media(max-width:640px){.researcher-grid{grid-template-columns:1fr}}
+
+/* ================= DESKTOP EDITION (1024px+) =================
+   Wide editorial magazine layout; same responsive site, no duplicate.
+   Smooth surfing: transform/opacity transitions only, aspect-ratio
+   images (no layout shift), sticky nav/TOC, reduced-motion respected. */
+img{aspect-ratio:auto}
+.card img,.featured-img,.article-figure img{content-visibility:auto}
+@media(min-width:1024px){
+  :root{--max:1320px}
+  body{font-size:17px}
+  .wrap{padding:0 36px}
+  .topbar{padding:8px 0;font-size:.82rem}
+  .nav{padding:18px 36px;gap:34px}
+  .logo{font-size:1.72rem}
+  .menu-btn{display:none!important}
+  .nav nav{display:flex!important;gap:8px}
+  .nav nav a{font-size:1rem;padding:9px 16px;transition:background .18s ease,color .18s ease}
+  /* Homepage cover-story hero */
+  .hero{padding:96px 0 84px}
+  .hero-grid{grid-template-columns:1.35fr .85fr;gap:64px}
+  .hero h1{font-size:4.1rem;line-height:1.08;max-width:12.5em}
+  .hero p.lede{font-size:1.28rem;max-width:36em}
+  .orb svg{width:430px}
+  .hero-stats{gap:48px;margin-top:44px}
+  .hero-stats strong{font-size:1.7rem}
+  section.block{padding:64px 0 14px}
+  .section-head h2{font-size:2.25rem}
+  .grid{gap:28px}
+  .card h3{font-size:1.32rem}
+  .card .pad{padding:24px}
+  .card img{aspect-ratio:16/9}
+  .split{gap:28px}
+  .panel{padding:38px}
+  .panel h3{font-size:1.55rem}
+  .cat-list{grid-template-columns:repeat(3,1fr);gap:26px}
+  .newsletter{padding:54px 60px;margin:64px 0}
+  .newsletter form{max-width:640px}
+  .page-head{padding:72px 0 58px}
+  .page-head h1{font-size:3.2rem}
+  .page-head p{font-size:1.18rem}
+  .prose-page{max-width:920px;padding:56px 0 80px}
+  footer.site{padding:64px 0 36px}
+  footer .cols{gap:44px}
+  /* Article desktop: sticky TOC rail + readable measure */
+  .article-hero{padding:76px 0 60px}
+  .article-hero h1{font-size:3.45rem;max-width:19em}
+  .article-hero .subtitle{font-size:1.28rem}
+  .article-layout{grid-template-columns:288px minmax(0,1fr);gap:48px;padding:52px 0 84px}
+  .layout-wide .article-layout{grid-template-columns:308px minmax(0,1fr)}
+  .layout-centered .article-layout{grid-template-columns:minmax(0,880px)}
+  .toc{top:104px;padding:24px;max-height:calc(100vh - 128px);overflow:auto;scrollbar-width:thin}
+  .prose{padding:52px 64px;font-size:1.12rem}
+  .prose p,.prose li{max-width:72ch}
+  .prose h2{font-size:1.85rem}
+  .featured-img{margin-top:18px;border-radius:22px}
+  .article-figure{margin:38px 0}
+  .pullquote{font-size:1.65rem;margin:42px 0}
+  .researcher-grid{grid-template-columns:repeat(2,1fr);gap:18px}
+  .editorial-lens{gap:18px}
+  /* Related articles sit in .grid (3-col) already */
+  .chips{gap:10px}
+  .chip{padding:10px 20px;transition:background .18s ease,color .18s ease,border-color .18s ease}
+}
+@media(min-width:1280px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  /* Latest/trending-style long grids breathe at 4 across on very wide,
+     featured 3-card rows stay 3 via auto-fit minmax guard below */
+  .cat-list{grid-template-columns:repeat(4,1fr)}
+  .hero h1{font-size:4.45rem}
+}
+@media(min-width:1440px){
+  :root{--max:1400px}
+  .wrap{padding:0 44px}
+  .nav{padding:20px 44px}
+  .hero{padding:110px 0 96px}
+  .orb svg{width:480px}
+  .article-layout{gap:56px}
+  .prose{padding:58px 72px}
+}
+@media(prefers-reduced-motion:reduce){
+  .nav nav a,.chip,.btn{transition:none}
+}
+@media(min-width:1440px){
+  /* Long grids (latest/trending/all articles) go 4-across; 3-card featured rows stay 3 */
+  .grid:has(>article:nth-child(7)){grid-template-columns:repeat(4,1fr)}
+}

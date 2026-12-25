@@ -114,3 +114,12 @@ sitemap.xml and rss.xml) on the owner's instruction to keep uploading.
 QA after the batch: 54 pages, 1,776 internal links/assets, 0 broken,
 54 unique titles/descriptions/canonicals — PASS. Cloudflare deployment is
 still pending the owner's GitHub authorization tap; the site is not live yet.
+
+## Desktop edition QA (2026-12-25)
+- CSS breakpoints 1024/1280/1440 added; container 1320/1400px.
+- tools/qa_check.py PASS (54 pages, 1776 links, 23 articles, 0 drafts).
+- Local serve HTTP 200: /, articles, categories, search, sample article,
+  style.css, sitemap.xml, robots.txt.
+- No headless browser available in this environment, so 1440x900 / 1280 /
+  390px were CSS-audited (breakpoints, overflow guards, menu rules),
+  not screenshot-verified; phone/desktop visual check still pending.
