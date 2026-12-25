@@ -21,6 +21,7 @@ humanity-and-ai/
 ├── contact.html  editorial-policy.html  fact-checking-policy.html
 ├── privacy-policy.html  terms.html  disclaimer.html
 ├── latest.html  trending.html  search.html  404.html
+├── research/          20 clickable research-source pages (name + picture)
 ├── articles/          23 article pages (incl. ai-and-humanity, ai-and-jobs,
 │                      ai-in-healthcare, ai-in-education, ai-risks)
 ├── categories/        13 category pages (benefits, risks, science, healthcare,
@@ -243,3 +244,26 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
   transform/opacity-only transitions, sticky nav/TOC, lightweight JS
   (main.js ~5.4 KB, unchanged), font preconnect retained.
 - Mobile layout unchanged (menu under 640px, single column).
+
+## Research pages, short cards, desktop-on-mobile (2026-12-25)
+
+- Every cited research/institution (92 cards deduped to 20 unique sources)
+  has its own page inside the website at `research/<slug>.html`: name +
+  initials name-card picture (no fake portraits/logos), plain-words summary,
+  benefit / danger / limitation, original-source link, and back-links to
+  citing articles. Article cards link internally ("View research page")
+  with a small "Original source" external link. `research.html` has a
+  searchable Research Library. Generator: `tools/research_pages.py`
+  (idempotent; run after adding articles/cards).
+- Lists show SHORT preview cards only (picture, title, short summary,
+  category, reading time, "Read article →"); image/title/button click
+  opens the full article. Search results render the same short cards.
+- Desktop version opens on mobile too (owner order): every page uses
+  `<meta name="viewport" content="width=1280">`, so phones render the
+  1280px desktop magazine layout scaled to fit the screen. Pinch-zoom
+  stays allowed. Trade-off: text and tap targets appear small until
+  zoomed — that is the requested desktop look, not a bug.
+- Further colour grading: teal-navy shadows, warm gold highlights,
+  harmonised jewel-tone research accents, graded images, soft vignettes;
+  WCAG AA contrast audited (all research accents >=4.5:1 on paper after
+  darkening UNICEF blue; body text 14.01:1).

@@ -123,3 +123,24 @@ still pending the owner's GitHub authorization tap; the site is not live yet.
 - No headless browser available in this environment, so 1440x900 / 1280 /
   390px were CSS-audited (breakpoints, overflow guards, menu rules),
   not screenshot-verified; phone/desktop visual check still pending.
+
+## Research pages / short cards / grading / desktop-on-mobile QA (2026-12-25)
+- 20 research pages created (92 cards deduped by source URL), each with
+  name + initials picture, summary, benefit/danger/limitation, original
+  source, citing-article back-links; 20 research SVGs valid XML.
+- Article cards: 92/92 link internally to research pages + small external
+  original-source link. Research Library search filter added (vanilla JS).
+- Short preview cards verified on home/articles/latest/trending/research/
+  categories/search: picture+title+"Read article" clickable, no full text
+  in lists; search render fixed (was draft wording).
+- Desktop-on-mobile: width=1280 viewport on all 74 pages, pinch-zoom
+  allowed (QA checks no user-scalable=no/maximum-scale). At 390px the
+  1280 layout scales to ~30%, so text is small until pinch-zoomed —
+  CSS-audited only, not screenshot/phone verified.
+- Colour grading deepened; contrast audit PASS (research accents
+  4.57–8.15:1 on paper, body 14.01:1, gold-on-navy 9.62:1).
+- tools/qa_check.py PASS: 74 pages, 3,070 internal links/assets, 0 broken,
+  74 unique titles/descriptions/canonicals, 23 articles, 20 research pages.
+- Local serve HTTP 200: /, article, research page, research index,
+  sitemap, research SVG, CSS. JS syntax checked (node --check).
+- Cloudflare public site still NOT live; waits on owner authorization.

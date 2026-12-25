@@ -2,42 +2,42 @@
 
 Every file in the package, with purpose and size.
 
-Total files: 155. Articles: 23 published.
+Total files: 196. Articles: 23 published. Research pages: 20.
 | File | Purpose | Size (bytes) |
 |---|---|---:|
-| `404.html` | Site page / asset | 4125 |
-| `MANIFEST.md` | This manifest | 12389 |
-| `QA-REPORT.md` | QA audit report | 7859 |
-| `README.md` | Deployment + publishing guide | 13970 |
+| `404.html` | Site page / asset | 4100 |
+| `MANIFEST.md` | This manifest | 13814 |
+| `QA-REPORT.md` | QA audit report | 9731 |
+| `README.md` | Deployment + publishing guide | 15478 |
 | `SEO-GUIDE.md` | SEO/Search Console guide | 3411 |
 | `_headers` | Cloudflare security headers | 414 |
-| `about.html` | Site page / asset | 5893 |
-| `articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html` | Article page (published, human voice) | 24417 |
-| `articles/ai-and-humanity.html` | Article page (published, human voice) | 22341 |
-| `articles/ai-and-jobs.html` | Article page (published, human voice) | 23918 |
-| `articles/ai-and-personal-privacy.html` | Article page (published, human voice) | 22156 |
-| `articles/ai-and-the-future-of-developing-countries.html` | Article page (published, human voice) | 22301 |
-| `articles/ai-and-the-future-of-human-relationships.html` | Article page (published, human voice) | 23251 |
-| `articles/ai-and-the-global-economy.html` | Article page (published, human voice) | 22737 |
-| `articles/ai-ethics-and-human-rights.html` | Article page (published, human voice) | 22384 |
-| `articles/ai-in-education.html` | Article page (published, human voice) | 22047 |
-| `articles/ai-in-everyday-life.html` | Article page (published, human voice) | 22153 |
-| `articles/ai-in-healthcare.html` | Article page (published, human voice) | 23179 |
-| `articles/ai-risks.html` | Article page (published, human voice) | 22724 |
-| `articles/ai-vs-human-intelligence.html` | Article page (published, human voice) | 22444 |
-| `articles/benefits-of-ai-for-humanity.html` | Article page (published, human voice) | 23839 |
-| `articles/can-humanity-control-advanced-ai.html` | Article page (published, human voice) | 23483 |
-| `articles/can-machines-understand-human-emotions.html` | Article page (published, human voice) | 23818 |
-| `articles/deepfakes-and-the-future-of-truth.html` | Article page (published, human voice) | 23723 |
-| `articles/how-ai-is-accelerating-scientific-discoveries.html` | Article page (published, human voice) | 22943 |
-| `articles/the-environmental-impact-of-ai.html` | Article page (published, human voice) | 22572 |
-| `articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html` | Article page (published, human voice) | 22656 |
-| `articles/the-impact-of-ai-on-children-s-development.html` | Article page (published, human voice) | 22199 |
-| `articles/what-could-human-life-look-like-in-2050.html` | Article page (published, human voice) | 24088 |
-| `articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html` | Article page (published, human voice) | 22906 |
-| `articles.html` | Site page / asset | 30766 |
-| `assets/css/style.css` | Stylesheet (design + colour grading) | 24956 |
-| `assets/data/articles.json` | Article index (search/filter/latest) | 24248 |
+| `about.html` | Site page / asset | 5868 |
+| `articles.html` | Site page / asset | 36502 |
+| `articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html` | Article page (published, human voice) | 25810 |
+| `articles/ai-and-humanity.html` | Article page (published, human voice) | 23483 |
+| `articles/ai-and-jobs.html` | Article page (published, human voice) | 25392 |
+| `articles/ai-and-personal-privacy.html` | Article page (published, human voice) | 23208 |
+| `articles/ai-and-the-future-of-developing-countries.html` | Article page (published, human voice) | 23365 |
+| `articles/ai-and-the-future-of-human-relationships.html` | Article page (published, human voice) | 24669 |
+| `articles/ai-and-the-global-economy.html` | Article page (published, human voice) | 23921 |
+| `articles/ai-ethics-and-human-rights.html` | Article page (published, human voice) | 23504 |
+| `articles/ai-in-education.html` | Article page (published, human voice) | 23098 |
+| `articles/ai-in-everyday-life.html` | Article page (published, human voice) | 23201 |
+| `articles/ai-in-healthcare.html` | Article page (published, human voice) | 24473 |
+| `articles/ai-risks.html` | Article page (published, human voice) | 23920 |
+| `articles/ai-vs-human-intelligence.html` | Article page (published, human voice) | 23624 |
+| `articles/benefits-of-ai-for-humanity.html` | Article page (published, human voice) | 25252 |
+| `articles/can-humanity-control-advanced-ai.html` | Article page (published, human voice) | 24604 |
+| `articles/can-machines-understand-human-emotions.html` | Article page (published, human voice) | 25243 |
+| `articles/deepfakes-and-the-future-of-truth.html` | Article page (published, human voice) | 25300 |
+| `articles/how-ai-is-accelerating-scientific-discoveries.html` | Article page (published, human voice) | 24064 |
+| `articles/the-environmental-impact-of-ai.html` | Article page (published, human voice) | 23783 |
+| `articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html` | Article page (published, human voice) | 23855 |
+| `articles/the-impact-of-ai-on-children-s-development.html` | Article page (published, human voice) | 23204 |
+| `articles/what-could-human-life-look-like-in-2050.html` | Article page (published, human voice) | 25643 |
+| `articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html` | Article page (published, human voice) | 24138 |
+| `assets/css/style.css` | Stylesheet (design + colour grading) | 28736 |
+| `assets/data/articles.json` | Article index (search/filter/latest) | 33978 |
 | `assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart-detail.svg` | Article topic illustration (SVG) | 1982 |
 | `assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg` | Article topic illustration (SVG) | 2387 |
 | `assets/images/articles/ai-and-humanity-detail.svg` | Article topic illustration (SVG) | 1804 |
@@ -99,40 +99,80 @@ Total files: 155. Articles: 23 published.
 | `assets/images/categories/science.svg` | Site page / asset | 1229 |
 | `assets/images/favicon.svg` | Site page / asset | 411 |
 | `assets/images/og-cover.svg` | Site page / asset | 1228 |
-| `assets/js/main.js` | Site JavaScript | 5427 |
-| `authors/asher.html` | Author page | 4971 |
-| `authors/editorial-team.html` | Author page | 25361 |
-| `authors/index.html` | Author page | 5080 |
-| `categories/benefits.html` | Category page | 6693 |
-| `categories/economy.html` | Category page | 7452 |
-| `categories/education.html` | Category page | 7600 |
-| `categories/environment.html` | Category page | 7628 |
-| `categories/ethics.html` | Category page | 7420 |
-| `categories/future.html` | Category page | 6528 |
-| `categories/healthcare.html` | Category page | 7520 |
-| `categories/humanity.html` | Category page | 7339 |
-| `categories/jobs.html` | Category page | 6547 |
-| `categories/news.html` | Category page | 6534 |
-| `categories/psychology.html` | Category page | 8444 |
-| `categories/risks.html` | Category page | 7486 |
-| `categories/science.html` | Category page | 7714 |
-| `categories.html` | Site page / asset | 10238 |
-| `contact.html` | Site page / asset | 5178 |
-| `disclaimer.html` | Site page / asset | 4798 |
-| `editorial-policy.html` | Site page / asset | 5680 |
-| `fact-checking-policy.html` | Site page / asset | 4959 |
-| `index.html` | Homepage | 34447 |
-| `latest.html` | Site page / asset | 25395 |
-| `privacy-policy.html` | Site page / asset | 4928 |
-| `research.html` | Site page / asset | 15768 |
+| `assets/images/research/alphafold-protein-structure-database.svg` | Research name-card picture (SVG) | 1649 |
+| `assets/images/research/apa-chatbots-mental-health-advisory.svg` | Research name-card picture (SVG) | 1651 |
+| `assets/images/research/european-commission-ai-act.svg` | Research name-card picture (SVG) | 1591 |
+| `assets/images/research/fao-digital-agriculture.svg` | Research name-card picture (SVG) | 1723 |
+| `assets/images/research/iea-energy-and-ai.svg` | Research name-card picture (SVG) | 1607 |
+| `assets/images/research/ilo-automation-and-work.svg` | Research name-card picture (SVG) | 1649 |
+| `assets/images/research/imf-artificial-intelligence.svg` | Research name-card picture (SVG) | 1607 |
+| `assets/images/research/ipcc-climate-science.svg` | Research name-card picture (SVG) | 1665 |
+| `assets/images/research/nature-alphafold-paper.svg` | Research name-card picture (SVG) | 1565 |
+| `assets/images/research/nist-ai-risk-management-framework.svg` | Research name-card picture (SVG) | 1718 |
+| `assets/images/research/oecd-ai-policy-observatory.svg` | Research name-card picture (SVG) | 1561 |
+| `assets/images/research/ohchr-human-rights-and-ai.svg` | Research name-card picture (SVG) | 1715 |
+| `assets/images/research/stanford-ai-index.svg` | Research name-card picture (SVG) | 1663 |
+| `assets/images/research/unesco-ethics-of-ai.svg` | Research name-card picture (SVG) | 1565 |
+| `assets/images/research/unicef-ai-and-children.svg` | Research name-card picture (SVG) | 1565 |
+| `assets/images/research/united-nations-global-ai-governance.svg` | Research name-card picture (SVG) | 1581 |
+| `assets/images/research/wef-future-of-jobs-2025.svg` | Research name-card picture (SVG) | 1593 |
+| `assets/images/research/who-artificial-intelligence-health.svg` | Research name-card picture (SVG) | 1603 |
+| `assets/images/research/who-large-multi-modal-models.svg` | Research name-card picture (SVG) | 1603 |
+| `assets/images/research/world-bank-development-and-ai.svg` | Research name-card picture (SVG) | 1573 |
+| `assets/js/main.js` | Site JavaScript | 6158 |
+| `authors/asher.html` | Author page | 4946 |
+| `authors/editorial-team.html` | Author page | 30359 |
+| `authors/index.html` | Author page | 5055 |
+| `categories.html` | Site page / asset | 10213 |
+| `categories/benefits.html` | Category page | 6875 |
+| `categories/economy.html` | Category page | 7865 |
+| `categories/education.html` | Category page | 7995 |
+| `categories/environment.html` | Category page | 8101 |
+| `categories/ethics.html` | Category page | 7799 |
+| `categories/future.html` | Category page | 6734 |
+| `categories/healthcare.html` | Category page | 7969 |
+| `categories/humanity.html` | Category page | 7688 |
+| `categories/jobs.html` | Category page | 6697 |
+| `categories/news.html` | Category page | 6728 |
+| `categories/psychology.html` | Category page | 9172 |
+| `categories/risks.html` | Category page | 7847 |
+| `categories/science.html` | Category page | 8133 |
+| `contact.html` | Site page / asset | 5153 |
+| `disclaimer.html` | Site page / asset | 4773 |
+| `editorial-policy.html` | Site page / asset | 5655 |
+| `fact-checking-policy.html` | Site page / asset | 4934 |
+| `index.html` | Homepage | 40416 |
+| `latest.html` | Site page / asset | 30255 |
+| `privacy-policy.html` | Site page / asset | 4903 |
+| `research.html` | Site page / asset | 37584 |
+| `research/alphafold-protein-structure-database.html` | Research source page (name + picture, clickable) | 7910 |
+| `research/apa-chatbots-mental-health-advisory.html` | Research source page (name + picture, clickable) | 8427 |
+| `research/european-commission-ai-act.html` | Research source page (name + picture, clickable) | 8184 |
+| `research/fao-digital-agriculture.html` | Research source page (name + picture, clickable) | 8413 |
+| `research/iea-energy-and-ai.html` | Research source page (name + picture, clickable) | 7681 |
+| `research/ilo-automation-and-work.html` | Research source page (name + picture, clickable) | 7641 |
+| `research/imf-artificial-intelligence.html` | Research source page (name + picture, clickable) | 7777 |
+| `research/ipcc-climate-science.html` | Research source page (name + picture, clickable) | 8097 |
+| `research/nature-alphafold-paper.html` | Research source page (name + picture, clickable) | 7594 |
+| `research/nist-ai-risk-management-framework.html` | Research source page (name + picture, clickable) | 8861 |
+| `research/oecd-ai-policy-observatory.html` | Research source page (name + picture, clickable) | 8923 |
+| `research/ohchr-human-rights-and-ai.html` | Research source page (name + picture, clickable) | 7915 |
+| `research/stanford-ai-index.html` | Research source page (name + picture, clickable) | 9547 |
+| `research/unesco-ethics-of-ai.html` | Research source page (name + picture, clickable) | 9358 |
+| `research/unicef-ai-and-children.html` | Research source page (name + picture, clickable) | 7499 |
+| `research/united-nations-global-ai-governance.html` | Research source page (name + picture, clickable) | 7615 |
+| `research/wef-future-of-jobs-2025.html` | Research source page (name + picture, clickable) | 7564 |
+| `research/who-artificial-intelligence-health.html` | Research source page (name + picture, clickable) | 8505 |
+| `research/who-large-multi-modal-models.html` | Research source page (name + picture, clickable) | 8232 |
+| `research/world-bank-development-and-ai.html` | Research source page (name + picture, clickable) | 7784 |
 | `robots.txt` | Robots rules | 79 |
 | `rss.xml` | RSS feed | 14574 |
-| `search.html` | Site page / asset | 4339 |
-| `sitemap.xml` | XML sitemap | 7794 |
+| `search.html` | Site page / asset | 4314 |
+| `sitemap.xml` | XML sitemap | 10834 |
 | `templates/article-source-template.md` | Reusable template | 1067 |
 | `templates/article-template.html` | Reusable template | 3205 |
 | `templates/category-template.html` | Reusable template | 1405 |
-| `terms.html` | Site page / asset | 4726 |
+| `terms.html` | Site page / asset | 4701 |
 | `tools/article-sources/01-how-ai-is-changing-human-civilization.md` | Article Markdown source (published) | 10023 |
 | `tools/article-sources/02-can-ai-improve-quality-of-human-life.md` | Article Markdown source (published) | 9925 |
 | `tools/article-sources/03-hidden-dangers-of-artificial-intelligence.md` | Article Markdown source (published) | 10597 |
@@ -158,5 +198,6 @@ Total files: 155. Articles: 23 published.
 | `tools/article-sources/23-a-companion-that-never-sleeps.md` | Article Markdown source (published) | 10238 |
 | `tools/design_upgrade.py` | Generator / QA tool | 22762 |
 | `tools/generate.py` | Generator / QA tool | 50730 |
-| `tools/qa_check.py` | Generator / QA tool | 4849 |
-| `trending.html` | Site page / asset | 13104 |
+| `tools/qa_check.py` | Generator / QA tool | 6006 |
+| `tools/research_pages.py` | Research pages + short cards generator | 36661 |
+| `trending.html` | Site page / asset | 14884 |

@@ -89,6 +89,23 @@ print(f"HTML pages checked: {len(html_files)}")
 print(f"Internal links/assets checked: {link_count}")
 print(f"Unique titles: {len(titles)} | unique descriptions: {len(descs)} | unique canonicals: {len(canonicals)}")
 print(f"Articles in index: {len(data['articles'])} (drafts: {sum(a['draft'] for a in data['articles'])})")
+# Research pages + short cards + desktop-on-mobile viewport
+rp = data.get("researchPages", [])
+print(f"Research pages in index: {len(rp)}")
+for r in rp:
+    if not (ROOT / r["url"]).exists(): errors.append(f"research page missing {r['url']}")
+    if not (ROOT / r["image"]).exists(): errors.append(f"research image missing {r['image']}")
+    if r["url"] not in sm: errors.append(f"sitemap missing research page {r['url']}")
+    for a in r["citedIn"]:
+        if f'href="../{r["url"]}"' not in (ROOT / a).read_text(encoding="utf-8"):
+            errors.append(f"{a}: card does not link to {r['url']}")
+for f in html_files:
+    t = f.read_text(encoding="utf-8")
+    if 'content="width=1280"' not in t: errors.append(f"{f.relative_to(ROOT)}: desktop-on-mobile viewport missing")
+    if "user-scalable=no" in t or "maximum-scale" in t: errors.append(f"{f.relative_to(ROOT)}: pinch-zoom blocked")
+for name in ["index.html","articles.html","latest.html","trending.html","research.html"]:
+    t = (ROOT/name).read_text(encoding="utf-8")
+    if "Read article" not in t and "Open research page" not in t: errors.append(f"{name}: short-card read affordance missing")
 if warnings:
     print("WARNINGS:"); [print(" -", w) for w in warnings]
 if errors:

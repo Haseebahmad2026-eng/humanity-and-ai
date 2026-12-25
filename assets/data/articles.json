@@ -1,522 +1,796 @@
 {
-  "generated": "2026-12-24",
-  "articles": [
-    {
-      "title": "How Artificial Intelligence Is Changing Human Civilization",
-      "subtitle": "It starts with small things — a translated message, a suggested video, a form filled in seconds. Put millions of those small things together, and something much bigger begins to shift.",
-      "summary": "AI is quietly changing how we learn, work, argue, and make decisions — not in one dramatic moment, but through thousands of small defaults we barely notice. Some of that change is welcome. Some of it should worry us. Most of it is still up to us.",
-      "category": "AI & Humanity",
-      "categorySlug": "ai-humanity",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": true,
-      "draft": false,
-      "tags": [
-        "artificial intelligence",
-        "humanity",
-        "civilization",
-        "society",
-        "ethics",
-        "future"
-      ],
-      "url": "articles/ai-and-humanity.html",
-      "image": "assets/images/articles/ai-and-humanity.svg"
-    },
-    {
-      "title": "Benefits of AI for Humanity",
-      "subtitle": "A grandfather following his granddaughter's words through live captions. A mother getting health guidance at midnight. Small moments, but they are where a better life actually shows up.",
-      "summary": "Can AI make life genuinely better, not just faster? Sometimes, yes — in health, learning, accessibility, and safety. But the gains are not automatic, and they vanish quickly when access is unequal or nobody is checking the answers.",
-      "category": "Benefits of Artificial Intelligence",
-      "categorySlug": "benefits-of-ai",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "benefits of ai",
-        "quality of life",
-        "wellbeing",
-        "accessibility",
-        "health",
-        "education"
-      ],
-      "url": "articles/benefits-of-ai-for-humanity.html",
-      "image": "assets/images/articles/benefits-of-ai-for-humanity.svg"
-    },
-    {
-      "title": "Hidden Risks and Dangers of AI",
-      "subtitle": "No robots marching down the street. The real dangers are quieter than that — a rejected application, a fake voice on the phone, a decision nobody will explain.",
-      "summary": "The dangers of AI that matter most right now are not cinematic. They are biased decisions, confident falsehoods, lost privacy, and manipulation — ordinary harms, happening at scale, often to people who never see the system that judged them.",
-      "category": "Risks & Dangers of AI",
-      "categorySlug": "risks-dangers-of-ai",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "risks of ai",
-        "ai safety",
-        "bias",
-        "privacy",
-        "misinformation",
-        "accountability"
-      ],
-      "url": "articles/ai-risks.html",
-      "image": "assets/images/articles/ai-risks.svg"
-    },
-    {
-      "title": "Will Artificial Intelligence Replace Human Jobs?",
-      "subtitle": "Behind the headline question is a more personal one: will there still be a place for me? The evidence gives a messier answer than either panic or reassurance.",
-      "summary": "AI is changing the tasks inside jobs faster than it is replacing whole occupations — which still hurts, especially where employers cut first and retrain later. What happens to workers depends less on the technology than on the choices around it.",
-      "category": "AI & Future of Jobs",
-      "categorySlug": "ai-future-of-jobs",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "ai jobs",
-        "future of work",
-        "automation",
-        "employment",
-        "skills",
-        "labour"
-      ],
-      "url": "articles/ai-and-jobs.html",
-      "image": "assets/images/articles/ai-and-jobs.svg"
-    },
-    {
-      "title": "AI in Healthcare: Opportunities and Challenges",
-      "subtitle": "On a night shift, with too many patients and too few hands, a tool that spots danger early sounds like mercy. Medicine has to ask harder questions than that — and so should we.",
-      "summary": "AI could help clinicians catch disease earlier, carry some of the paperwork, and reach patients who live far from specialists. It could also mislead, discriminate, and expose private data. In medicine, the difference between those outcomes is testing, oversight, and honesty.",
-      "category": "AI in Healthcare",
-      "categorySlug": "ai-healthcare",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": true,
-      "draft": false,
-      "tags": [
-        "ai healthcare",
-        "medicine",
-        "diagnosis",
-        "patient safety",
-        "medical ethics",
-        "health"
-      ],
-      "url": "articles/ai-in-healthcare.html",
-      "image": "assets/images/articles/ai-in-healthcare.svg"
-    },
-    {
-      "title": "How AI Is Transforming Education",
-      "subtitle": "A patient helper at the kitchen table, a shortcut in the classroom, and a hard question for every teacher",
-      "summary": "Imagine a student stuck on homework at midnight, getting a clear explanation in seconds. That is the promise. The worry is just as simple: what if she stops learning to think for herself? We look at what AI is really doing to schools, teachers and learning itself.",
-      "category": "AI in Education",
-      "categorySlug": "ai-education",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI in education",
-        "learning",
-        "teachers",
-        "students",
-        "EdTech"
-      ],
-      "url": "articles/ai-in-education.html",
-      "image": "assets/images/articles/ai-in-education.svg"
-    },
-    {
-      "title": "AI vs Human Intelligence",
-      "subtitle": "It can outrun us, out-read us and out-remember us. So why does it still feel so unlike a mind?",
-      "summary": "Ask a chatbot a hard question and it answers before you have finished your tea. Ask it what it felt like to grow up, and the answer is a performance. We compare how machines and people actually learn, remember, reason and judge — and why the contest framing misleads us.",
-      "category": "AI in Science & Research",
-      "categorySlug": "ai-science-research",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI vs human intelligence",
-        "cognition",
-        "reasoning",
-        "consciousness",
-        "human intelligence"
-      ],
-      "url": "articles/ai-vs-human-intelligence.html",
-      "image": "assets/images/articles/ai-vs-human-intelligence.svg"
-    },
-    {
-      "title": "Can Machines Understand Human Emotions?",
-      "subtitle": "Your phone may guess that you sound stressed. Guessing is not the same as knowing how you feel",
-      "summary": "A grandmother smiles through bad news so the children will not worry. A camera sees a smile. We ask what emotion-recognition software really detects, where the science is shaky, and why it matters who gets to read our faces.",
-      "category": "AI & Human Psychology",
-      "categorySlug": "ai-human-psychology",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "emotion recognition",
-        "affective computing",
-        "human emotions",
-        "psychology",
-        "privacy"
-      ],
-      "url": "articles/can-machines-understand-human-emotions.html",
-      "image": "assets/images/articles/can-machines-understand-human-emotions.svg"
-    },
-    {
-      "title": "AI and the Future of Human Relationships",
-      "subtitle": "It drafts our apologies, finds our dates and listens at 3 a.m. What is that doing to us?",
-      "summary": "Many of us now ask a machine to soften a message, translate a family call, or keep us company when the house is quiet. Some of that is a gift. Some of it should worry us. We look at both, without pretending the answer is simple.",
-      "category": "AI & Human Psychology",
-      "categorySlug": "ai-human-psychology",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI relationships",
-        "companionship",
-        "loneliness",
-        "trust",
-        "social media"
-      ],
-      "url": "articles/ai-and-the-future-of-human-relationships.html",
-      "image": "assets/images/articles/ai-and-the-future-of-human-relationships.svg"
-    },
-    {
-      "title": "Can Humanity Control Advanced AI?",
-      "subtitle": "No robot uprising required: control is already being tested by ordinary systems, ordinary incentives and ordinary haste",
-      "summary": "Picture an office worker told a computer has decided her case, with no one to appeal to. That is a control problem, here and now. We separate the governance we can build today from the harder, unanswered question of far more powerful future systems.",
-      "category": "Risks & Dangers of AI",
-      "categorySlug": "risks-dangers-of-ai",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI control",
-        "AI safety",
-        "alignment",
-        "governance",
-        "superintelligence"
-      ],
-      "url": "articles/can-humanity-control-advanced-ai.html",
-      "image": "assets/images/articles/can-humanity-control-advanced-ai.svg"
-    },
-    {
-      "title": "The Impact of AI on Children's Development",
-      "subtitle": "A homework helper, a video feed, a friendly voice — and the adults trying to keep childhood intact",
-      "summary": "AI now sits at the kitchen table while a child does homework, and it chooses the next video before anyone asks. That can mean patient practice and real help for a struggling reader. It can also mean data collected too early, answers given too easily, and attention quietly steered. This piece weighs both sides, and asks what adults owe children before we hand over more of childhood to machines.",
-      "category": "AI in Education",
-      "categorySlug": "ai-education",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "children",
-        "education",
-        "child safety",
-        "privacy",
-        "future"
-      ],
-      "url": "articles/the-impact-of-ai-on-children-s-development.html",
-      "image": "assets/images/articles/the-impact-of-ai-on-children-s-development.svg"
-    },
-    {
-      "title": "AI and Personal Privacy",
-      "subtitle": "We tap 'accept' to get on with our day. What, exactly, did we just agree to?",
-      "summary": "Most of us have tapped 'accept' on a screen we did not read, just to reach the thing we actually wanted. AI makes that small, tired gesture carry far more weight, because systems can now infer things we never told them and remember things we assumed were gone. This article looks at what privacy still means, where the real risks sit, and why consent alone was never going to be enough.",
-      "category": "AI Ethics & Human Rights",
-      "categorySlug": "ai-ethics-human-rights",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "privacy",
-        "data protection",
-        "ethics",
-        "human rights",
-        "surveillance"
-      ],
-      "url": "articles/ai-and-personal-privacy.html",
-      "image": "assets/images/articles/ai-and-personal-privacy.svg"
-    },
-    {
-      "title": "How AI Is Accelerating Scientific Discoveries",
-      "subtitle": "Late nights, impossible datasets, and a machine that spots the pattern first",
-      "summary": "Somewhere tonight a young researcher is staring at more data than a lifetime of reading could cover, and an AI system is sorting it beside her. That partnership is producing real discoveries, most clearly in protein science. It is also producing confident mistakes and a great deal of hype. This article tries to separate the two, because science deserves better than either worship or dismissal.",
-      "category": "AI in Science & Research",
-      "categorySlug": "ai-science-research",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": true,
-      "draft": false,
-      "tags": [
-        "science",
-        "research",
-        "AlphaFold",
-        "discovery",
-        "medicine"
-      ],
-      "url": "articles/how-ai-is-accelerating-scientific-discoveries.html",
-      "image": "assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg"
-    },
-    {
-      "title": "AI and the Global Economy",
-      "subtitle": "The shopkeeper, the call centre, the finance minister — everyone is doing the same sums",
-      "summary": "A small shopkeeper using AI to write messages to customers and a finance minister reading a productivity forecast are, in a way, asking the same question: will this make life better, and for whom? The honest answer is that AI could raise productivity and open new industries, while its gains pool in a few companies and countries. This article follows the evidence, and the choices, that will decide which happens.",
-      "category": "AI & Economy",
-      "categorySlug": "ai-economy",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "economy",
-        "jobs",
-        "productivity",
-        "inequality",
-        "development"
-      ],
-      "url": "articles/ai-and-the-global-economy.html",
-      "image": "assets/images/articles/ai-and-the-global-economy.svg"
-    },
-    {
-      "title": "The Environmental Impact of AI",
-      "subtitle": "The bill arrives at the family home. So does the heat.",
-      "summary": "A family watching the electricity meter during a heatwave and a data centre drawing power through the night are part of the same story, whether we connect them or not. AI can help forecast storms, balance clean energy and find better materials. It also consumes electricity, water and mined materials at growing scale. This article holds both truths at once and asks what a fair accounting would look like.",
-      "category": "AI & Environment",
-      "categorySlug": "ai-environment",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "environment",
-        "climate",
-        "energy",
-        "data centres",
-        "sustainability"
-      ],
-      "url": "articles/the-environmental-impact-of-ai.html",
-      "image": "assets/images/articles/the-environmental-impact-of-ai.svg"
-    },
-    {
-      "title": "AI and the Future of Developing Countries",
-      "subtitle": "A student with a borrowed phone, a farmer watching the sky — what AI can and cannot do where money and power are short",
-      "summary": "For a village student or a small clinic, AI is not an abstract debate. It is a tool that might help with lessons, crops and care — if there is power, a signal, and someone local who can say when it is wrong.",
-      "category": "AI & Economy",
-      "categorySlug": "ai-economy",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "developing countries",
-        "inequality",
-        "development",
-        "access",
-        "global south"
-      ],
-      "url": "articles/ai-and-the-future-of-developing-countries.html",
-      "image": "assets/images/articles/ai-and-the-future-of-developing-countries.svg"
-    },
-    {
-      "title": "Deepfakes and the Future of Truth",
-      "subtitle": "A familiar voice on a family call, asking for help — and the uneasy question of whether it is really them",
-      "summary": "Many of us now pause before believing a video, even one sent by family. Deepfakes made that pause necessary. The question is how we rebuild trust without giving up on evidence altogether.",
-      "category": "AI News & Discoveries",
-      "categorySlug": "ai-news-discoveries",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "deepfakes",
-        "misinformation",
-        "trust",
-        "media",
-        "democracy"
-      ],
-      "url": "articles/deepfakes-and-the-future-of-truth.html",
-      "image": "assets/images/articles/deepfakes-and-the-future-of-truth.svg"
-    },
-    {
-      "title": "AI Ethics and Human Rights",
-      "subtitle": "When a computer says no — to a job, a loan, a benefit — who do you argue with?",
-      "summary": "Ethics asks what we ought to build. Human rights draw the lines we should not cross, even when crossing them would be faster or cheaper. AI now tests both, in decisions that shape ordinary lives.",
-      "category": "AI Ethics & Human Rights",
-      "categorySlug": "ai-ethics-human-rights",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI ethics",
-        "human rights",
-        "fairness",
-        "accountability",
-        "dignity"
-      ],
-      "url": "articles/ai-ethics-and-human-rights.html",
-      "image": "assets/images/articles/ai-ethics-and-human-rights.svg"
-    },
-    {
-      "title": "AI in Everyday Life",
-      "subtitle": "Before breakfast, your phone has already made a dozen small decisions for you. Most are helpful. Some deserve a second look.",
-      "summary": "AI is not only in laboratories. It sorts our photos, finishes our sentences, chooses the next video and reroutes us around traffic. The help is real. So is the quiet pull on our attention.",
-      "category": "AI & Humanity",
-      "categorySlug": "ai-humanity",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI in everyday life",
-        "smartphones",
-        "recommendations",
-        "attention",
-        "accessibility"
-      ],
-      "url": "articles/ai-in-everyday-life.html",
-      "image": "assets/images/articles/ai-in-everyday-life.svg"
-    },
-    {
-      "title": "What Could Human Life Look Like in 2050?",
-      "subtitle": "Imagine a grandmother in 2050, video-calling her grandchildren. The call is easy to picture. Almost everything around it is a guess — and we will say which parts.",
-      "summary": "Nobody knows what 2050 looks like, and anyone who claims otherwise is guessing. Here we separate the trends already visible from the speculation, and imagine daily life inside both.",
-      "category": "Future of Civilization",
-      "categorySlug": "future-of-civilization",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "2050",
-        "future",
-        "climate",
-        "cities",
-        "work",
-        "health"
-      ],
-      "url": "articles/what-could-human-life-look-like-in-2050.html",
-      "image": "assets/images/articles/what-could-human-life-look-like-in-2050.svg"
-    },
-    {
-      "title": "When the Doctor Is Far Away: What AI Can and Cannot Do for Our Health",
-      "subtitle": "A phone in a worried hand at midnight can feel like a doctor in the room. Sometimes it helps. Sometimes it only sounds sure of itself.",
-      "summary": "When a clinic is hours away, an AI health tool can feel like a lifeline. This article looks honestly at where these tools genuinely help, where they can mislead, and why a human clinician still matters.",
-      "category": "AI in Healthcare",
-      "categorySlug": "ai-healthcare",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": true,
-      "draft": false,
-      "tags": [
-        "AI healthcare",
-        "health",
-        "WHO",
-        "doctors",
-        "patients",
-        "medical AI",
-        "rural health"
-      ],
-      "url": "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html",
-      "image": "assets/images/articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.svg"
-    },
-    {
-      "title": "The Farmer, the Forecast and the Phone: AI in the Fields We Eat From",
-      "subtitle": "Before sowing, a farmer reads the sky the way his father did — and then checks his phone. Which one should he believe, and what happens when they disagree?",
-      "summary": "AI now helps farmers decide when to sow, water and harvest. It can save crops and water, but it can also mislead, cost too much, and shift power away from the people who grow our food.",
-      "category": "AI & Environment",
-      "categorySlug": "ai-environment",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 6,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI agriculture",
-        "farming",
-        "food",
-        "climate",
-        "environment",
-        "farmers",
-        "weather"
-      ],
-      "url": "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html",
-      "image": "assets/images/articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.svg"
-    },
-    {
-      "title": "A Companion That Never Sleeps: Loneliness, Chatbots and the Human Heart",
-      "subtitle": "It answers at 2 a.m., it never gets bored, and it always says the kind thing. So why does talking to it sometimes leave people feeling more alone?",
-      "summary": "AI companions offer comfort at any hour, and for lonely people that can feel like a lifeline. This article asks what that comfort gives us, what it quietly takes, and where the line should be.",
-      "category": "AI & Human Psychology",
-      "categorySlug": "ai-human-psychology",
-      "author": "HUMANITY & AI Editorial Team",
-      "pubDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
-      "readingTime": 7,
-      "featured": false,
-      "draft": false,
-      "tags": [
-        "AI companions",
-        "loneliness",
-        "psychology",
-        "chatbots",
-        "mental health",
-        "relationships"
-      ],
-      "url": "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
-      "image": "assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg"
-    }
-  ]
+ "generated": "2026-12-24",
+ "articles": [
+  {
+   "title": "How Artificial Intelligence Is Changing Human Civilization",
+   "subtitle": "It starts with small things — a translated message, a suggested video, a form filled in seconds. Put millions of those small things together, and something much bigger begins to shift.",
+   "summary": "AI is quietly changing how we learn, work, argue, and make decisions — not in one dramatic moment, but through thousands of small defaults we barely notice. Some of that change is welcome. Some of it should worry us. Most of it is still up to us.",
+   "category": "AI & Humanity",
+   "categorySlug": "ai-humanity",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": true,
+   "draft": false,
+   "tags": [
+    "artificial intelligence",
+    "humanity",
+    "civilization",
+    "society",
+    "ethics",
+    "future"
+   ],
+   "url": "articles/ai-and-humanity.html",
+   "image": "assets/images/articles/ai-and-humanity.svg"
+  },
+  {
+   "title": "Benefits of AI for Humanity",
+   "subtitle": "A grandfather following his granddaughter's words through live captions. A mother getting health guidance at midnight. Small moments, but they are where a better life actually shows up.",
+   "summary": "Can AI make life genuinely better, not just faster? Sometimes, yes — in health, learning, accessibility, and safety. But the gains are not automatic, and they vanish quickly when access is unequal or nobody is checking the answers.",
+   "category": "Benefits of Artificial Intelligence",
+   "categorySlug": "benefits-of-ai",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "benefits of ai",
+    "quality of life",
+    "wellbeing",
+    "accessibility",
+    "health",
+    "education"
+   ],
+   "url": "articles/benefits-of-ai-for-humanity.html",
+   "image": "assets/images/articles/benefits-of-ai-for-humanity.svg"
+  },
+  {
+   "title": "Hidden Risks and Dangers of AI",
+   "subtitle": "No robots marching down the street. The real dangers are quieter than that — a rejected application, a fake voice on the phone, a decision nobody will explain.",
+   "summary": "The dangers of AI that matter most right now are not cinematic. They are biased decisions, confident falsehoods, lost privacy, and manipulation — ordinary harms, happening at scale, often to people who never see the system that judged them.",
+   "category": "Risks & Dangers of AI",
+   "categorySlug": "risks-dangers-of-ai",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "risks of ai",
+    "ai safety",
+    "bias",
+    "privacy",
+    "misinformation",
+    "accountability"
+   ],
+   "url": "articles/ai-risks.html",
+   "image": "assets/images/articles/ai-risks.svg"
+  },
+  {
+   "title": "Will Artificial Intelligence Replace Human Jobs?",
+   "subtitle": "Behind the headline question is a more personal one: will there still be a place for me? The evidence gives a messier answer than either panic or reassurance.",
+   "summary": "AI is changing the tasks inside jobs faster than it is replacing whole occupations — which still hurts, especially where employers cut first and retrain later. What happens to workers depends less on the technology than on the choices around it.",
+   "category": "AI & Future of Jobs",
+   "categorySlug": "ai-future-of-jobs",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "ai jobs",
+    "future of work",
+    "automation",
+    "employment",
+    "skills",
+    "labour"
+   ],
+   "url": "articles/ai-and-jobs.html",
+   "image": "assets/images/articles/ai-and-jobs.svg"
+  },
+  {
+   "title": "AI in Healthcare: Opportunities and Challenges",
+   "subtitle": "On a night shift, with too many patients and too few hands, a tool that spots danger early sounds like mercy. Medicine has to ask harder questions than that — and so should we.",
+   "summary": "AI could help clinicians catch disease earlier, carry some of the paperwork, and reach patients who live far from specialists. It could also mislead, discriminate, and expose private data. In medicine, the difference between those outcomes is testing, oversight, and honesty.",
+   "category": "AI in Healthcare",
+   "categorySlug": "ai-healthcare",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": true,
+   "draft": false,
+   "tags": [
+    "ai healthcare",
+    "medicine",
+    "diagnosis",
+    "patient safety",
+    "medical ethics",
+    "health"
+   ],
+   "url": "articles/ai-in-healthcare.html",
+   "image": "assets/images/articles/ai-in-healthcare.svg"
+  },
+  {
+   "title": "How AI Is Transforming Education",
+   "subtitle": "A patient helper at the kitchen table, a shortcut in the classroom, and a hard question for every teacher",
+   "summary": "Imagine a student stuck on homework at midnight, getting a clear explanation in seconds. That is the promise. The worry is just as simple: what if she stops learning to think for herself? We look at what AI is really doing to schools, teachers and learning itself.",
+   "category": "AI in Education",
+   "categorySlug": "ai-education",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI in education",
+    "learning",
+    "teachers",
+    "students",
+    "EdTech"
+   ],
+   "url": "articles/ai-in-education.html",
+   "image": "assets/images/articles/ai-in-education.svg"
+  },
+  {
+   "title": "AI vs Human Intelligence",
+   "subtitle": "It can outrun us, out-read us and out-remember us. So why does it still feel so unlike a mind?",
+   "summary": "Ask a chatbot a hard question and it answers before you have finished your tea. Ask it what it felt like to grow up, and the answer is a performance. We compare how machines and people actually learn, remember, reason and judge — and why the contest framing misleads us.",
+   "category": "AI in Science & Research",
+   "categorySlug": "ai-science-research",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI vs human intelligence",
+    "cognition",
+    "reasoning",
+    "consciousness",
+    "human intelligence"
+   ],
+   "url": "articles/ai-vs-human-intelligence.html",
+   "image": "assets/images/articles/ai-vs-human-intelligence.svg"
+  },
+  {
+   "title": "Can Machines Understand Human Emotions?",
+   "subtitle": "Your phone may guess that you sound stressed. Guessing is not the same as knowing how you feel",
+   "summary": "A grandmother smiles through bad news so the children will not worry. A camera sees a smile. We ask what emotion-recognition software really detects, where the science is shaky, and why it matters who gets to read our faces.",
+   "category": "AI & Human Psychology",
+   "categorySlug": "ai-human-psychology",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "emotion recognition",
+    "affective computing",
+    "human emotions",
+    "psychology",
+    "privacy"
+   ],
+   "url": "articles/can-machines-understand-human-emotions.html",
+   "image": "assets/images/articles/can-machines-understand-human-emotions.svg"
+  },
+  {
+   "title": "AI and the Future of Human Relationships",
+   "subtitle": "It drafts our apologies, finds our dates and listens at 3 a.m. What is that doing to us?",
+   "summary": "Many of us now ask a machine to soften a message, translate a family call, or keep us company when the house is quiet. Some of that is a gift. Some of it should worry us. We look at both, without pretending the answer is simple.",
+   "category": "AI & Human Psychology",
+   "categorySlug": "ai-human-psychology",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI relationships",
+    "companionship",
+    "loneliness",
+    "trust",
+    "social media"
+   ],
+   "url": "articles/ai-and-the-future-of-human-relationships.html",
+   "image": "assets/images/articles/ai-and-the-future-of-human-relationships.svg"
+  },
+  {
+   "title": "Can Humanity Control Advanced AI?",
+   "subtitle": "No robot uprising required: control is already being tested by ordinary systems, ordinary incentives and ordinary haste",
+   "summary": "Picture an office worker told a computer has decided her case, with no one to appeal to. That is a control problem, here and now. We separate the governance we can build today from the harder, unanswered question of far more powerful future systems.",
+   "category": "Risks & Dangers of AI",
+   "categorySlug": "risks-dangers-of-ai",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI control",
+    "AI safety",
+    "alignment",
+    "governance",
+    "superintelligence"
+   ],
+   "url": "articles/can-humanity-control-advanced-ai.html",
+   "image": "assets/images/articles/can-humanity-control-advanced-ai.svg"
+  },
+  {
+   "title": "The Impact of AI on Children's Development",
+   "subtitle": "A homework helper, a video feed, a friendly voice — and the adults trying to keep childhood intact",
+   "summary": "AI now sits at the kitchen table while a child does homework, and it chooses the next video before anyone asks. That can mean patient practice and real help for a struggling reader. It can also mean data collected too early, answers given too easily, and attention quietly steered. This piece weighs both sides, and asks what adults owe children before we hand over more of childhood to machines.",
+   "category": "AI in Education",
+   "categorySlug": "ai-education",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "children",
+    "education",
+    "child safety",
+    "privacy",
+    "future"
+   ],
+   "url": "articles/the-impact-of-ai-on-children-s-development.html",
+   "image": "assets/images/articles/the-impact-of-ai-on-children-s-development.svg"
+  },
+  {
+   "title": "AI and Personal Privacy",
+   "subtitle": "We tap 'accept' to get on with our day. What, exactly, did we just agree to?",
+   "summary": "Most of us have tapped 'accept' on a screen we did not read, just to reach the thing we actually wanted. AI makes that small, tired gesture carry far more weight, because systems can now infer things we never told them and remember things we assumed were gone. This article looks at what privacy still means, where the real risks sit, and why consent alone was never going to be enough.",
+   "category": "AI Ethics & Human Rights",
+   "categorySlug": "ai-ethics-human-rights",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "privacy",
+    "data protection",
+    "ethics",
+    "human rights",
+    "surveillance"
+   ],
+   "url": "articles/ai-and-personal-privacy.html",
+   "image": "assets/images/articles/ai-and-personal-privacy.svg"
+  },
+  {
+   "title": "How AI Is Accelerating Scientific Discoveries",
+   "subtitle": "Late nights, impossible datasets, and a machine that spots the pattern first",
+   "summary": "Somewhere tonight a young researcher is staring at more data than a lifetime of reading could cover, and an AI system is sorting it beside her. That partnership is producing real discoveries, most clearly in protein science. It is also producing confident mistakes and a great deal of hype. This article tries to separate the two, because science deserves better than either worship or dismissal.",
+   "category": "AI in Science & Research",
+   "categorySlug": "ai-science-research",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": true,
+   "draft": false,
+   "tags": [
+    "science",
+    "research",
+    "AlphaFold",
+    "discovery",
+    "medicine"
+   ],
+   "url": "articles/how-ai-is-accelerating-scientific-discoveries.html",
+   "image": "assets/images/articles/how-ai-is-accelerating-scientific-discoveries.svg"
+  },
+  {
+   "title": "AI and the Global Economy",
+   "subtitle": "The shopkeeper, the call centre, the finance minister — everyone is doing the same sums",
+   "summary": "A small shopkeeper using AI to write messages to customers and a finance minister reading a productivity forecast are, in a way, asking the same question: will this make life better, and for whom? The honest answer is that AI could raise productivity and open new industries, while its gains pool in a few companies and countries. This article follows the evidence, and the choices, that will decide which happens.",
+   "category": "AI & Economy",
+   "categorySlug": "ai-economy",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "economy",
+    "jobs",
+    "productivity",
+    "inequality",
+    "development"
+   ],
+   "url": "articles/ai-and-the-global-economy.html",
+   "image": "assets/images/articles/ai-and-the-global-economy.svg"
+  },
+  {
+   "title": "The Environmental Impact of AI",
+   "subtitle": "The bill arrives at the family home. So does the heat.",
+   "summary": "A family watching the electricity meter during a heatwave and a data centre drawing power through the night are part of the same story, whether we connect them or not. AI can help forecast storms, balance clean energy and find better materials. It also consumes electricity, water and mined materials at growing scale. This article holds both truths at once and asks what a fair accounting would look like.",
+   "category": "AI & Environment",
+   "categorySlug": "ai-environment",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "environment",
+    "climate",
+    "energy",
+    "data centres",
+    "sustainability"
+   ],
+   "url": "articles/the-environmental-impact-of-ai.html",
+   "image": "assets/images/articles/the-environmental-impact-of-ai.svg"
+  },
+  {
+   "title": "AI and the Future of Developing Countries",
+   "subtitle": "A student with a borrowed phone, a farmer watching the sky — what AI can and cannot do where money and power are short",
+   "summary": "For a village student or a small clinic, AI is not an abstract debate. It is a tool that might help with lessons, crops and care — if there is power, a signal, and someone local who can say when it is wrong.",
+   "category": "AI & Economy",
+   "categorySlug": "ai-economy",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "developing countries",
+    "inequality",
+    "development",
+    "access",
+    "global south"
+   ],
+   "url": "articles/ai-and-the-future-of-developing-countries.html",
+   "image": "assets/images/articles/ai-and-the-future-of-developing-countries.svg"
+  },
+  {
+   "title": "Deepfakes and the Future of Truth",
+   "subtitle": "A familiar voice on a family call, asking for help — and the uneasy question of whether it is really them",
+   "summary": "Many of us now pause before believing a video, even one sent by family. Deepfakes made that pause necessary. The question is how we rebuild trust without giving up on evidence altogether.",
+   "category": "AI News & Discoveries",
+   "categorySlug": "ai-news-discoveries",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "deepfakes",
+    "misinformation",
+    "trust",
+    "media",
+    "democracy"
+   ],
+   "url": "articles/deepfakes-and-the-future-of-truth.html",
+   "image": "assets/images/articles/deepfakes-and-the-future-of-truth.svg"
+  },
+  {
+   "title": "AI Ethics and Human Rights",
+   "subtitle": "When a computer says no — to a job, a loan, a benefit — who do you argue with?",
+   "summary": "Ethics asks what we ought to build. Human rights draw the lines we should not cross, even when crossing them would be faster or cheaper. AI now tests both, in decisions that shape ordinary lives.",
+   "category": "AI Ethics & Human Rights",
+   "categorySlug": "ai-ethics-human-rights",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI ethics",
+    "human rights",
+    "fairness",
+    "accountability",
+    "dignity"
+   ],
+   "url": "articles/ai-ethics-and-human-rights.html",
+   "image": "assets/images/articles/ai-ethics-and-human-rights.svg"
+  },
+  {
+   "title": "AI in Everyday Life",
+   "subtitle": "Before breakfast, your phone has already made a dozen small decisions for you. Most are helpful. Some deserve a second look.",
+   "summary": "AI is not only in laboratories. It sorts our photos, finishes our sentences, chooses the next video and reroutes us around traffic. The help is real. So is the quiet pull on our attention.",
+   "category": "AI & Humanity",
+   "categorySlug": "ai-humanity",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI in everyday life",
+    "smartphones",
+    "recommendations",
+    "attention",
+    "accessibility"
+   ],
+   "url": "articles/ai-in-everyday-life.html",
+   "image": "assets/images/articles/ai-in-everyday-life.svg"
+  },
+  {
+   "title": "What Could Human Life Look Like in 2050?",
+   "subtitle": "Imagine a grandmother in 2050, video-calling her grandchildren. The call is easy to picture. Almost everything around it is a guess — and we will say which parts.",
+   "summary": "Nobody knows what 2050 looks like, and anyone who claims otherwise is guessing. Here we separate the trends already visible from the speculation, and imagine daily life inside both.",
+   "category": "Future of Civilization",
+   "categorySlug": "future-of-civilization",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "2050",
+    "future",
+    "climate",
+    "cities",
+    "work",
+    "health"
+   ],
+   "url": "articles/what-could-human-life-look-like-in-2050.html",
+   "image": "assets/images/articles/what-could-human-life-look-like-in-2050.svg"
+  },
+  {
+   "title": "When the Doctor Is Far Away: What AI Can and Cannot Do for Our Health",
+   "subtitle": "A phone in a worried hand at midnight can feel like a doctor in the room. Sometimes it helps. Sometimes it only sounds sure of itself.",
+   "summary": "When a clinic is hours away, an AI health tool can feel like a lifeline. This article looks honestly at where these tools genuinely help, where they can mislead, and why a human clinician still matters.",
+   "category": "AI in Healthcare",
+   "categorySlug": "ai-healthcare",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": true,
+   "draft": false,
+   "tags": [
+    "AI healthcare",
+    "health",
+    "WHO",
+    "doctors",
+    "patients",
+    "medical AI",
+    "rural health"
+   ],
+   "url": "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html",
+   "image": "assets/images/articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.svg"
+  },
+  {
+   "title": "The Farmer, the Forecast and the Phone: AI in the Fields We Eat From",
+   "subtitle": "Before sowing, a farmer reads the sky the way his father did — and then checks his phone. Which one should he believe, and what happens when they disagree?",
+   "summary": "AI now helps farmers decide when to sow, water and harvest. It can save crops and water, but it can also mislead, cost too much, and shift power away from the people who grow our food.",
+   "category": "AI & Environment",
+   "categorySlug": "ai-environment",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 6,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI agriculture",
+    "farming",
+    "food",
+    "climate",
+    "environment",
+    "farmers",
+    "weather"
+   ],
+   "url": "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html",
+   "image": "assets/images/articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.svg"
+  },
+  {
+   "title": "A Companion That Never Sleeps: Loneliness, Chatbots and the Human Heart",
+   "subtitle": "It answers at 2 a.m., it never gets bored, and it always says the kind thing. So why does talking to it sometimes leave people feeling more alone?",
+   "summary": "AI companions offer comfort at any hour, and for lonely people that can feel like a lifeline. This article asks what that comfort gives us, what it quietly takes, and where the line should be.",
+   "category": "AI & Human Psychology",
+   "categorySlug": "ai-human-psychology",
+   "author": "HUMANITY & AI Editorial Team",
+   "pubDate": "2026-12-24",
+   "updatedDate": "2026-12-24",
+   "readingTime": 7,
+   "featured": false,
+   "draft": false,
+   "tags": [
+    "AI companions",
+    "loneliness",
+    "psychology",
+    "chatbots",
+    "mental health",
+    "relationships"
+   ],
+   "url": "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
+   "image": "assets/images/articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg"
+  }
+ ],
+ "researchPages": [
+  {
+   "name": "American Psychological Association",
+   "title": "Health Advisory on Generative AI Chatbots and Wellness Apps for Mental Health",
+   "url": "research/apa-chatbots-mental-health-advisory.html",
+   "image": "assets/images/research/apa-chatbots-mental-health-advisory.svg",
+   "source": "https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps",
+   "citedIn": [
+    "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html"
+   ]
+  },
+  {
+   "name": "European Bioinformatics Institute",
+   "title": "AlphaFold Protein Structure Database",
+   "url": "research/alphafold-protein-structure-database.html",
+   "image": "assets/images/research/alphafold-protein-structure-database.svg",
+   "source": "https://alphafold.ebi.ac.uk/",
+   "citedIn": [
+    "articles/how-ai-is-accelerating-scientific-discoveries.html"
+   ]
+  },
+  {
+   "name": "European Commission",
+   "title": "Regulatory Framework for Artificial Intelligence",
+   "url": "research/european-commission-ai-act.html",
+   "image": "assets/images/research/european-commission-ai-act.svg",
+   "source": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "citedIn": [
+    "articles/ai-and-personal-privacy.html",
+    "articles/ai-ethics-and-human-rights.html",
+    "articles/ai-risks.html",
+    "articles/can-humanity-control-advanced-ai.html",
+    "articles/can-machines-understand-human-emotions.html"
+   ]
+  },
+  {
+   "name": "Food and Agriculture Organization of the United Nations",
+   "title": "The Digital Revolution in Agricultural Practices",
+   "url": "research/fao-digital-agriculture.html",
+   "image": "assets/images/research/fao-digital-agriculture.svg",
+   "source": "https://www.fao.org/4/cb9479en/online/sofa-2022/digital-revolution-agricultural-practices.html",
+   "citedIn": [
+    "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html"
+   ]
+  },
+  {
+   "name": "Intergovernmental Panel on Climate Change",
+   "title": "Climate Change Assessment Reports",
+   "url": "research/ipcc-climate-science.html",
+   "image": "assets/images/research/ipcc-climate-science.svg",
+   "source": "https://www.ipcc.ch/",
+   "citedIn": [
+    "articles/the-environmental-impact-of-ai.html",
+    "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html",
+    "articles/what-could-human-life-look-like-in-2050.html"
+   ]
+  },
+  {
+   "name": "International Energy Agency",
+   "title": "Energy Demand, Data Centres and AI",
+   "url": "research/iea-energy-and-ai.html",
+   "image": "assets/images/research/iea-energy-and-ai.svg",
+   "source": "https://www.iea.org/",
+   "citedIn": [
+    "articles/the-environmental-impact-of-ai.html",
+    "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html"
+   ]
+  },
+  {
+   "name": "International Labour Organization",
+   "title": "Automation, Job Quality and Labour Rights",
+   "url": "research/ilo-automation-and-work.html",
+   "image": "assets/images/research/ilo-automation-and-work.svg",
+   "source": "https://www.ilo.org/",
+   "citedIn": [
+    "articles/ai-and-jobs.html"
+   ]
+  },
+  {
+   "name": "International Monetary Fund",
+   "title": "Artificial Intelligence and the Global Economy",
+   "url": "research/imf-artificial-intelligence.html",
+   "image": "assets/images/research/imf-artificial-intelligence.svg",
+   "source": "https://www.imf.org/en/Topics/artificial-intelligence",
+   "citedIn": [
+    "articles/ai-and-the-global-economy.html"
+   ]
+  },
+  {
+   "name": "National Institute of Standards and Technology (NIST)",
+   "title": "Artificial Intelligence Risk Management Framework",
+   "url": "research/nist-ai-risk-management-framework.html",
+   "image": "assets/images/research/nist-ai-risk-management-framework.svg",
+   "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "citedIn": [
+    "articles/ai-and-humanity.html",
+    "articles/ai-in-healthcare.html",
+    "articles/ai-risks.html",
+    "articles/ai-vs-human-intelligence.html",
+    "articles/can-humanity-control-advanced-ai.html",
+    "articles/deepfakes-and-the-future-of-truth.html",
+    "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html"
+   ]
+  },
+  {
+   "name": "Nature",
+   "title": "Highly Accurate Protein Structure Prediction with AlphaFold",
+   "url": "research/nature-alphafold-paper.html",
+   "image": "assets/images/research/nature-alphafold-paper.svg",
+   "source": "https://www.nature.com/articles/s41586-021-03819-2",
+   "citedIn": [
+    "articles/how-ai-is-accelerating-scientific-discoveries.html"
+   ]
+  },
+  {
+   "name": "OECD",
+   "title": "OECD AI Policy Observatory",
+   "url": "research/oecd-ai-policy-observatory.html",
+   "image": "assets/images/research/oecd-ai-policy-observatory.svg",
+   "source": "https://oecd.ai/",
+   "citedIn": [
+    "articles/ai-and-humanity.html",
+    "articles/ai-and-jobs.html",
+    "articles/ai-and-personal-privacy.html",
+    "articles/ai-and-the-future-of-developing-countries.html",
+    "articles/ai-and-the-future-of-human-relationships.html",
+    "articles/ai-and-the-global-economy.html",
+    "articles/ai-ethics-and-human-rights.html",
+    "articles/ai-in-education.html",
+    "articles/ai-in-everyday-life.html",
+    "articles/ai-risks.html",
+    "articles/ai-vs-human-intelligence.html",
+    "articles/benefits-of-ai-for-humanity.html",
+    "articles/deepfakes-and-the-future-of-truth.html",
+    "articles/how-ai-is-accelerating-scientific-discoveries.html",
+    "articles/the-environmental-impact-of-ai.html",
+    "articles/the-farmer-the-forecast-and-the-phone-ai-in-the-fields-we-eat-from.html",
+    "articles/the-impact-of-ai-on-children-s-development.html"
+   ]
+  },
+  {
+   "name": "Office of the UN High Commissioner for Human Rights",
+   "title": "Human Rights and Automated Systems",
+   "url": "research/ohchr-human-rights-and-ai.html",
+   "image": "assets/images/research/ohchr-human-rights-and-ai.svg",
+   "source": "https://www.ohchr.org/en/",
+   "citedIn": [
+    "articles/ai-ethics-and-human-rights.html"
+   ]
+  },
+  {
+   "name": "Stanford Institute for Human-Centered AI",
+   "title": "AI Index Report",
+   "url": "research/stanford-ai-index.html",
+   "image": "assets/images/research/stanford-ai-index.svg",
+   "source": "https://aiindex.stanford.edu/report/",
+   "citedIn": [
+    "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
+    "articles/ai-and-humanity.html",
+    "articles/ai-and-jobs.html",
+    "articles/ai-and-personal-privacy.html",
+    "articles/ai-and-the-future-of-developing-countries.html",
+    "articles/ai-and-the-global-economy.html",
+    "articles/ai-in-education.html",
+    "articles/ai-in-everyday-life.html",
+    "articles/ai-in-healthcare.html",
+    "articles/ai-vs-human-intelligence.html",
+    "articles/benefits-of-ai-for-humanity.html",
+    "articles/can-humanity-control-advanced-ai.html",
+    "articles/can-machines-understand-human-emotions.html",
+    "articles/how-ai-is-accelerating-scientific-discoveries.html",
+    "articles/the-environmental-impact-of-ai.html",
+    "articles/the-impact-of-ai-on-children-s-development.html",
+    "articles/what-could-human-life-look-like-in-2050.html",
+    "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html"
+   ]
+  },
+  {
+   "name": "UNESCO",
+   "title": "Recommendation on the Ethics of Artificial Intelligence",
+   "url": "research/unesco-ethics-of-ai.html",
+   "image": "assets/images/research/unesco-ethics-of-ai.svg",
+   "source": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+   "citedIn": [
+    "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
+    "articles/ai-and-humanity.html",
+    "articles/ai-and-personal-privacy.html",
+    "articles/ai-and-the-future-of-developing-countries.html",
+    "articles/ai-and-the-future-of-human-relationships.html",
+    "articles/ai-ethics-and-human-rights.html",
+    "articles/ai-in-education.html",
+    "articles/ai-in-everyday-life.html",
+    "articles/ai-in-healthcare.html",
+    "articles/ai-risks.html",
+    "articles/ai-vs-human-intelligence.html",
+    "articles/benefits-of-ai-for-humanity.html",
+    "articles/can-humanity-control-advanced-ai.html",
+    "articles/can-machines-understand-human-emotions.html",
+    "articles/deepfakes-and-the-future-of-truth.html",
+    "articles/the-impact-of-ai-on-children-s-development.html"
+   ]
+  },
+  {
+   "name": "UNICEF",
+   "title": "Artificial Intelligence and Children",
+   "url": "research/unicef-ai-and-children.html",
+   "image": "assets/images/research/unicef-ai-and-children.svg",
+   "source": "https://www.unicef.org/",
+   "citedIn": [
+    "articles/ai-and-the-future-of-human-relationships.html",
+    "articles/ai-in-education.html",
+    "articles/the-impact-of-ai-on-children-s-development.html"
+   ]
+  },
+  {
+   "name": "United Nations",
+   "title": "Global Cooperation on Artificial Intelligence",
+   "url": "research/united-nations-global-ai-governance.html",
+   "image": "assets/images/research/united-nations-global-ai-governance.svg",
+   "source": "https://www.un.org/en/",
+   "citedIn": [
+    "articles/deepfakes-and-the-future-of-truth.html",
+    "articles/what-could-human-life-look-like-in-2050.html"
+   ]
+  },
+  {
+   "name": "World Bank",
+   "title": "Development, Poverty and Access to Technology",
+   "url": "research/world-bank-development-and-ai.html",
+   "image": "assets/images/research/world-bank-development-and-ai.svg",
+   "source": "https://www.worldbank.org/",
+   "citedIn": [
+    "articles/ai-and-the-future-of-developing-countries.html",
+    "articles/ai-and-the-global-economy.html",
+    "articles/what-could-human-life-look-like-in-2050.html"
+   ]
+  },
+  {
+   "name": "World Economic Forum",
+   "title": "The Future of Jobs Report 2025",
+   "url": "research/wef-future-of-jobs-2025.html",
+   "image": "assets/images/research/wef-future-of-jobs-2025.svg",
+   "source": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+   "citedIn": [
+    "articles/ai-and-jobs.html"
+   ]
+  },
+  {
+   "name": "World Health Organization",
+   "title": "Artificial Intelligence in Health",
+   "url": "research/who-artificial-intelligence-health.html",
+   "image": "assets/images/research/who-artificial-intelligence-health.svg",
+   "source": "https://www.who.int/health-topics/artificial-intelligence",
+   "citedIn": [
+    "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
+    "articles/ai-and-the-future-of-human-relationships.html",
+    "articles/ai-in-everyday-life.html",
+    "articles/ai-in-healthcare.html",
+    "articles/benefits-of-ai-for-humanity.html",
+    "articles/can-machines-understand-human-emotions.html",
+    "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html"
+   ]
+  },
+  {
+   "name": "World Health Organization",
+   "title": "Ethics and Governance of AI for Health: Guidance on Large Multi-Modal Models",
+   "url": "research/who-large-multi-modal-models.html",
+   "image": "assets/images/research/who-large-multi-modal-models.svg",
+   "source": "https://www.who.int/publications/i/item/9789240084759",
+   "citedIn": [
+    "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html"
+   ]
+  }
+ ]
 }

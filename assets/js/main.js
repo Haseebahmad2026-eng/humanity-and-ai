@@ -75,7 +75,7 @@ function initSearch() {
   const results = document.getElementById("search-results");
   const render = (items, q) => {
     results.innerHTML = items.length
-      ? items.map((a) => `<article class="card"><div class="pad"><span class="badge draft">In editorial review</span><h3>${a.title}</h3><p>${a.summary}</p><p class="meta">${a.category} · ${a.readingTime} min read</p><p><a href="${a.url}">Read draft preview</a></p></div></article>`).join("")
+      ? items.map((a) => `<article class="card"><a class="card-img-link" href="${a.url}" aria-label="Read article"><img src="${a.image}" alt="" loading="lazy" width="640" height="320"></a><div class="pad"><span class="badge">${a.category}</span><h3><a href="${a.url}">${a.title}</a></h3><p>${a.summary}</p><p class="meta">${a.readingTime} min read</p><p><a class="read-link" href="${a.url}">Read article →</a></p></div></article>`).join("")
       : `<p>No results for “${q}”. Try another keyword, or browse <a href="categories.html">all categories</a>.</p>`;
   };
   const run = () => {
@@ -100,4 +100,16 @@ if (chips.length) {
       el.style.display = (f === "all" || el.dataset.category === f) ? "" : "none";
     });
   }));
+}
+
+// Research library filter (research.html)
+const researchInput = document.getElementById("research-search-input");
+if (researchInput) {
+  const cards = [...document.querySelectorAll("#research-grid .research-card")];
+  const empty = document.getElementById("research-empty");
+  researchInput.addEventListener("input", () => {
+    const q = researchInput.value.trim().toLowerCase(); let shown = 0;
+    cards.forEach((c) => { const hit = !q || c.dataset.search.includes(q); c.style.display = hit ? "" : "none"; if (hit) shown++; });
+    if (empty) empty.hidden = shown > 0;
+  });
 }
