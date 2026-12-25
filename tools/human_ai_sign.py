@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-screenshot4strings1"
+CSS_VER = "20261225-4strings-barabar1"
 
 ECG = "M18 208h42q10-16 20 0h22l9 12 17-82 19 118 12-48q12-22 24 0h24"
 STRINGS = [
@@ -18,14 +18,15 @@ STRINGS = [
     ("M207 208 C285 250 368 262 452 244", "#38BDF8"),
 ]
 
-# Timeline (9.0s loop, smooth professional): ONE beat from HUMAN
-# (0-1.0s), then it converts into FOUR strings, each string carrying its
-# own beat one by one in sequence (1.0-5.0s), then a beat orbits around
-# the AI circle passing its 4 corners (5.0-8.6s), brief pause, loop.
-CYCLE = 9.0
-ECG_DUR = 1.0
-STRING_DUR = 1.0
-ORBIT_BEGIN = ECG_DUR + 4 * STRING_DUR
+# Timeline (7.5s loop, smooth professional): ONE beat from HUMAN
+# first (0-1.2s), then it converts into FOUR beats - each separate
+# in its own string, all four barabar: same start, same 1.8s
+# duration, same spline easing, arriving together (1.2-3.0s) -
+# then a beat orbits the AI circle 4 corners (3.0-6.6s), pause, loop.
+CYCLE = 7.5
+ECG_DUR = 1.2
+STRING_DUR = 1.8  # all four strings barabar: same start + duration
+ORBIT_BEGIN = ECG_DUR + STRING_DUR
 ORBIT_DUR = 3.6
 
 def _frac(t):
@@ -69,7 +70,7 @@ def _ecg_beats():
 def _strings():
     out = []
     for i, (d, c) in enumerate(STRINGS):
-        begin = ECG_DUR + i * STRING_DUR  # strings one by one, in sequence
+        begin = ECG_DUR  # barabar: all four string beats start together
         out.append(f'<path d="{d}" stroke="{c}" stroke-width="3.6" fill="none" stroke-linecap="round"/>')
         out.append(_highlight(d, begin, STRING_DUR, c, 9))
         out.append(_travel(d, begin, STRING_DUR, 12, c, max_opacity=.35))
@@ -85,7 +86,7 @@ LINKS = ("M392 118L478 208L564 118M392 298L478 208L564 298"
 def _nodes():
     out = []
     for i, (x, y) in enumerate(NODES):
-        begin = f"{i * 1.4:.1f}s"
+        begin = f"{i * 0.9:.1f}s"
         out.append(
             f'<circle cx="{x}" cy="{y}" r="13" fill="#38BDF8" opacity=".16"/>'
             f'<circle cx="{x}" cy="{y}" r="7" fill="#0B1B33" stroke="#7DD3FC" stroke-width="3">'
@@ -127,13 +128,10 @@ def _orbit():
     return "".join(out)
 
 def _medallion_glow():
-    """AI centre glows as each of the four string beats arrives."""
-    vals, times = ["0"], ["0"]
-    for i in range(4):
-        hit = ECG_DUR + (i + 1) * STRING_DUR
-        vals += ["0", ".9", "0"]
-        times += [_frac(hit - .25), _frac(hit), _frac(hit + .3)]
-    vals.append("0"); times.append("1")
+    """AI centre glows once as the four barabar string beats arrive together."""
+    hit = ECG_DUR + STRING_DUR
+    vals = ["0", "0", ".95", "0", "0"]
+    times = ["0", _frac(hit - .3), _frac(hit), _frac(hit + .45), "1"]
     return (f'<circle cx="478" cy="208" r="56" fill="none" stroke="#FFF3D6" '
             f'stroke-width="4" opacity="0">'
             f'<animate attributeName="opacity" values="{";".join(vals)}" '
@@ -143,7 +141,7 @@ def _medallion_glow():
 SIGN = (
     '<div class="orb pulse-hero human-ai-sign">'
     '<svg viewBox="-6 0 652 420" role="img" '
-    'aria-label="One human heartbeat beat converting into four strings, each carrying its own beat in sequence into an AI intelligence circle, then a beat orbiting around its four corners">'
+    'aria-label="One human heartbeat beat converting into four strings, each carrying its own beat barabar into an AI intelligence circle, then a beat orbiting around its four corners">'
     '<defs>'
     '<radialGradient id="haCircle" cx="50%" cy="42%">'
     '<stop offset="0%" stop-color="#1D3A66"/><stop offset="62%" stop-color="#10233F"/>'
@@ -172,11 +170,11 @@ SIGN = (
     f'<path d="{ECG}" stroke="url(#haEcg)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>'
     + _ecg_beats() +
     '<circle cx="128" cy="138" r="8" fill="#FFF3D6">'
-    f'<animate attributeName="r" values="8;13;8;8" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" dur="{CYCLE}s" repeatCount="indefinite"/>'
-    f'<animate attributeName="opacity" values=".7;1;.7;.7" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
+    f'<animate attributeName="r" values="8;13;8;8" keyTimes="0;{_frac(.66)};{_frac(ECG_DUR)};1" dur="{CYCLE}s" repeatCount="indefinite"/>'
+    f'<animate attributeName="opacity" values=".7;1;.7;.7" keyTimes="0;{_frac(.66)};{_frac(ECG_DUR)};1" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
     '<text x="112" y="300" text-anchor="middle" font-family="Arial,sans-serif" '
     'font-size="19" letter-spacing="6" fill="#E8DCC3">HUMAN</text>'
-    # four strings into the AI centre, one beat each in sequence
+    # four strings into the AI centre, one beat each, barabar together
     + _strings() +
     # AI centre
     '<circle cx="478" cy="208" r="52" fill="#071426" stroke="url(#haRing)" stroke-width="3.4"/>'

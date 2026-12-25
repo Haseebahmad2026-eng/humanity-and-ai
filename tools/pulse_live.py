@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-livepulse4"
+CSS_VER = "20261225-4strings-barabar1"
 
 GRAD = ('<linearGradient id="{i}" x1="0" y1="0" x2="1" y2="0">'
         '<stop offset="0" stop-color="#8A6D1F"/><stop offset=".28" stop-color="#E3B341"/>'
