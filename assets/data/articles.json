@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "articles": [
   {
    "title": "How Artificial Intelligence Is Changing Human Civilization",
@@ -517,6 +517,29 @@
    ],
    "url": "articles/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.html",
    "image": "assets/images/articles/people/a-companion-that-never-sleeps-loneliness-chatbots-and-the-human-heart.svg"
+  },
+  {
+   "title": "The Chips, the CEO and the Questions: Inside the NVIDIA Scandal",
+   "subtitle": "A delayed filing, a chief executive who resigned and returned in eleven days, and prosecutors alleging that restricted AI chips reached China. Here is what is proven, what is alleged, and why it matters far beyond one company.",
+   "summary": "NVIDIA's delayed quarterly filing disclosed federal and state investigations, a grand jury subpoena, at least eight shareholder lawsuits and possible export-control penalties. Separately, U.S. prosecutors have charged three men — not NVIDIA — with conspiring to divert servers carrying NVIDIA chips to China. NVIDIA and Jensen Huang deny knowingly selling restricted chips to diverters. The allegations remain unproven in court.",
+   "category": "AI News & Discoveries",
+   "categorySlug": "ai-news-discoveries",
+   "author": "The AI Pulse Editorial Team",
+   "pubDate": "2026-12-25",
+   "updatedDate": "2026-12-25",
+   "readingTime": 7,
+   "featured": true,
+   "draft": false,
+   "tags": [
+    "NVIDIA",
+    "Jensen Huang",
+    "AI chips",
+    "export controls",
+    "Megaspeed",
+    "AI governance"
+   ],
+   "url": "articles/nvidia-scandal-chips-ceo-and-questions.html",
+   "image": "assets/images/articles/people/nvidia-scandal-chips-ceo-and-questions.svg"
   }
  ],
  "researchPages": [
@@ -790,6 +813,46 @@
    "source": "https://www.who.int/publications/i/item/9789240084759",
    "citedIn": [
     "articles/when-the-doctor-is-far-away-what-ai-can-and-cannot-do-for-our-health.html"
+   ]
+  },
+  {
+   "name": "U.S. Department of Justice",
+   "title": "Superseding Indictment: Conspiring to Divert U.S. Technology to China (8 December 2026)",
+   "url": "research/doj-nvidia-chip-diversion-indictment.html",
+   "image": "assets/images/research/doj-nvidia-chip-diversion-indictment.svg",
+   "source": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "citedIn": [
+    "articles/nvidia-scandal-chips-ceo-and-questions.html"
+   ]
+  },
+  {
+   "name": "NVIDIA Corporation (SEC Filing)",
+   "title": "Delayed Quarterly Report, Form 10-Q for the Quarter Ended 25 October 2026 (filed 9 December 2026)",
+   "url": "research/nvidia-delayed-quarterly-filing-sec.html",
+   "image": "assets/images/research/nvidia-delayed-quarterly-filing-sec.svg",
+   "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "citedIn": [
+    "articles/nvidia-scandal-chips-ceo-and-questions.html"
+   ]
+  },
+  {
+   "name": "Reuters",
+   "title": "Nvidia Flags Probes, Lawsuits, Possible Export Penalties in Delayed Filing (9 December 2026)",
+   "url": "research/reuters-nvidia-delayed-filing.html",
+   "image": "assets/images/research/reuters-nvidia-delayed-filing.svg",
+   "source": "https://finwire.io/news/stock-markets-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts",
+   "citedIn": [
+    "articles/nvidia-scandal-chips-ceo-and-questions.html"
+   ]
+  },
+  {
+   "name": "U.S. Senate Banking Committee",
+   "title": "Jensen Huang's Opening Statement and Testimony (3 December 2026)",
+   "url": "research/senate-banking-huang-testimony.html",
+   "image": "assets/images/research/senate-banking-huang-testimony.svg",
+   "source": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/read-jensen-huang-s-opening-statement-FYyk4c8C7NtpRNlFd1R3",
+   "citedIn": [
+    "articles/nvidia-scandal-chips-ceo-and-questions.html"
    ]
   }
  ]

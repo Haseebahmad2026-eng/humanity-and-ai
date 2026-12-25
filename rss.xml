@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>The AI Pulse</title><link>https://humanity-and-ai.pages.dev/</link>
-<description>AI Is Changing the World. Let’s Understand What It Means for Humanity.</description><language>en</language><lastBuildDate>2026-12-24</lastBuildDate>
+<description>AI Is Changing the World. Let’s Understand What It Means for Humanity.</description><language>en</language><lastBuildDate>2026-12-25</lastBuildDate>
+<item><title>The Chips, the CEO and the Questions: Inside the NVIDIA Scandal</title><link>https://humanity-and-ai.pages.dev/articles/nvidia-scandal-chips-ceo-and-questions.html</link>
+<guid>https://humanity-and-ai.pages.dev/articles/nvidia-scandal-chips-ceo-and-questions.html</guid><pubDate>2026-12-25</pubDate>
+<description>NVIDIA&#x27;s delayed quarterly filing disclosed federal and state investigations, a grand jury subpoena, at least eight shareholder lawsuits and possible export-control penalties. Separately, U.S. prosecutors have charged three men — not NVIDIA — with conspiring to divert servers carrying NVIDIA chips to China. NVIDIA and Jensen Huang deny knowingly selling restricted chips to diverters. The allegations remain unproven in court.</description><category>AI News &amp; Discoveries</category></item>
 <item><title>How Artificial Intelligence Is Changing Human Civilization</title><link>https://humanity-and-ai.pages.dev/articles/ai-and-humanity.html</link>
 <guid>https://humanity-and-ai.pages.dev/articles/ai-and-humanity.html</guid><pubDate>2026-12-24</pubDate>
 <description>AI is quietly changing how we learn, work, argue, and make decisions — not in one dramatic moment, but through thousands of small defaults we barely notice. Some of that change is welcome. Some of it should worry us. Most of it is still up to us.</description><category>AI &amp; Humanity</category></item>

@@ -171,3 +171,5 @@ QA checker PASS: 74 pages, 3,070 internal links/assets, 0 broken.
 
 - 2026-12-25 human-touch + professor/researcher rewrite: all 23 articles body rewritten (human scenes, scholarly concepts explained simply, evidence/limitations/opposing views; facts/refs/cards preserved). Top-notch polish live.
 - Pulse sign upgrade 2026-12-25: professional ECG heartbeat (P-wave/QRS/T-wave) with cinematic gold-to-beige-to-sky gradient + layered glow across logo.svg, favicon, masthead mark, homepage heartbeat-to-AI-circuit hero, pulse divider and graded accents; travelling-light animation, reduced-motion safe. Assets cache-busted ?v=20261225-pulse-grade.
+
+- 2026-12-25 NVIDIA scandal article published (AI News & Discoveries): human-touch professor voice, allegations separated from disclosed facts, NVIDIA/Huang/Megaspeed responses included, 4 new source pages (DOJ indictment, NVIDIA SEC 10-Q, Reuters, Senate Banking testimony) with name cards, AI-generated fictional engineers picture labelled. QA PASS: 79 pages, 3,337 internal links/assets, 24 articles, 24 research pages.

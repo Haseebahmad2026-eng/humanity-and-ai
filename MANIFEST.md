@@ -2,7 +2,7 @@
 
 Every file in the package, with purpose and size.
 
-Total files: 219. Articles: 23 published. Research pages: 20.
+Total files: 230. Articles: 24 published. Research pages: 24.
 | File | Purpose | Size (bytes) |
 |---|---|---:|
 | `404.html` | Site page / asset | 4151 |

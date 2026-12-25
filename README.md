@@ -9,8 +9,9 @@ Works on Cloudflare Pages free tier with a free `pages.dev` subdomain and free H
 > **Important:** This static package has **no admin panel** and cannot save articles
 > from a dashboard. Publishing is file-based via GitHub (guide below). The separate
 > Muse-hosted edition has an admin; the Cloudflare static site is file-based.
-> **23 articles are published** (2026-12-24): the 20 launch articles rewritten
-> in natural human English plus 3 new ones, each with benefits, dangers,
+> **24 articles are published**: the 20 launch articles rewritten
+> in natural human English plus 3 new ones (2026-12-24), plus the NVIDIA
+> scandal article (2026-12-25, allegations labelled, NVIDIA response included), each with benefits, dangers,
 > opposing viewpoints, 4 cited researches, and a researcher/institution name
 > card (initials avatar — never a fake portrait) for every cited source.
 > New future articles still start as drafts until fact-checked and approved.
@@ -23,8 +24,8 @@ humanity-and-ai/
 ├── contact.html  editorial-policy.html  fact-checking-policy.html
 ├── privacy-policy.html  terms.html  disclaimer.html
 ├── latest.html  trending.html  search.html  404.html
-├── research/          20 clickable research-source pages (name + picture)
-├── articles/          23 article pages (incl. ai-and-humanity, ai-and-jobs,
+├── research/          24 clickable research-source pages (name + picture)
+├── articles/          24 article pages (incl. ai-and-humanity, ai-and-jobs,
 │                      ai-in-healthcare, ai-in-education, ai-risks)
 ├── categories/        13 category pages (benefits, risks, science, healthcare,
 │                      future, humanity, jobs, education, psychology, ethics,
@@ -291,7 +292,7 @@ different name, update the canonical/sitemap base everywhere (search-and-replace
 - Stylesheet cache-busted (`style.css?v=20261225-beige-readable`).
 
 ## AI people pictures (2026-12-25)
-Each of the 23 articles has a photorealistic AI-generated picture of fictional
+Each of the 24 articles has a photorealistic AI-generated picture of fictional
 real-looking people in a scene matching the article topic, under
 `assets/images/articles/people/<slug>.svg` (1400x788, JPEG embedded in SVG for GitHub text push). Used as article
 hero, short-card thumbnail, homepage/category/related image and OG image.
