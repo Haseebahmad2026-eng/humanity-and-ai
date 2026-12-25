@@ -205,3 +205,4 @@ Total files: 219. Articles: 23 published. Research pages: 20.
 - `assets/images/articles/people/` — 23 AI-generated fictional-people article pictures (JPEG, topic-matched, captioned as AI illustrations).
 
 - Rebrand 2026-12-25: HUMANITY & AI → **The AI Pulse** everywhere user-visible (masthead/logo, titles, OG site_name, footer, policies, RSS, articles.json, structured data); address/canonicals/repo unchanged.
+- Pulse sign upgrade 2026-12-25: professional ECG heartbeat (P-wave/QRS/T-wave) with cinematic gold-to-beige-to-sky gradient + layered glow across logo.svg, favicon, masthead mark, homepage heartbeat-to-AI-circuit hero, pulse divider and graded accents; travelling-light animation, reduced-motion safe. Assets cache-busted ?v=20261225-pulse-grade.

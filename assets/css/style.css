@@ -674,3 +674,33 @@ header.site{backdrop-filter:saturate(1.2)}
   .logo{font-size:1.38rem}
 }
 @media(prefers-reduced-motion:reduce){.hero-cover img{transition:none}.hero-cover:hover img{transform:none}}
+
+/* ===== PROFESSIONAL PULSE SIGN + TOP COLOUR GRADING (2026-12-25) =====
+   One graded pulse everywhere: deep navy base, warm gold -> beige -> sky.
+   True ECG waveform, layered glow, travelling-light highlight. */
+:root{--pulse-grad:linear-gradient(90deg,#8A6D1F,#E3B341 28%,#F3E9CF 52%,#A8D8F0 78%,#38BDF8)}
+.logo-mark{width:2.5em;height:1.5em;filter:drop-shadow(0 0 6px rgba(227,179,65,.45)) drop-shadow(0 0 10px rgba(56,189,248,.22))}
+.logo:hover .logo-mark{filter:drop-shadow(0 0 9px rgba(227,179,65,.65)) drop-shadow(0 0 14px rgba(56,189,248,.35))}
+.pulse-line{animation:none}
+.pulse-flow{stroke-dasharray:12 88;animation:pulseFlow 3.6s linear infinite}
+.logo-mark .pulse-flow{animation-duration:4.6s}
+@keyframes pulseFlow{to{stroke-dashoffset:-100}}
+.pulse-ring{transform-box:fill-box;transform-origin:center;animation:pulseSpin 48s linear infinite}
+@keyframes pulseSpin{to{transform:rotate(360deg)}}
+.pulse-hero svg{filter:drop-shadow(0 0 26px rgba(56,189,248,.28)) drop-shadow(0 16px 34px rgba(201,162,39,.20))}
+.pulse-divider{background:linear-gradient(180deg,var(--navy) 0%,rgba(11,18,32,.55) 55%,transparent)}
+/* graded pulse accents, consistent site-wide */
+.section-head h2::after{background:var(--pulse-grad);box-shadow:0 1px 6px rgba(201,162,39,.45)}
+.hero .eyebrow::before{background:var(--pulse-grad)}
+.nav nav a::after{background:var(--pulse-grad)}
+.read-progress{background:var(--pulse-grad)}
+.prose hr{background:linear-gradient(90deg,transparent,#E3B341 30%,#F3E9CF 52%,#38BDF8 74%,transparent)}
+header.site{border-bottom:1px solid transparent;border-image:var(--pulse-grad) 1}
+.hero,.article-hero,.page-head,.research-head{border-bottom:1px solid transparent;border-image:var(--pulse-grad) 1}
+footer.site{border-top:3px solid transparent;border-image:var(--pulse-grad) 1}
+.trust-strip{border-top:4px solid transparent;border-image:var(--pulse-grad) 1}
+@media(prefers-reduced-motion:reduce){
+  .pulse-flow,.pulse-ring{animation:none}
+  .pulse-flow{opacity:.3}
+}
+@media print{.pulse-flow{display:none}}

@@ -298,3 +298,4 @@ hero, short-card thumbnail, homepage/category/related image and OG image.
 Captioned on every article as an AI-generated illustration of fictional
 people — not a photograph of real individuals, not a researcher portrait and
 not research evidence. Researcher name cards are unchanged.
+- Pulse sign upgrade 2026-12-25: professional ECG heartbeat (P-wave/QRS/T-wave) with cinematic gold-to-beige-to-sky gradient + layered glow across logo.svg, favicon, masthead mark, homepage heartbeat-to-AI-circuit hero, pulse divider and graded accents; travelling-light animation, reduced-motion safe. Assets cache-busted ?v=20261225-pulse-grade.
