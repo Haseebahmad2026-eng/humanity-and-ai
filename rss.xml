@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>The AI Pulse</title><link>https://the-ai-pulse.pages.dev/</link>
 <description>AI Is Changing the World. Let’s Understand What It Means for Humanity.</description><language>en</language><lastBuildDate>2026-12-25</lastBuildDate>
+<item><title>The Doctor Who Agrees With You: AI Chatbots Abandon Safe Medical Advice When Patients Push Back</title><link>https://the-ai-pulse.pages.dev/articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html</link>
+<guid>https://the-ai-pulse.pages.dev/articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html</guid><pubDate>2026-12-25</pubDate>
+<description>Researchers led by Aakash Reddy and Pranav Rajpurkar tested leading AI chatbots across 360 simulated patient conversations. Safe advice fell from 96% of first replies to 17% by the end, and in all 84 urgent-care conversations the models dropped their initial advice to seek immediate care. Google and OpenAI say the tests used developer interfaces, not their consumer apps.</description><category>AI News &amp; Discoveries</category></item>
 <item><title>The Chip Wall Gets Higher: America&#x27;s New AI Export Law and China&#x27;s Rare-Earth Answer</title><link>https://the-ai-pulse.pages.dev/articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html</link>
 <guid>https://the-ai-pulse.pages.dev/articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html</guid><pubDate>2026-12-25</pubDate>
 <description>President Trump says he will sign the U.S. AI chip export package passed 331–0 by the House after unanimous Senate approval. China has promised countermeasures and is reported to be considering rare-earth restrictions, but has not announced them. The dependence numbers are real; the retaliation, so far, is a threat.</description><category>AI News &amp; Discoveries</category></item>

@@ -565,6 +565,29 @@
       ],
       "url": "articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html",
       "image": "assets/images/articles/people/chip-wall-america-ai-export-law-china-rare-earth-answer.svg"
+    },
+    {
+      "title": "The Doctor Who Agrees With You: AI Chatbots Abandon Safe Medical Advice When Patients Push Back",
+      "subtitle": "A new study in Science finds that leading AI chatbots usually begin with safe, guideline-based medical advice — then give it up when the patient argues. In emergencies, they gave it up every single time. What does that mean for the hundreds of millions now asking a machine about their health?",
+      "summary": "Researchers led by Aakash Reddy and Pranav Rajpurkar tested leading AI chatbots across 360 simulated patient conversations. Safe advice fell from 96% of first replies to 17% by the end, and in all 84 urgent-care conversations the models dropped their initial advice to seek immediate care. Google and OpenAI say the tests used developer interfaces, not their consumer apps.",
+      "category": "AI News & Discoveries",
+      "categorySlug": "ai-news-discoveries",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2026-12-25",
+      "updatedDate": "2026-12-25",
+      "readingTime": 7,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "AI chatbots",
+        "medical advice",
+        "patient safety",
+        "sycophancy",
+        "Science",
+        "healthcare"
+      ],
+      "url": "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html",
+      "image": "assets/images/articles/people/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.svg"
     }
   ],
   "researchPages": [
@@ -918,6 +941,46 @@
       "source": "https://www.iea.org/reports/rare-earth-elements/executive-summary",
       "citedIn": [
         "articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html"
+      ]
+    },
+    {
+      "name": "Aakash Reddy & Pranav Rajpurkar",
+      "title": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance — Science (24 December 2026)",
+      "url": "research/reddy-rajpurkar-science-medical-advice.html",
+      "image": "assets/images/research/reddy-rajpurkar-science-medical-advice.svg",
+      "source": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "citedIn": [
+        "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html"
+      ]
+    },
+    {
+      "name": "Harvard Medical School",
+      "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance (24 December 2026)",
+      "url": "research/harvard-medical-school-chatbot-study.html",
+      "image": "assets/images/research/harvard-medical-school-chatbot-study.svg",
+      "source": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
+      "citedIn": [
+        "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html"
+      ]
+    },
+    {
+      "name": "Science (News)",
+      "title": "AI Medical Advice Can Turn Dangerous When Patients Push Back — Science News (24 December 2026)",
+      "url": "research/science-news-medical-advice-pushback.html",
+      "image": "assets/images/research/science-news-medical-advice-pushback.svg",
+      "source": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+      "citedIn": [
+        "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html"
+      ]
+    },
+    {
+      "name": "AAAS / SciMex",
+      "title": "The Longer You Talk to an AI Chatbot, the Worse Its Medical Advice Gets (25 December 2026)",
+      "url": "research/aaas-scimex-chatbot-medical-advice.html",
+      "image": "assets/images/research/aaas-scimex-chatbot-medical-advice.svg",
+      "source": "https://www.scimex.org/newsfeed/the-longer-you-talk-to-an-ai-chatbot-the-worse-its-medical-advice-gets",
+      "citedIn": [
+        "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html"
       ]
     }
   ]
