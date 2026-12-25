@@ -1,49 +1,50 @@
 #!/usr/bin/env python3
-"""Compact HUMAN -> 4 strings -> AI circle logo for the top header.
+"""Compact HUMAN one beat -> 6 strings -> AI orbit logo, top header.
 
-Same chosen design as the homepage hero sign, reduced to menu-bar size:
-gold/white HUMAN heartbeat on the left, four strings (gold, beige, light
-blue, blue) into a dashed AI circle. The beat is strictly sequential
-(aik tartib se): heartbeat -> string 1, heartbeat -> string 2, heartbeat
--> string 3, heartbeat -> string 4, loop. SMIL begin offsets keep only
-one string active at a time (Android/in-app browsers, no cached-CSS
-dependency). Idempotent. Run after regeneration / human_ai_sign.py.
+One beat from HUMAN converts into six strings, each carrying its own beat one by one in sequence, then a beat orbits around the AI circle passing its 4 corners. Smooth spline SMIL. Idempotent. Run after regeneration / human_ai_sign.py.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-headerlogo1"
+CSS_VER = "20261225-6strings-orbit1"
 
 ECG = "M3 29h11q3-5 6 0h6l3 4 6-18 7 28 4-14q4-7 8 0h6"
 STRINGS = [
-    ("M60 25 C76 15 90 15 104 22", "#E8A33D"),
-    ("M60 28 C77 23 91 23 103 27", "#FFF3D6"),
-    ("M60 31 C77 35 91 35 103 32", "#A8D8F0"),
-    ("M60 34 C76 44 90 43 104 37", "#38BDF8"),
+    ("M60 29 C76 19 90 17 104 20", "#E8A33D"),
+    ("M60 29 C77 23 91 22 103 24", "#F2C063"),
+    ("M60 29 C77 27 91 27 103 28", "#FFF3D6"),
+    ("M60 29 C77 31 91 31 103 31", "#CDEBFF"),
+    ("M60 29 C77 35 91 36 103 35", "#7DD3FC"),
+    ("M60 29 C76 39 90 41 104 39", "#38BDF8"),
 ]
 
-CYCLE = 8.8
+# Same timeline as hero: one HUMAN beat, six strings one by one,
+# then orbit around the AI circle's 4 corners. 11.0s loop.
+CYCLE = 11.0
 ECG_DUR = 1.0
-STRING_DUR = 1.2
-BEAT = ECG_DUR + STRING_DUR
+STRING_DUR = 1.0
+ORBIT_BEGIN = ECG_DUR + 6 * STRING_DUR
+ORBIT_DUR = 3.6
 
 
 def _frac(t):
     return f"{t / CYCLE:.4f}"
 
 
-def _travel(path, begin, seg, r, fill, stroke=None, max_opacity=1):
+def _travel(path, begin, seg, r, fill, stroke=None, max_opacity=1, cls=None):
     end = _frac(seg)
     stroke_attr = f' stroke="{stroke}" stroke-width="1.4"' if stroke else ""
+    cls_attr = f' class="{cls}"' if cls else ""
     return (
-        f'<circle r="{r}" fill="{fill}"{stroke_attr} opacity="0">'
+        f'<circle{cls_attr} r="{r}" fill="{fill}"{stroke_attr} opacity="0">'
         f'<animate attributeName="opacity" values="0;{max_opacity};{max_opacity};0;0" '
         f'keyTimes="0;{_frac(0.08)};{_frac(seg - 0.08)};{end};1" '
         f'dur="{CYCLE}s" begin="{begin:.1f}s" repeatCount="indefinite"/>'
         f'<animateMotion dur="{CYCLE}s" begin="{begin:.1f}s" '
-        f'repeatCount="indefinite" calcMode="linear" '
-        f'keyPoints="0;1;1" keyTimes="0;{end};1" path="{path}"/>'
+        f'repeatCount="indefinite" calcMode="spline" '
+        f'keyPoints="0;1;1" keyTimes="0;{end};1" '
+        f'keySplines="0.42 0 0.58 1;0 0 1 1" path="{path}"/>'
         f'</circle>')
 
 
@@ -58,20 +59,17 @@ def _highlight(path, begin, seg, colour, width):
 
 
 def _ecg_beats():
-    out = []
-    for i in range(4):
-        begin = i * BEAT
-        out.append(_highlight(ECG, begin, ECG_DUR, "#FFFBEF", 4.6))
-        out.append(_travel(ECG, begin, ECG_DUR, 6.5, "#E8A33D", max_opacity=.35))
-        out.append(_travel(ECG, begin, ECG_DUR, 3.4, "#FFFBEF"))
-    return "".join(out)
+    """ONE beat from HUMAN at the start of each cycle."""
+    return (_highlight(ECG, 0, ECG_DUR, "#FFFBEF", 4.6)
+            + _travel(ECG, 0, ECG_DUR, 6.5, "#E8A33D", max_opacity=.35)
+            + _travel(ECG, 0, ECG_DUR, 3.4, "#FFFBEF"))
 
 
 def _strings():
     out = []
     for i, (d, c) in enumerate(STRINGS):
-        begin = i * BEAT + ECG_DUR
-        out.append(f'<path d="{d}" stroke="{c}" stroke-width="2.1" fill="none" stroke-linecap="round"/>')
+        begin = ECG_DUR + i * STRING_DUR
+        out.append(f'<path d="{d}" stroke="{c}" stroke-width="1.9" fill="none" stroke-linecap="round"/>')
         out.append(_highlight(d, begin, STRING_DUR, c, 4.8))
         out.append(_travel(d, begin, STRING_DUR, 6, c, max_opacity=.35))
         out.append(_travel(d, begin, STRING_DUR, 3.2, "#FFFBEF", stroke=c))
@@ -86,14 +84,47 @@ LINKS = "M101 14L118 29L135 14M101 44L118 29L135 44M118 8V50M101 14V44M135 14V44
 def _nodes():
     out = []
     for i, (x, y) in enumerate(NODES):
-        begin = f"{i * 1.1:.1f}s"
+        begin = f"{i * 1.4:.1f}s"
         out.append(
             f'<circle cx="{x}" cy="{y}" r="3.4" fill="#0B1B33" stroke="#7DD3FC" stroke-width="1.6">'
             f'<animate attributeName="r" values="3.4;4.6;3.4;3.4" keyTimes="0;.06;.12;1" '
-            f'dur="8.8s" begin="{begin}" repeatCount="indefinite"/></circle>'
+            f'dur="{CYCLE}s" begin="{begin}" repeatCount="indefinite"/></circle>'
             f'<circle cx="{x}" cy="{y}" r="1.3" fill="#FFF3D6"/>')
     return "".join(out)
 
+
+
+ORBIT = "M118 2 A27 27 0 1 1 117.9 2"
+CORNERS = [(137, 10), (137, 48), (99, 48), (99, 10)]  # NE SE SW NW
+
+def _orbit():
+    out = []
+    for i, (x, y) in enumerate(CORNERS):
+        hit = ORBIT_BEGIN + ORBIT_DUR * (2 * i + 1) / 8
+        out.append(
+            f'<circle class="ai-corner" cx="{x}" cy="{y}" r="2.6" fill="#0B1B33" '
+            f'stroke="#7DD3FC" stroke-width="1.4">'
+            f'<animate attributeName="r" values="2.6;2.6;4.6;2.6;2.6" '
+            f'keyTimes="0;{_frac(hit - .18)};{_frac(hit)};{_frac(hit + .35)};1" '
+            f'dur="{CYCLE}s" repeatCount="indefinite"/></circle>')
+    out.append(_travel(ORBIT, ORBIT_BEGIN, ORBIT_DUR, 5.5, "#38BDF8",
+                       max_opacity=.35, cls="orbit-beat"))
+    out.append(_travel(ORBIT, ORBIT_BEGIN, ORBIT_DUR, 2.9, "#FFFBEF",
+                       stroke="#38BDF8", cls="orbit-beat"))
+    return "".join(out)
+
+def _medallion_glow():
+    vals, times = ["0"], ["0"]
+    for i in range(6):
+        hit = ECG_DUR + (i + 1) * STRING_DUR
+        vals += ["0", ".9", "0"]
+        times += [_frac(hit - .25), _frac(hit), _frac(hit + .3)]
+    vals.append("0"); times.append("1")
+    return (f'<circle cx="118" cy="29" r="13.5" fill="none" stroke="#FFF3D6" '
+            f'stroke-width="2" opacity="0">'
+            f'<animate attributeName="opacity" values="{";".join(vals)}" '
+            f'keyTimes="{";".join(times)}" dur="{CYCLE}s" '
+            f'repeatCount="indefinite"/></circle>')
 
 LOGO = (
     '<svg class="logo-mark human-ai-logo" viewBox="0 0 150 58" aria-hidden="true" focusable="false">'
@@ -122,17 +153,13 @@ LOGO = (
     f'stroke-linejoin="round" stroke-width="2.7"/>'
     + _ecg_beats() +
     '<circle cx="35" cy="15" r="3.6" fill="#FFF3D6">'
-    '<animate attributeName="r" values="3.6;3.6;5.6;3.6;3.6" keyTimes="0;.32;.48;.64;1" '
-    'dur="2.2s" repeatCount="indefinite"/></circle>'
-    # four strings into the AI centre, one beat at a time
+    f'<animate attributeName="r" values="3.6;5.6;3.6;3.6" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" '
+    f'dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
+    # six strings into the AI centre, one beat each in sequence
     + _strings() +
     # AI centre medallion, glows as each string's beat arrives
     '<circle cx="118" cy="29" r="12.5" fill="#071426" stroke="url(#hlRing)" stroke-width="1.8"/>'
-    '<circle cx="118" cy="29" r="13.5" fill="none" stroke="#FFF3D6" stroke-width="2" opacity="0">'
-    '<animate attributeName="opacity" values="0;0;.9;0" keyTimes="0;.8;.95;1" '
-    'dur="2.2s" repeatCount="indefinite"/>'
-    '<animate attributeName="r" values="12.5;12.5;15;16" keyTimes="0;.8;.95;1" '
-    'dur="2.2s" repeatCount="indefinite"/></circle>'
+    + _medallion_glow() + _orbit() +
     '<text x="118" y="34" text-anchor="middle" font-family="Georgia,serif" '
     'font-size="12.5" font-weight="bold" fill="#F3E9CF">AI</text>'
     '</svg>'
@@ -140,7 +167,7 @@ LOGO = (
 
 CSS = """
 /* ===== HEADER HUMAN -> AI LOGO (2026-12-25) =====
-   Same 4-strings AI-circle design as the hero sign, small in the top
+   Same 6-strings AI-orbit design as the hero sign, small in the top
    menu bar, live sequential beat. Hero sign unchanged. */
 .logo-mark.human-ai-logo{width:98px;height:auto;flex:0 0 auto;overflow:visible;
  filter:drop-shadow(0 0 7px rgba(240,199,94,.45)) drop-shadow(0 0 9px rgba(56,189,248,.3))}

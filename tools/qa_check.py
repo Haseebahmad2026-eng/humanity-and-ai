@@ -207,20 +207,29 @@ for f in html_files:
 if "PROFESSIONAL MENU BAR" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
     errors.append("style.css: professional menu bar CSS missing")
 
-# Header HUMAN -> AI logo: same 4-strings AI-circle design, small, live
-# sequential beat (string begins at 1.0/3.2/5.4/7.6s of the 8.8s cycle);
-# hero sign kept on homepage.
+# Header HUMAN -> AI logo: one HUMAN beat -> 6 strings (begins
+# 1.0/2.0/3.0/4.0/5.0/6.0s) -> orbit beat around AI 4 corners
+# (begin 7.0s), 11.0s cycle; hero sign kept on homepage.
 for f in html_files:
     t = f.read_text(encoding="utf-8")
     head = t.split("</header>")[0]
     if head.count('class="logo-mark human-ai-logo"') != 1:
         errors.append(f"{f.relative_to(ROOT)}: header human-ai logo missing/duplicated")
-    for begin in ('begin="1.0s"','begin="3.2s"','begin="5.4s"','begin="7.6s"'):
+    for begin in ('begin="1.0s"','begin="2.0s"','begin="3.0s"','begin="4.0s"','begin="5.0s"','begin="6.0s"','begin="7.0s"'):
         if begin not in head:
-            errors.append(f"{f.relative_to(ROOT)}: header logo sequential beat {begin} missing")
+            errors.append(f"{f.relative_to(ROOT)}: header logo 6-strings/orbit beat {begin} missing")
             break
-if 'class="orb pulse-hero human-ai-sign"' not in (ROOT / "index.html").read_text(encoding="utf-8"):
+    if 'class="orbit-beat"' not in head or head.count('class="ai-corner"') != 4:
+        errors.append(f"{f.relative_to(ROOT)}: header logo AI orbit/4 corners missing")
+_idx = (ROOT / "index.html").read_text(encoding="utf-8")
+if 'class="orb pulse-hero human-ai-sign"' not in _idx:
     errors.append("index.html: hero human-ai sign missing (must keep)")
+for begin in ('begin="1.0s"','begin="2.0s"','begin="3.0s"','begin="4.0s"','begin="5.0s"','begin="6.0s"','begin="7.0s"'):
+    if _idx.count(begin) < 2:
+        errors.append(f"index.html: hero 6-strings/orbit beat {begin} missing")
+        break
+if 'class="orbit-beat"' not in _idx or _idx.count('class="ai-corner"') < 4:
+    errors.append("index.html: hero AI orbit/4 corners missing")
 if "HEADER HUMAN -> AI LOGO" not in (ROOT / "assets/css/style.css").read_text(encoding="utf-8"):
     errors.append("style.css: header human-ai logo CSS missing")
 

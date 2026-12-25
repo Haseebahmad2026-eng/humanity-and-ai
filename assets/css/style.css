@@ -1102,7 +1102,7 @@ header.site.scrolled .nav{padding-top:9px}
 @media print{.human-ai-sign{box-shadow:none}}
 
 /* ===== HEADER HUMAN -> AI LOGO (2026-12-25) =====
-   Same 4-strings AI-circle design as the hero sign, small in the top
+   Same 6-strings AI-orbit design as the hero sign, small in the top
    menu bar, live sequential beat. Hero sign unchanged. */
 .logo-mark.human-ai-logo{width:98px;height:auto;flex:0 0 auto;overflow:visible;
  filter:drop-shadow(0 0 7px rgba(240,199,94,.45)) drop-shadow(0 0 9px rgba(56,189,248,.3))}

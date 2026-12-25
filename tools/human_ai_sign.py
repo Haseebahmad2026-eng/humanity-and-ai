@@ -1,55 +1,55 @@
 #!/usr/bin/env python3
-"""HUMAN heartbeat -> 4 strings -> AI circle hero sign (2026-12-25).
+"""HUMAN one beat -> 6 strings -> AI circle orbit hero sign (2026-12-25).
 
-Recreates Asher's chosen screenshot design as a crisp animated SVG:
-gold/white ECG on the left labelled HUMAN, four strings (gold, beige,
-light blue, blue) flowing into a large dashed-ring circle with network
-nodes and an AI centre, INTELLIGENCE below. The beat runs in strict
-sequence (aik tartib se): heartbeat, then string 1, heartbeat, then
-string 2, heartbeat, then string 3, heartbeat, then string 4, loop.
-SMIL begin offsets + keyPoints keep only one string active at a time
-(works in Android/in-app browsers without depending on cached CSS).
+One beat from HUMAN converts into six strings, each string carrying its own beat one by one in sequence, then a beat keeps orbiting around the AI circle passing its 4 corners (each corner flashes as the beat reaches it), smooth spline SMIL (Android/in-app browsers, no cached-CSS dependency).
 Idempotent. Run after regeneration.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CSS_VER = "20261225-headerlogo1"
+CSS_VER = "20261225-6strings-orbit1"
 
 ECG = "M18 208h42q10-16 20 0h22l9 12 17-82 19 118 12-48q12-22 24 0h24"
 STRINGS = [
-    ("M207 192 C285 150 365 150 448 186", "#E8A33D"),
-    ("M207 204 C290 182 370 182 446 202", "#FFF3D6"),
-    ("M207 216 C290 232 370 232 446 218", "#A8D8F0"),
-    ("M207 228 C285 268 365 266 448 234", "#38BDF8"),
+    ("M207 208 C285 168 365 156 450 172", "#E8A33D"),
+    ("M207 208 C288 184 368 178 448 188", "#F2C063"),
+    ("M207 208 C290 198 370 196 447 202", "#FFF3D6"),
+    ("M207 208 C290 218 370 220 447 216", "#CDEBFF"),
+    ("M207 208 C288 232 368 238 448 230", "#7DD3FC"),
+    ("M207 208 C285 248 365 260 450 246", "#38BDF8"),
 ]
 
-# Sequential timeline: 4 beats x 2.2s = 8.8s loop.
-# Each beat: ECG dot 0.0-1.0s, then ONLY that beat's string 1.0-2.2s.
-CYCLE = 8.8
+# Timeline (11.0s loop, smooth professional): ONE beat from HUMAN
+# (0-1.0s), then it converts into SIX strings, each string carrying its
+# own beat one by one in sequence (1.0-7.0s), then a beat orbits around
+# the AI circle passing its 4 corners (7.0-10.6s), brief pause, loop.
+CYCLE = 11.0
 ECG_DUR = 1.0
-STRING_DUR = 1.2
-BEAT = ECG_DUR + STRING_DUR
+STRING_DUR = 1.0
+ORBIT_BEGIN = ECG_DUR + 6 * STRING_DUR
+ORBIT_DUR = 3.6
 
 def _frac(t):
     return f"{t / CYCLE:.4f}"
 
-def _travel(path, begin, seg, r, fill, stroke=None, sw=2, max_opacity=1):
+def _travel(path, begin, seg, r, fill, stroke=None, sw=2, max_opacity=1, cls=None):
     """Dot that travels `path` only during [begin, begin+seg] of each
-    8.8s cycle and is invisible the rest of the cycle."""
+    11.0s cycle and is invisible the rest of the cycle."""
     end = _frac(seg)
     fade_in = _frac(min(0.08, seg / 4))
     fade_out = _frac(max(seg - 0.08, seg / 2))
     stroke_attr = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ""
+    cls_attr = f' class="{cls}"' if cls else ""
     return (
-        f'<circle r="{r}" fill="{fill}"{stroke_attr} opacity="0">'
+        f'<circle{cls_attr} r="{r}" fill="{fill}"{stroke_attr} opacity="0">'
         f'<animate attributeName="opacity" values="0;{max_opacity};{max_opacity};0;0" '
         f'keyTimes="0;{fade_in};{fade_out};{end};1" '
         f'dur="{CYCLE}s" begin="{begin:.1f}s" repeatCount="indefinite"/>'
         f'<animateMotion dur="{CYCLE}s" begin="{begin:.1f}s" '
-        f'repeatCount="indefinite" calcMode="linear" '
-        f'keyPoints="0;1;1" keyTimes="0;{end};1" path="{path}"/>'
+        f'repeatCount="indefinite" calcMode="spline" '
+        f'keyPoints="0;1;1" keyTimes="0;{end};1" '
+        f'keySplines="0.42 0 0.58 1;0 0 1 1" path="{path}"/>'
         f'</circle>')
 
 def _highlight(path, begin, seg, colour, width):
@@ -63,21 +63,16 @@ def _highlight(path, begin, seg, colour, width):
         f'dur="{CYCLE}s" begin="{begin:.1f}s" repeatCount="indefinite"/></path>')
 
 def _ecg_beats():
-    """One ECG beat before each string, in sequence."""
-    out = []
-    for i in range(4):
-        begin = i * BEAT
-        out.append(_highlight(ECG, begin, ECG_DUR, "#FFFBEF", 8))
-        out.append(_travel(ECG, begin, ECG_DUR, 13, "#E8A33D", max_opacity=.35))
-        # glow dot uses low opacity via a second, smaller white core on top
-        out.append(_travel(ECG, begin, ECG_DUR, 7, "#FFFBEF"))
-    return "".join(out)
+    """ONE beat from HUMAN at the start of each cycle."""
+    return (_highlight(ECG, 0, ECG_DUR, "#FFFBEF", 8)
+            + _travel(ECG, 0, ECG_DUR, 13, "#E8A33D", max_opacity=.35)
+            + _travel(ECG, 0, ECG_DUR, 7, "#FFFBEF"))
 
 def _strings():
     out = []
     for i, (d, c) in enumerate(STRINGS):
-        begin = i * BEAT + ECG_DUR  # string starts right after its beat
-        out.append(f'<path d="{d}" stroke="{c}" stroke-width="4" fill="none" stroke-linecap="round"/>')
+        begin = ECG_DUR + i * STRING_DUR  # strings one by one, in sequence
+        out.append(f'<path d="{d}" stroke="{c}" stroke-width="3.6" fill="none" stroke-linecap="round"/>')
         out.append(_highlight(d, begin, STRING_DUR, c, 9))
         out.append(_travel(d, begin, STRING_DUR, 12, c, max_opacity=.35))
         out.append(_travel(d, begin, STRING_DUR, 6.5, "#FFFBEF", stroke=c, sw=2.5))
@@ -92,18 +87,65 @@ LINKS = ("M392 118L478 208L564 118M392 298L478 208L564 298"
 def _nodes():
     out = []
     for i, (x, y) in enumerate(NODES):
-        begin = f"{i * 1.1:.1f}s"
+        begin = f"{i * 1.4:.1f}s"
         out.append(
             f'<circle cx="{x}" cy="{y}" r="13" fill="#38BDF8" opacity=".16"/>'
             f'<circle cx="{x}" cy="{y}" r="7" fill="#0B1B33" stroke="#7DD3FC" stroke-width="3">'
-            f'<animate attributeName="r" values="7;9.5;7;7" keyTimes="0;.06;.12;1" dur="8.8s" begin="{begin}" repeatCount="indefinite"/></circle>'
+            f'<animate attributeName="r" values="7;9.5;7;7" keyTimes="0;.06;.12;1" dur="{CYCLE}s" begin="{begin}" repeatCount="indefinite"/></circle>'
             f'<circle cx="{x}" cy="{y}" r="2.6" fill="#FFF3D6"/>')
     return "".join(out)
+
+
+# Orbit around the AI circle (centre 478,208, r=166): the beat keeps
+# running around it, passing the 4 corners (diagonals), each corner
+# flashing as the beat reaches it.
+ORBIT = "M478 42 A166 166 0 1 1 477.9 42"
+CORNERS = [(595, 91), (595, 325), (361, 325), (361, 91)]  # NE SE SW NW
+
+def _orbit():
+    out = [f'<circle cx="478" cy="208" r="166" fill="none" stroke="#7DD3FC" '
+           f'stroke-width="3" opacity="0">'
+           f'<animate attributeName="opacity" values="0;0;.45;.45;0;0" '
+           f'keyTimes="0;{_frac(ORBIT_BEGIN)};{_frac(ORBIT_BEGIN + .3)};'
+           f'{_frac(ORBIT_BEGIN + ORBIT_DUR - .3)};{_frac(ORBIT_BEGIN + ORBIT_DUR)};1" '
+           f'dur="{CYCLE}s" repeatCount="indefinite"/></circle>']
+    for i, (x, y) in enumerate(CORNERS):
+        # clockwise from top: corners reached at 1/8, 3/8, 5/8, 7/8 of orbit
+        hit = ORBIT_BEGIN + ORBIT_DUR * (2 * i + 1) / 8
+        out.append(
+            f'<circle class="ai-corner" cx="{x}" cy="{y}" r="9" fill="#0B1B33" '
+            f'stroke="#7DD3FC" stroke-width="3">'
+            f'<animate attributeName="r" values="9;9;16;9;9" '
+            f'keyTimes="0;{_frac(hit - .18)};{_frac(hit)};{_frac(hit + .35)};1" '
+            f'dur="{CYCLE}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="stroke" values="#7DD3FC;#7DD3FC;#FFF3D6;#7DD3FC;#7DD3FC" '
+            f'keyTimes="0;{_frac(hit - .18)};{_frac(hit)};{_frac(hit + .35)};1" '
+            f'dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
+            f'<circle cx="{x}" cy="{y}" r="3" fill="#FFF3D6"/>')
+    out.append(_travel(ORBIT, ORBIT_BEGIN, ORBIT_DUR, 15, "#38BDF8",
+                       max_opacity=.35, cls="orbit-beat"))
+    out.append(_travel(ORBIT, ORBIT_BEGIN, ORBIT_DUR, 7.5, "#FFFBEF",
+                       stroke="#38BDF8", sw=3, cls="orbit-beat"))
+    return "".join(out)
+
+def _medallion_glow():
+    """AI centre glows as each of the six string beats arrives."""
+    vals, times = ["0"], ["0"]
+    for i in range(6):
+        hit = ECG_DUR + (i + 1) * STRING_DUR
+        vals += ["0", ".9", "0"]
+        times += [_frac(hit - .25), _frac(hit), _frac(hit + .3)]
+    vals.append("0"); times.append("1")
+    return (f'<circle cx="478" cy="208" r="56" fill="none" stroke="#FFF3D6" '
+            f'stroke-width="4" opacity="0">'
+            f'<animate attributeName="opacity" values="{";".join(vals)}" '
+            f'keyTimes="{";".join(times)}" dur="{CYCLE}s" '
+            f'repeatCount="indefinite"/></circle>')
 
 SIGN = (
     '<div class="orb pulse-hero human-ai-sign">'
     '<svg viewBox="-6 0 652 420" role="img" '
-    'aria-label="A human heartbeat pulse flowing through four strings into an AI intelligence circle">'
+    'aria-label="One human heartbeat beat converting into six strings, each carrying its own beat in sequence into an AI intelligence circle, then a beat orbiting around its four corners">'
     '<defs>'
     '<radialGradient id="haCircle" cx="50%" cy="42%">'
     '<stop offset="0%" stop-color="#1D3A66"/><stop offset="62%" stop-color="#10233F"/>'
@@ -132,20 +174,17 @@ SIGN = (
     f'<path d="{ECG}" stroke="url(#haEcg)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>'
     + _ecg_beats() +
     '<circle cx="128" cy="138" r="8" fill="#FFF3D6">'
-    '<animate attributeName="r" values="8;8;13;8;8" keyTimes="0;.32;.48;.64;1" dur="2.2s" repeatCount="indefinite"/>'
-    '<animate attributeName="opacity" values=".7;.7;1;.7;.7" keyTimes="0;.32;.48;.64;1" dur="2.2s" repeatCount="indefinite"/></circle>'
+    f'<animate attributeName="r" values="8;13;8;8" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" dur="{CYCLE}s" repeatCount="indefinite"/>'
+    f'<animate attributeName="opacity" values=".7;1;.7;.7" keyTimes="0;{_frac(.55)};{_frac(1.0)};1" dur="{CYCLE}s" repeatCount="indefinite"/></circle>'
     '<text x="112" y="300" text-anchor="middle" font-family="Arial,sans-serif" '
     'font-size="19" letter-spacing="6" fill="#E8DCC3">HUMAN</text>'
-    # four strings into the AI centre
+    # six strings into the AI centre, one beat each in sequence
     + _strings() +
     # AI centre
     '<circle cx="478" cy="208" r="52" fill="#071426" stroke="url(#haRing)" stroke-width="3.4"/>'
     '<circle cx="478" cy="208" r="42" fill="none" stroke="#38BDF8" stroke-width="1.6" '
     'stroke-dasharray="4 6" opacity=".55"/>'
-    # AI medallion glows as each string's beat arrives (end of each 2.2s beat)
-    '<circle cx="478" cy="208" r="56" fill="none" stroke="#FFF3D6" stroke-width="4" opacity="0">'
-    '<animate attributeName="opacity" values="0;0;.9;0" keyTimes="0;.8;.95;1" dur="2.2s" repeatCount="indefinite"/>'
-    '<animate attributeName="r" values="52;52;60;64" keyTimes="0;.8;.95;1" dur="2.2s" repeatCount="indefinite"/></circle>'
+    + _medallion_glow() + _orbit() +
     '<text x="478" y="226" text-anchor="middle" font-family="Georgia,serif" '
     'font-size="46" font-weight="bold" fill="#F3E9CF">AI</text>'
     '<text x="478" y="398" text-anchor="middle" font-family="Arial,sans-serif" '
