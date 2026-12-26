@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "articles": [
     {
       "title": "The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside",
@@ -588,6 +588,29 @@
       ],
       "url": "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html",
       "image": "assets/images/articles/people/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.svg"
+    },
+    {
+      "title": "Pay Your Own Electric Bill: New York Draws a Line Under the AI Data Center Boom",
+      "subtitle": "New York has signed the toughest data center law in America: Big Tech must pay its own power costs, run mostly on renewable energy, and win over the towns it builds in. Industry calls it a threat to jobs; environmentalists call it too weak. Both reactions tell you why this law matters far beyond one state.",
+      "summary": "Governor Kathy Hochul signed the Responsible Data Center Development Act this week. Data centers of 20 megawatts or more lose state tax breaks and must get at least 70% of their energy from renewable sources by 2040; hyperscale sites of 36 megawatts or more face public hearings, binding community deals and a fund of at least $1 million per megawatt, while a building pause runs through 2027. Business groups warn of lost jobs and investment; environmental groups say the final law was weakened. Behind the argument sits a hard number: data centers already use about 1.5% of the world's electricity, and the IEA expects that share to roughly double by 2030.",
+      "category": "AI News & Discoveries",
+      "categorySlug": "ai-news-discoveries",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2026-12-26",
+      "updatedDate": "2026-12-26",
+      "readingTime": 8,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "data centers",
+        "AI energy",
+        "New York",
+        "electricity bills",
+        "renewable energy",
+        "Big Tech"
+      ],
+      "url": "articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html",
+      "image": "assets/images/articles/people/pay-your-own-electric-bill-new-york-data-center-law-ai.svg"
     }
   ],
   "researchPages": [
@@ -981,6 +1004,46 @@
       "source": "https://www.scimex.org/newsfeed/the-longer-you-talk-to-an-ai-chatbot-the-worse-its-medical-advice-gets",
       "citedIn": [
         "articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html"
+      ]
+    },
+    {
+      "name": "Governor Kathy Hochul's Office",
+      "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law (December 2026)",
+      "url": "research/ny-governor-data-center-law.html",
+      "image": "assets/images/research/ny-governor-data-center-law.svg",
+      "source": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "citedIn": [
+        "articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html"
+      ]
+    },
+    {
+      "name": "New York Post",
+      "title": "Hochul Cuts Deal to Expand NY's AI Data Center Ban — and Extends It 6 More Months (24 December 2026)",
+      "url": "research/ny-post-data-center-ban-deal.html",
+      "image": "assets/images/research/ny-post-data-center-ban-deal.svg",
+      "source": "https://nypost.com/2026/12/24/us-news/hochul-cuts-deal-to-expand-nys-ai-data-center-ban/",
+      "citedIn": [
+        "articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html"
+      ]
+    },
+    {
+      "name": "International Energy Agency",
+      "title": "Energy and AI — Energy Demand from AI (IEA)",
+      "url": "research/iea-energy-and-ai-data-centres.html",
+      "image": "assets/images/research/iea-energy-and-ai-data-centres.svg",
+      "source": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "citedIn": [
+        "articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html"
+      ]
+    },
+    {
+      "name": "Congressional Research Service",
+      "title": "Data Centers and Their Energy Consumption: Frequently Asked Questions (CRS, citing Lawrence Berkeley National Laboratory)",
+      "url": "research/crs-data-centers-energy-consumption.html",
+      "image": "assets/images/research/crs-data-centers-energy-consumption.svg",
+      "source": "https://www.everycrsreport.com/reports/R48646.html",
+      "citedIn": [
+        "articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html"
       ]
     }
   ]
