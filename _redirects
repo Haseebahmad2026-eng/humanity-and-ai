@@ -4,3 +4,4 @@
 /promotion/* /404.html 404
 /*.md /404.html 404
 /.git/* /404.html 404
+/articles/benefits-of-ai-technology.html /articles/benefits-of-ai-for-humanity.html 301
