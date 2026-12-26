@@ -154,8 +154,11 @@ for f in html_files:
     if not pub_links or pub_links[-1].strip() != "Contact Us":
         errors.append(f"{f.relative_to(ROOT)}: Contact Us is not last in footer Publication links")
 _about = (ROOT / "about.html").read_text(encoding="utf-8")
-if re.search(r'>\s*Follow\s*<', _about) or ">RSS Feed<" in _about:
-    errors.append("about.html: Follow/RSS Feed element must be removed")
+# Visible RSS Feed/Follow removed from menu/footer on ALL pages (owner 2026-12-26); rss.xml + head alternate kept for SEO.
+for f in html_files:
+    _t = f.read_text(encoding="utf-8")
+    if ">RSS Feed<" in _t or re.search(r'<h[23]>Follow</h[23]>', _t):
+        errors.append(f"{f.relative_to(ROOT)}: visible Follow/RSS Feed element must be removed")
 if not (ROOT / "rss.xml").exists():
     errors.append("rss.xml missing (keep feed file for SEO)")
 

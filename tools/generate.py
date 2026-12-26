@@ -168,9 +168,9 @@ def head(title, description, path, depth, og_type="website", extra=""):
 <main id="main">
 """
 
-def foot(depth, follow=True):
+def foot(depth, follow=False):  # visible RSS/Follow removed by owner order 2026-12-26; rss.xml kept for SEO
     r = rel(depth)
-    follow_col = f'<div><h3>Follow</h3><a href="{r}rss.xml">RSS Feed</a></div>' if follow else ""
+    follow_col = ""  # no visible RSS Feed in menu/footer
     return f"""</main>
 <footer class="site"><div class="wrap">
 <div class="cols">
