@@ -1,0 +1,29 @@
+# The AI Pulse
+
+> Independent research magazine on how artificial intelligence affects humanity — jobs, healthcare, education, privacy, economy and our future. Evidence, limitations and opposing viewpoints in every article.
+
+Homepage: https://the-ai-pulse.pages.dev/
+RSS: https://the-ai-pulse.pages.dev/rss.xml
+Sitemap: https://the-ai-pulse.pages.dev/sitemap.xml
+
+## Latest articles
+- [Pay Your Own Electric Bill: New York Draws a Line Under the AI Data Center Boom](https://the-ai-pulse.pages.dev/articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html): Governor Kathy Hochul signed the Responsible Data Center Development Act this week. Data centers of 20 megawatts or more lose state tax breaks and must get at least 70% of their en
+- [The Chips, the CEO and the Questions: Inside the NVIDIA Scandal](https://the-ai-pulse.pages.dev/articles/nvidia-scandal-chips-ceo-and-questions.html): NVIDIA's delayed quarterly filing disclosed federal and state investigations, a grand jury subpoena, at least eight shareholder lawsuits and possible export-control penalties. Sepa
+- [The Chip Wall Gets Higher: America's New AI Export Law and China's Rare-Earth Answer](https://the-ai-pulse.pages.dev/articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html): President Trump says he will sign the U.S. AI chip export package passed 331–0 by the House after unanimous Senate approval. China has promised countermeasures and is reported to b
+- [The Doctor Who Agrees With You: AI Chatbots Abandon Safe Medical Advice When Patients Push Back](https://the-ai-pulse.pages.dev/articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html): Researchers led by Aakash Reddy and Pranav Rajpurkar tested leading AI chatbots across 360 simulated patient conversations. Safe advice fell from 96% of first replies to 17% by the
+- [The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside](https://the-ai-pulse.pages.dev/articles/ai-and-humanity.html): Artificial intelligence is not arriving as an invasion; it is settling in as infrastructure, inside schools, clinics, offices and governments. The evidence shows rapid adoption and
+- [Where AI Earns Its Keep: The Benefits You Can Actually Point To](https://the-ai-pulse.pages.dev/articles/benefits-of-ai-for-humanity.html): The strongest case for AI is not a forecast; it is a short list of things already measured in classrooms, clinics and storm warnings. Those gains are real, sometimes large, and alm
+- [The Danger Is Not the Robot. It Is the Rejection Letter Nobody Will Explain.](https://the-ai-pulse.pages.dev/articles/ai-risks.html): The most serious AI dangers are not speculative machines turning on their makers; they are ordinary harms, happening now, to people who often cannot appeal. Fraud, discrimination, 
+- [AI Is Not Taking Every Job. It Is Quietly Closing the Door Behind the Young.](https://the-ai-pulse.pages.dev/articles/ai-and-jobs.html): There is no evidence yet of economy-wide job destruction from AI, and strong evidence that work itself is being rearranged task by task. The sharpest measured harm is narrow and ge
+- [The Doctor Will See You Now — and, Thanks to AI, Actually Look at You](https://the-ai-pulse.pages.dev/articles/ai-in-healthcare.html): AI is entering medicine through the side door — notes, scans, scheduling and monitoring — rather than replacing doctors at the bedside. The best evidence shows real gains in time a
+- [The Homework Machine and the Child Who Still Has to Learn](https://the-ai-pulse.pages.dev/articles/ai-in-education.html): AI now helps a majority of American teenagers with schoolwork, yet the best classroom trial we have shows an unguarded chatbot can leave pupils worse off when it is taken away. The
+- [Gold Medals and Grid Puzzles: What AI Intelligence Really Looks Like](https://the-ai-pulse.pages.dev/articles/ai-vs-human-intelligence.html): AI systems now solve problems that would have humbled most humans a decade ago, from gold-standard Olympiad mathematics to coding tasks they could barely attempt two years earlier.
+- [Your Face Is Not a Readout: The Shaky Science of Emotion AI](https://the-ai-pulse.pages.dev/articles/can-machines-understand-human-emotions.html): Software can now sort a smile, a scowl and a shaky voice into labelled boxes with impressive speed, but a landmark review of more than a thousand studies found that facial movement
+- [The Friend Who Always Answers: AI, Loneliness and the People We Still Need](https://the-ai-pulse.pages.dev/articles/ai-and-the-future-of-human-relationships.html): A third of UK adults surveyed by the AI Security Institute had used AI for companionship or emotional support in the past year, and most American teenagers have tried an AI compani
+- [Every Safeguard Was Beaten: Can Humanity Still Control Advanced AI?](https://the-ai-pulse.pages.dev/articles/can-humanity-control-advanced-ai.html): The UK’s AI Security Institute, after two years testing more than thirty frontier systems, found capabilities doubling at a startling pace and a working jailbreak in every system i
+- [The Chatbot at the Kitchen Table: What AI Is Doing to Childhood](https://the-ai-pulse.pages.dev/articles/the-impact-of-ai-on-children-s-development.html): Most children in Britain and America now use AI chatbots, for homework and increasingly for company. Well-designed tutoring can help a child learn; an unsupervised companion that f
+
+## Categories
+- [All categories](https://the-ai-pulse.pages.dev/categories.html)
+- [Research library](https://the-ai-pulse.pages.dev/research.html)
+- [About](https://the-ai-pulse.pages.dev/about.html)

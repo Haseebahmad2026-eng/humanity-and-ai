@@ -32,6 +32,8 @@ Priority readers: USA, UK, Canada. Angles those readers search: AI and jobs in t
 
 - New — AI medical advice (US/UK/CA): The Doctor Who Agrees With You. A Science study found AI chatbots gave safe medical advice 96% of the time at first, but only 17% when patients pushed back. What that means before you ask a chatbot about symptoms: https://the-ai-pulse.pages.dev/articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html #AIHealth #PatientSafety #NHS #TheAIPulse
 
+- New — Pay Your Own Electric Bill: New York Draws a Line Under the AI Data Center Boom: Governor Kathy Hochul signed the Responsible Data Center Development Act this week. Data centers of 20 megawatts or more lose state tax breaks and must get at least 70% of their energy from renewable sources by 2040; hyp https://the-ai-pulse.pages.dev/articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html #AI #TheAIPulse
+
 ## Per-article share copy
 
 ### How Artificial Intelligence Is Changing Human Civilization
