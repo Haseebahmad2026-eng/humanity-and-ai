@@ -30,6 +30,8 @@ Priority readers: USA, UK, Canada. Angles those readers search: AI and jobs in t
 - Economy/cost of living: AI and the global economy — growth, prices and who gains: https://the-ai-pulse.pages.dev/articles/ai-and-the-global-economy.html
 - New — US chip law: The Chip Wall Gets Higher: America's New AI Export Law and China's Rare-Earth Answer. Trump says he will sign the U.S. AI chip export law passed 331-0 by Congress; China warns of countermeasures. Facts, risks and opposing views: https://the-ai-pulse.pages.dev/articles/chip-wall-america-ai-export-law-china-rare-earth-answer.html #AIChips #USChina #Semiconductors #TheAIPulse
 
+- New — AI medical advice (US/UK/CA): The Doctor Who Agrees With You. A Science study found AI chatbots gave safe medical advice 96% of the time at first, but only 17% when patients pushed back. What that means before you ask a chatbot about symptoms: https://the-ai-pulse.pages.dev/articles/the-doctor-who-agrees-with-you-ai-chatbots-abandon-safe-medical-advice.html #AIHealth #PatientSafety #NHS #TheAIPulse
+
 ## Per-article share copy
 
 ### How Artificial Intelligence Is Changing Human Civilization
