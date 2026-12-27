@@ -516,16 +516,25 @@ def seo_files(pages):
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm) + "\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
-    items = "".join(f"""<item><title>{esc(a['title'])}</title><link>{SITE_URL}/articles/{a['_file']}</link>
-<guid>{SITE_URL}/articles/{a['_file']}</guid><pubDate>{a['pubDate']}</pubDate>
-<description>{esc(a['summary'])}</description><category>{esc(CAT[a['category']][2])}</category></item>\n""" for a in PUBLISHED)
+    # Flipboard/RSS 2.0: RFC822 dates with timezone, dc:creator, image enclosure.
+    from datetime import datetime, timezone, timedelta
+    from email.utils import format_datetime
+    def _rfc(d):
+        return format_datetime(datetime.strptime(str(d), "%Y-%m-%d").replace(hour=14, tzinfo=timezone(timedelta(hours=5))))
+    def _item(a):
+        slug = a['_file'][:-5]
+        img = f"{SITE_URL}/og/{slug}.jpg"
+        return f"""<item><title>{esc(a['title'])}</title><link>{SITE_URL}/articles/{a['_file']}</link>
+<guid>{SITE_URL}/articles/{a['_file']}</guid><pubDate>{_rfc(a['pubDate'])}</pubDate>
+<description>{esc(a['summary'])}</description><category>{esc(CAT[a['category']][2])}</category><dc:creator>{esc(AUTHORS[a['author']][0])}</dc:creator><enclosure url="{img}" type="image/jpeg" length="0"/><media:content url="{img}" medium="image" type="image/jpeg"/></item>\n"""
+    items = "".join(_item(a) for a in PUBLISHED)
     if not items:
         items = f"""<item><title>The AI Pulse — first articles in editorial review</title><link>{SITE_URL}/articles.html</link>
-<guid>{SITE_URL}/articles.html</guid><pubDate>{TODAY}</pubDate>
+<guid>{SITE_URL}/articles.html</guid><pubDate>{_rfc(TODAY)}</pubDate>
 <description>Our first research articles are in editorial review and will appear here after human fact-checking and approval.</description></item>\n"""
     write("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>{esc(SITE_NAME)}</title><link>{SITE_URL}/</link>
-<description>{esc(TAGLINE)}</description><language>en</language><lastBuildDate>{TODAY}</lastBuildDate>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>{esc(SITE_NAME)}</title><link>{SITE_URL}/</link>
+<description>{esc(TAGLINE)}</description><language>en</language><atom:link href="{SITE_URL}/rss.xml" rel="self" type="application/rss+xml"/><lastBuildDate>{_rfc(TODAY)}</lastBuildDate>
 {items}</channel></rss>
 """)
     from security_harden import HEADERS as _H, REDIRECTS as _R, SECURITY_TXT as _S
