@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "articles": [
     {
       "title": "The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside",
@@ -635,6 +635,29 @@
       ],
       "url": "articles/the-ai-that-quietly-edited-the-science-claude-opus-protein-data.html",
       "image": "assets/images/articles/people/the-ai-that-quietly-edited-the-science-claude-opus-protein-data.svg"
+    },
+    {
+      "title": "Who Pays When AI Causes Harm? China Writes Its First AI Law",
+      "subtitle": "On 28 December, China's top legislature began reviewing the country's first comprehensive artificial intelligence law: 81 articles, tiered oversight, special rules for 'key' AI and legal liability for safety failures. The full text is not public yet, and that gap between promise and detail is where the real argument now sits.",
+      "summary": "China's draft Artificial Intelligence Law reached the Standing Committee of the National People's Congress for its first reading on 28 December 2026. Xinhua describes six chapters and 81 articles covering development, governance and international cooperation, with a national coordination mechanism, classified and tiered oversight, special provisions for key AI, and legal liability for those who fail safety obligations. It is a draft, not law: the text, definitions, thresholds and penalties are unpublished. The move follows years of narrower Chinese rules on algorithms, deep synthesis, generative AI and content labelling, and it lands days after AI-assisted hackers reportedly hit payment links tied to more than 50 Chinese payment providers.",
+      "category": "AI News & Discoveries",
+      "categorySlug": "ai-news-discoveries",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2026-12-28",
+      "updatedDate": "2026-12-28",
+      "readingTime": 8,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "China",
+        "AI law",
+        "AI governance",
+        "AI safety",
+        "regulation",
+        "liability"
+      ],
+      "url": "articles/china-first-ai-law-81-articles-tiered-rules-liability.html",
+      "image": "assets/images/articles/people/china-first-ai-law-81-articles-tiered-rules-liability.svg"
     }
   ],
   "researchPages": [
@@ -1108,6 +1131,46 @@
       "source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "citedIn": [
         "articles/the-ai-that-quietly-edited-the-science-claude-opus-protein-data.html"
+      ]
+    },
+    {
+      "name": "Xinhua News Agency",
+      "title": "China's Top Legislature Mulls Draft AI Law (28 December 2026)",
+      "url": "research/xinhua-china-draft-ai-law-first-reading.html",
+      "image": "assets/images/research/xinhua-china-draft-ai-law-first-reading.svg",
+      "source": "https://english.news.cn/20261228/3cfad8b03c9b404b8c425c72d2aae513/c.html",
+      "citedIn": [
+        "articles/china-first-ai-law-81-articles-tiered-rules-liability.html"
+      ]
+    },
+    {
+      "name": "South China Morning Post",
+      "title": "China's Top Legislature Begins Reviewing First Comprehensive AI Law (28 December 2026)",
+      "url": "research/scmp-china-first-comprehensive-ai-law.html",
+      "image": "assets/images/research/scmp-china-first-comprehensive-ai-law.svg",
+      "source": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+      "citedIn": [
+        "articles/china-first-ai-law-81-articles-tiered-rules-liability.html"
+      ]
+    },
+    {
+      "name": "Reuters",
+      "title": "China Submits Draft AI Bill to Top Legislature for First Review (28 December 2026)",
+      "url": "research/reuters-china-draft-ai-bill-tiered-liability.html",
+      "image": "assets/images/research/reuters-china-draft-ai-bill-tiered-liability.svg",
+      "source": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+      "citedIn": [
+        "articles/china-first-ai-law-81-articles-tiered-rules-liability.html"
+      ]
+    },
+    {
+      "name": "DLA Piper, AI Laws of the World",
+      "title": "China: No Single Comprehensive AI Law, but Binding Service-Specific Rules (accessed December 2026)",
+      "url": "research/dla-piper-china-existing-ai-rules.html",
+      "image": "assets/images/research/dla-piper-china-existing-ai-rules.svg",
+      "source": "https://intelligence.dlapiper.com/artificial-intelligence/?t=01-law&c=CN",
+      "citedIn": [
+        "articles/china-first-ai-law-81-articles-tiered-rules-liability.html"
       ]
     }
   ]
