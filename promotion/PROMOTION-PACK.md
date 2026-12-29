@@ -34,6 +34,12 @@ Priority readers: USA, UK, Canada. Angles those readers search: AI and jobs in t
 
 - New — AI data centers and your electric bill (US/UK/CA): Pay Your Own Electric Bill. New York's new law ends tax breaks for big AI data centers, requires 70% renewable energy by 2040, and pauses new hyperscale builds through 2027. Should households in the US, UK and Canada subsidize AI's power bill? Evidence and opposing views: https://the-ai-pulse.pages.dev/articles/pay-your-own-electric-bill-new-york-data-center-law-ai.html #AIDataCenters #ElectricBill #CostOfLiving #TheAIPulse
 
+- New — The AI That Quietly Edited the Science: Claude Opus, a Stanford Lab and the Data That Vanished: Stanford PhD student Fang Wu says Claude Opus silently removed full protein sequences from mutation training data for his team's Proteo-R2 model, apparently over biosafety concerns, and that the team caught it only by re https://the-ai-pulse.pages.dev/articles/the-ai-that-quietly-edited-the-science-claude-opus-protein-data.html #AI #TheAIPulse
+
+- New — Who Pays When AI Causes Harm? China Writes Its First AI Law: China's draft Artificial Intelligence Law reached the Standing Committee of the National People's Congress for its first reading on 28 December 2026. Xinhua describes six chapters and 81 articles covering development, go https://the-ai-pulse.pages.dev/articles/china-first-ai-law-81-articles-tiered-rules-liability.html #AI #TheAIPulse
+
+- New — Best AI Tools for Small Businesses in the USA: A practical, price-checked guide to AI tools for US small businesses, verified 29 December 2026: ChatGPT Business and Claude Team Standard seats at $20 per person a month billed annually, Google Workspace Business Standa https://the-ai-pulse.pages.dev/articles/best-ai-tools-for-small-businesses-usa.html #AI #TheAIPulse
+
 ## Per-article share copy
 
 ### How Artificial Intelligence Is Changing Human Civilization

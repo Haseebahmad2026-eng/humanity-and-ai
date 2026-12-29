@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "articles": [
     {
       "title": "The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside",
@@ -658,6 +658,32 @@
       ],
       "url": "articles/china-first-ai-law-81-articles-tiered-rules-liability.html",
       "image": "assets/images/articles/people/china-first-ai-law-81-articles-tiered-rules-liability.svg"
+    },
+    {
+      "title": "Best AI Tools for Small Businesses in the USA",
+      "subtitle": "Most American small businesses now use some AI, but the expensive mistake is buying five subscriptions before knowing which job actually needs help. Prices below were checked on official pages on 29 December 2026: start with one assistant, add design or customer tools only when the work proves it, and keep a human checking anything that touches money or customers.",
+      "summary": "A practical, price-checked guide to AI tools for US small businesses, verified 29 December 2026: ChatGPT Business and Claude Team Standard seats at $20 per person a month billed annually, Google Workspace Business Standard with Gemini at $14, Microsoft 365 Business Standard with Copilot at $23.50, Canva Pro at $144 a year for one person, and HubSpot's free CRM for up to two users. Includes who each tool suits, who should not buy it, free alternatives, risks and opposing views. No affiliate links and no claim of hands-on testing.",
+      "category": "AI & Economy",
+      "categorySlug": "ai-economy",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "readingTime": 8,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "AI tools",
+        "small business",
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Copilot",
+        "Canva",
+        "HubSpot",
+        "USA"
+      ],
+      "url": "articles/best-ai-tools-for-small-businesses-usa.html",
+      "image": "assets/images/articles/people/best-ai-tools-for-small-businesses-usa.svg"
     }
   ],
   "researchPages": [
@@ -1171,6 +1197,66 @@
       "source": "https://intelligence.dlapiper.com/artificial-intelligence/?t=01-law&c=CN",
       "citedIn": [
         "articles/china-first-ai-law-81-articles-tiered-rules-liability.html"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "title": "ChatGPT Business Pricing (checked 29 December 2026)",
+      "url": "research/openai-chatgpt-business-pricing-2026.html",
+      "image": "assets/images/research/openai-chatgpt-business-pricing-2026.svg",
+      "source": "https://openai.com/business/pricing/",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
+      ]
+    },
+    {
+      "name": "Anthropic (Claude)",
+      "title": "Claude Team Plan: Cost and Usage (updated 22 December 2026)",
+      "url": "research/anthropic-claude-team-pricing-2026.html",
+      "image": "assets/images/research/anthropic-claude-team-pricing-2026.svg",
+      "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
+      ]
+    },
+    {
+      "name": "Google Workspace",
+      "title": "AI Features and Pricing for Google Workspace Business Editions (checked 29 December 2026)",
+      "url": "research/google-workspace-gemini-pricing-2026.html",
+      "image": "assets/images/research/google-workspace-gemini-pricing-2026.svg",
+      "source": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions?rd=1&visit_id=639316061394530744-4160953235",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
+      ]
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "title": "Microsoft Copilot Business Pricing (checked 29 December 2026)",
+      "url": "research/microsoft-365-copilot-business-pricing-2026.html",
+      "image": "assets/images/research/microsoft-365-copilot-business-pricing-2026.svg",
+      "source": "https://www.microsoft.com/en/copilot/pricing/business?ocid=cmm2nvxwm2c?ocid=cmm2nvxwm2c",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
+      ]
+    },
+    {
+      "name": "U.S. Chamber of Commerce",
+      "title": "Empowering Small Business: The Impact of Technology on U.S. Small Business, Fifth Edition (2026)",
+      "url": "research/us-chamber-small-business-ai-2026.html",
+      "image": "assets/images/research/us-chamber-small-business-ai-2026.svg",
+      "source": "https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
+      ]
+    },
+    {
+      "name": "HubSpot and Canva Pricing",
+      "title": "HubSpot Free CRM and Canva Pro/Business Pricing (checked December 2026)",
+      "url": "research/hubspot-canva-small-business-pricing-2026.html",
+      "image": "assets/images/research/hubspot-canva-small-business-pricing-2026.svg",
+      "source": "https://www.canva.com/business/pro-suite/",
+      "citedIn": [
+        "articles/best-ai-tools-for-small-businesses-usa.html"
       ]
     }
   ]
