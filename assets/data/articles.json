@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "articles": [
     {
       "title": "The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside",
@@ -707,6 +707,31 @@
       ],
       "url": "articles/google-gemini-code-stolen-christmas-break-in.html",
       "image": "assets/images/articles/people/google-gemini-code-stolen-christmas-break-in.svg"
+    },
+    {
+      "title": "ChatGPT vs Claude vs Gemini for Business: Which Is Worth Paying For?",
+      "subtitle": "Three famous assistants, one monthly bill, and a decision most owners get backwards. Prices checked on official pages on 31 December 2026 show the standard business seat now costs the same $20 a month at OpenAI, Anthropic and Google, so the real question is not which logo is smartest. It is where your team's work already lives, how much usage you truly need, and who checks the answers before customers see them.",
+      "summary": "ChatGPT, Claude and Gemini compared for business buyers, prices checked on official pages on 31 December 2026: all three sell a standard team seat at $20 per person a month billed annually ($25 monthly) and a premium seat at $100 ($125 monthly), while Gemini also rides inside Google Workspace Business Standard at $14. ChatGPT suits broad mixed work, Claude suits long documents and careful writing, Gemini suits Google-based teams. Includes who should not buy each, free alternatives, risks and opposing views. No affiliate links and no claim of hands-on testing.",
+      "category": "AI & Economy",
+      "categorySlug": "ai-economy",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "readingTime": 11,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "AI tools",
+        "business",
+        "pricing",
+        "comparison",
+        "USA"
+      ],
+      "url": "articles/chatgpt-vs-claude-vs-gemini-for-business.html",
+      "image": "assets/images/articles/people/chatgpt-vs-claude-vs-gemini-for-business.svg"
     }
   ],
   "researchPages": [
@@ -1330,6 +1355,56 @@
       "source": "https://www.rand.org/pubs/research_reports/RRA2849-1.html?source=post_page-----3c2e1c5c6c19------------------------------------------",
       "citedIn": [
         "articles/google-gemini-code-stolen-christmas-break-in.html"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "title": "ChatGPT Business Pricing (checked 31 December 2026)",
+      "url": "research/chatgpt-business-pricing-31-dec-2026.html",
+      "image": "assets/images/research/chatgpt-business-pricing-31-dec-2026.svg",
+      "source": "https://openai.com/business/pricing/",
+      "citedIn": [
+        "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
+      ]
+    },
+    {
+      "name": "Anthropic (Claude)",
+      "title": "Claude Team Plan: Cost and Usage (help centre updated 22 December 2026, checked 31 December 2026)",
+      "url": "research/claude-team-pricing-31-dec-2026.html",
+      "image": "assets/images/research/claude-team-pricing-31-dec-2026.svg",
+      "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
+      "citedIn": [
+        "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
+      ]
+    },
+    {
+      "name": "Google (Gemini)",
+      "title": "Google AI Plans and Gemini Team Pricing (checked 31 December 2026)",
+      "url": "research/google-gemini-plans-pricing-31-dec-2026.html",
+      "image": "assets/images/research/google-gemini-plans-pricing-31-dec-2026.svg",
+      "source": "https://gemini.google/subscriptions/",
+      "citedIn": [
+        "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
+      ]
+    },
+    {
+      "name": "Count AI Hallucination Survey",
+      "title": "AI Hallucination Survey 2026: How Teams Check AI (facts checked 7 December 2026)",
+      "url": "research/count-ai-hallucination-survey-2026.html",
+      "image": "assets/images/research/count-ai-hallucination-survey-2026.svg",
+      "source": "https://count.co/ai/ai-hallucination-survey",
+      "citedIn": [
+        "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
+      ]
+    },
+    {
+      "name": "AI Hallucinations at Work Study",
+      "title": "AI Hallucinations in Human-AI Collaboration (6 November 2026)",
+      "url": "research/mdpi-hallucinations-human-ai-collaboration-2026.html",
+      "image": "assets/images/research/mdpi-hallucinations-human-ai-collaboration-2026.svg",
+      "source": "https://www.mdpi.com/2227-9709/13/11/188",
+      "citedIn": [
+        "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
       ]
     }
   ]
