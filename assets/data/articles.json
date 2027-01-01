@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "articles": [
     {
       "title": "The Quiet Rewrite: How AI Is Reshaping Civilisation From the Inside",
@@ -732,6 +732,30 @@
       ],
       "url": "articles/chatgpt-vs-claude-vs-gemini-for-business.html",
       "image": "assets/images/articles/people/chatgpt-vs-claude-vs-gemini-for-business.svg"
+    },
+    {
+      "title": "New York's 72-Hour AI Rule: The RAISE Act Takes Effect",
+      "subtitle": "From today, 1 January 2027, the companies building the most powerful AI models must tell New York within 72 hours when something goes dangerously wrong. Six of the biggest developers have already registered. The law will not stop a determined attacker or a careless release by itself, but it changes a quiet habit of the AI age: serious incidents can no longer stay private until a company chooses its moment.",
+      "summary": "New York's RAISE Act took effect on 1 January 2027: frontier AI developers operating in the state must report critical safety incidents within 72 hours (24 hours if death or serious injury is imminent), publish transparency reports for new models, and large developers over $500 million revenue must register with the new DIGIT office, publish safety frameworks and file quarterly catastrophic-risk assessments. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered. Penalties reach $1 million for a first violation and $3 million after. Supporters call it basic rules of the road; critics warn of a state patchwork and definitions that may miss real incidents.",
+      "category": "AI News & Discoveries",
+      "categorySlug": "ai-news-discoveries",
+      "author": "The AI Pulse Research Desk",
+      "pubDate": "2027-01-01",
+      "updatedDate": "2027-01-01",
+      "readingTime": 8,
+      "featured": true,
+      "draft": false,
+      "tags": [
+        "RAISE Act",
+        "New York",
+        "AI safety",
+        "frontier AI",
+        "regulation",
+        "incident reporting",
+        "USA"
+      ],
+      "url": "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html",
+      "image": "assets/images/articles/people/new-york-72-hour-ai-rule-raise-act-takes-effect.svg"
     }
   ],
   "researchPages": [
@@ -1405,6 +1429,56 @@
       "source": "https://www.mdpi.com/2227-9709/13/11/188",
       "citedIn": [
         "articles/chatgpt-vs-claude-vs-gemini-for-business.html"
+      ]
+    },
+    {
+      "name": "Governor Kathy Hochul, New York State",
+      "title": "New Policies Taking Effect in 2027 (Governor's office, announced for 1 January 2027)",
+      "url": "research/new-york-governor-raise-act-2027.html",
+      "image": "assets/images/research/new-york-governor-raise-act-2027.svg",
+      "source": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+      "citedIn": [
+        "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html"
+      ]
+    },
+    {
+      "name": "Reuters (via Channel News Asia)",
+      "title": "New York's AI Safety Law Takes Effect, 72-Hour Incident Reporting (1 January 2027)",
+      "url": "research/reuters-new-york-ai-safety-law-1-jan-2027.html",
+      "image": "assets/images/research/reuters-new-york-ai-safety-law-1-jan-2027.svg",
+      "source": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
+      "citedIn": [
+        "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html"
+      ]
+    },
+    {
+      "name": "Davis Polk & Wardwell LLP",
+      "title": "New York Joins California in Regulating Frontier AI Models (20 May 2026)",
+      "url": "research/davis-polk-raise-act-analysis-2026.html",
+      "image": "assets/images/research/davis-polk-raise-act-analysis-2026.svg",
+      "source": "https://www.davispolk.com/print/pdf/node/116668",
+      "citedIn": [
+        "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html"
+      ]
+    },
+    {
+      "name": "AI Alliance (critics of the original bill)",
+      "title": "Rethinking the NY RAISE Act (AI Alliance campaign page)",
+      "url": "research/ai-alliance-raise-act-criticism.html",
+      "image": "assets/images/research/ai-alliance-raise-act-criticism.svg",
+      "source": "https://thealliance.ai/raise-act-campaign",
+      "citedIn": [
+        "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html"
+      ]
+    },
+    {
+      "name": "Frontier AI Laws Comparison (SB 53, RAISE, SB 315)",
+      "title": "Frontier AI Safety Laws Compared: California, New York, Illinois (checked November 2026)",
+      "url": "research/frontier-ai-laws-california-illinois-comparison.html",
+      "image": "assets/images/research/frontier-ai-laws-california-illinois-comparison.svg",
+      "source": "https://www.recordinglaw.com/us-laws/ai-laws/frontier-ai-safety-laws/",
+      "citedIn": [
+        "articles/new-york-72-hour-ai-rule-raise-act-takes-effect.html"
       ]
     }
   ]
